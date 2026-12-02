@@ -1,31 +1,63 @@
 {
-  "generated_at": "2026-12-01T14:05:06.784Z",
+  "generated_at": "2026-12-02T09:52:19.275Z",
   "owner": "leemgs",
-  "count": 22,
+  "count": 23,
   "projects": [
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "Conference Calendar",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-02T08:45:58Z",
+      "updated_at": "2026-11-12T00:58:46Z"
+    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "Webinar Calendar (Action Runner: Self-hosted)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-01T11:52:47Z",
+      "pushed_at": "2026-12-02T08:44:45Z",
       "updated_at": "2026-11-12T04:55:56Z"
     },
     {
-      "name": "samsung-substandard",
-      "url": "https://leemgs.github.io/samsung-substandard/",
+      "name": "life-plan",
+      "url": "https://leemgs.github.io/life-plan/",
       "description": "",
-      "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-01T11:14:43Z",
-      "updated_at": "2026-11-16T23:06:36Z"
+      "repo_url": "https://github.com/leemgs/life-plan",
+      "pushed_at": "2026-12-02T06:28:34Z",
+      "updated_at": "2026-12-02T03:20:06Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "KIS-based Stock Quant Trader 🚀",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-02T05:10:44Z",
+      "updated_at": "2026-11-12T15:01:24Z"
     },
     {
       "name": "pension",
       "url": "https://leemgs.github.io/pension/",
       "description": "",
       "repo_url": "https://github.com/leemgs/pension",
-      "pushed_at": "2026-12-01T11:13:47Z",
+      "pushed_at": "2026-12-02T04:21:11Z",
       "updated_at": "2026-11-24T12:29:57Z"
+    },
+    {
+      "name": "github-projects",
+      "url": "https://leemgs.github.io/github-projects/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/github-projects",
+      "pushed_at": "2026-12-02T02:41:01Z",
+      "updated_at": "2026-09-11T05:07:23Z"
+    },
+    {
+      "name": "samsung-substandard",
+      "url": "https://leemgs.github.io/samsung-substandard/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/samsung-substandard",
+      "pushed_at": "2026-12-01T22:34:36Z",
+      "updated_at": "2026-11-16T23:06:36Z"
     },
     {
       "name": "stock-alert",
@@ -34,22 +66,6 @@
       "repo_url": "https://github.com/leemgs/stock-alert",
       "pushed_at": "2026-12-01T10:24:44Z",
       "updated_at": "2026-11-12T16:47:36Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "Conference Calendar",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-01T08:18:56Z",
-      "updated_at": "2026-11-12T00:58:46Z"
-    },
-    {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "KIS-based Stock Quant Trader 🚀",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-01T07:56:20Z",
-      "updated_at": "2026-11-12T15:01:24Z"
     },
     {
       "name": "used-notifier",
@@ -122,14 +138,6 @@
       "repo_url": "https://github.com/leemgs/myoci",
       "pushed_at": "2026-10-05T03:24:10Z",
       "updated_at": "2026-10-05T03:24:15Z"
-    },
-    {
-      "name": "github-projects",
-      "url": "https://leemgs.github.io/github-projects/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-09-11T05:07:21Z",
-      "updated_at": "2026-09-11T05:07:23Z"
     },
     {
       "name": "ai-usage",
