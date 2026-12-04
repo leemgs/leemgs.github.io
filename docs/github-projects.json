@@ -1,23 +1,87 @@
 {
-  "generated_at": "2026-12-03T23:35:18.549Z",
+  "generated_at": "2026-12-04T12:50:27.161Z",
   "owner": "leemgs",
-  "count": 24,
+  "count": 23,
   "projects": [
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "Webinar Calendar (Action Runner: Self-hosted)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-03T22:14:55Z",
+      "pushed_at": "2026-12-04T11:42:42Z",
       "updated_at": "2026-11-12T04:55:56Z"
+    },
+    {
+      "name": "truthprint",
+      "url": "https://leemgs.github.io/truthprint/",
+      "description": "Truthprint for synth text approach",
+      "repo_url": "https://github.com/leemgs/truthprint",
+      "pushed_at": "2026-12-04T11:40:29Z",
+      "updated_at": "2026-11-11T04:37:23Z"
     },
     {
       "name": "stock-alert",
       "url": "https://leemgs.github.io/stock-alert/",
       "description": "Stock Alert to catch min/max price of specified stocks in realtime",
       "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-03T21:21:13Z",
+      "pushed_at": "2026-12-04T11:17:22Z",
       "updated_at": "2026-11-12T16:47:36Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "KIS-based Stock Quant Trader 🚀",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-04T11:09:11Z",
+      "updated_at": "2026-11-12T15:01:24Z"
+    },
+    {
+      "name": "pension",
+      "url": "https://leemgs.github.io/pension/",
+      "description": "노후 현금화 (연금) 프로젝트 ",
+      "repo_url": "https://github.com/leemgs/pension",
+      "pushed_at": "2026-12-04T07:49:01Z",
+      "updated_at": "2026-12-04T00:19:46Z"
+    },
+    {
+      "name": "web-ssh",
+      "url": "https://leemgs.github.io/web-ssh/",
+      "description": "web-ssh",
+      "repo_url": "https://github.com/leemgs/web-ssh",
+      "pushed_at": "2026-12-04T05:52:10Z",
+      "updated_at": "2026-08-26T14:39:12Z"
+    },
+    {
+      "name": "mymemo",
+      "url": "https://leemgs.github.io/mymemo/",
+      "description": "My Memo",
+      "repo_url": "https://github.com/leemgs/mymemo",
+      "pushed_at": "2026-12-04T05:46:57Z",
+      "updated_at": "2026-10-08T01:45:43Z"
+    },
+    {
+      "name": "samsung-substandard",
+      "url": "https://leemgs.github.io/samsung-substandard/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/samsung-substandard",
+      "pushed_at": "2026-12-04T05:11:25Z",
+      "updated_at": "2026-11-16T23:06:36Z"
+    },
+    {
+      "name": "github-projects",
+      "url": "https://leemgs.github.io/github-projects/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/github-projects",
+      "pushed_at": "2026-12-04T04:17:09Z",
+      "updated_at": "2026-09-11T05:07:23Z"
+    },
+    {
+      "name": "life-plan",
+      "url": "https://leemgs.github.io/life-plan/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/life-plan",
+      "pushed_at": "2026-12-04T04:16:18Z",
+      "updated_at": "2026-12-02T12:55:39Z"
     },
     {
       "name": "conference_field",
@@ -26,54 +90,6 @@
       "repo_url": "https://github.com/leemgs/conference_field",
       "pushed_at": "2026-12-03T19:15:36Z",
       "updated_at": "2026-11-12T00:58:46Z"
-    },
-    {
-      "name": "truthprint",
-      "url": "https://leemgs.github.io/truthprint/",
-      "description": "Truthprint for synth text approach",
-      "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-03T08:24:33Z",
-      "updated_at": "2026-11-11T04:37:23Z"
-    },
-    {
-      "name": "pension",
-      "url": "https://leemgs.github.io/pension/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/pension",
-      "pushed_at": "2026-12-03T08:07:57Z",
-      "updated_at": "2026-11-24T12:29:57Z"
-    },
-    {
-      "name": "life-plan",
-      "url": "https://leemgs.github.io/life-plan/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/life-plan",
-      "pushed_at": "2026-12-03T07:38:07Z",
-      "updated_at": "2026-12-02T12:55:39Z"
-    },
-    {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "KIS-based Stock Quant Trader 🚀",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-03T05:41:24Z",
-      "updated_at": "2026-11-12T15:01:24Z"
-    },
-    {
-      "name": "samsung-substandard",
-      "url": "https://leemgs.github.io/samsung-substandard/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-03T03:46:25Z",
-      "updated_at": "2026-11-16T23:06:36Z"
-    },
-    {
-      "name": "github-projects",
-      "url": "https://leemgs.github.io/github-projects/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-12-03T02:16:22Z",
-      "updated_at": "2026-09-11T05:07:23Z"
     },
     {
       "name": "game-galaga",
@@ -116,14 +132,6 @@
       "updated_at": "2026-09-26T13:48:43Z"
     },
     {
-      "name": "mymemo",
-      "url": "https://leemgs.github.io/mymemo/",
-      "description": "My Memo",
-      "repo_url": "https://github.com/leemgs/mymemo",
-      "pushed_at": "2026-11-23T07:59:51Z",
-      "updated_at": "2026-10-08T01:45:43Z"
-    },
-    {
       "name": "bucket-list",
       "url": "https://leemgs.github.io/bucket-list/",
       "description": "Bucket List",
@@ -148,28 +156,12 @@
       "updated_at": "2026-10-05T03:24:15Z"
     },
     {
-      "name": "ai-usage",
-      "url": "https://leemgs.github.io/ai-usage/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/ai-usage",
-      "pushed_at": "2026-09-04T16:22:01Z",
-      "updated_at": "2026-09-04T16:22:05Z"
-    },
-    {
       "name": "ai-society-lab",
       "url": "https://leemgs.github.io/ai-society-lab/",
       "description": "AI Society Lab.",
       "repo_url": "https://github.com/leemgs/ai-society-lab",
       "pushed_at": "2026-09-04T09:52:39Z",
       "updated_at": "2026-09-04T09:58:15Z"
-    },
-    {
-      "name": "web-ssh",
-      "url": "https://leemgs.github.io/web-ssh/",
-      "description": "web-ssh",
-      "repo_url": "https://github.com/leemgs/web-ssh",
-      "pushed_at": "2026-08-26T14:22:31Z",
-      "updated_at": "2026-08-26T14:39:12Z"
     },
     {
       "name": "ai-suit-dashboard",
