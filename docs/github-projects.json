@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:41:56.379Z",
+  "generated_at": "2026-12-08T22:52:43.117Z",
   "owner": "leemgs",
   "count": 23,
   "projects": [
@@ -8,16 +8,40 @@
       "url": "https://leemgs.github.io/webinar/",
       "description": "Webinar Calendar (Action Runner: Self-hosted)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-08T08:17:34Z",
+      "pushed_at": "2026-12-08T22:26:55Z",
       "updated_at": "2026-11-12T04:55:56Z"
+    },
+    {
+      "name": "github-projects",
+      "url": "https://leemgs.github.io/github-projects/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/github-projects",
+      "pushed_at": "2026-12-08T14:25:53Z",
+      "updated_at": "2026-09-11T05:07:23Z"
     },
     {
       "name": "samsung-substandard",
       "url": "https://leemgs.github.io/samsung-substandard/",
       "description": "",
       "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-08T08:09:32Z",
+      "pushed_at": "2026-12-08T14:16:14Z",
       "updated_at": "2026-11-16T23:06:36Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "KIS-based Stock Quant Trader 🚀",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-08T12:26:28Z",
+      "updated_at": "2026-11-12T15:01:24Z"
+    },
+    {
+      "name": "used-notifier",
+      "url": "https://leemgs.github.io/used-notifier/",
+      "description": "Carrot maket product notifier",
+      "repo_url": "https://github.com/leemgs/used-notifier",
+      "pushed_at": "2026-12-08T11:43:47Z",
+      "updated_at": "2026-11-11T16:57:21Z"
     },
     {
       "name": "stock-alert",
@@ -34,30 +58,6 @@
       "repo_url": "https://github.com/leemgs/conference_field",
       "pushed_at": "2026-12-08T06:00:13Z",
       "updated_at": "2026-11-12T00:58:46Z"
-    },
-    {
-      "name": "github-projects",
-      "url": "https://leemgs.github.io/github-projects/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-12-08T01:13:52Z",
-      "updated_at": "2026-09-11T05:07:23Z"
-    },
-    {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "KIS-based Stock Quant Trader 🚀",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-08T00:50:28Z",
-      "updated_at": "2026-11-12T15:01:24Z"
-    },
-    {
-      "name": "used-notifier",
-      "url": "https://leemgs.github.io/used-notifier/",
-      "description": "Carrot maket product notifier",
-      "repo_url": "https://github.com/leemgs/used-notifier",
-      "pushed_at": "2026-12-08T00:42:14Z",
-      "updated_at": "2026-11-11T16:57:21Z"
     },
     {
       "name": "with-people",
