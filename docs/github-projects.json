@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:37:49.968Z",
+  "generated_at": "2026-12-13T11:31:37.160Z",
   "owner": "leemgs",
   "count": 23,
   "projects": [
@@ -8,8 +8,48 @@
       "url": "https://leemgs.github.io/webinar/",
       "description": "Webinar Calendar (Action Runner: Self-hosted)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-13T02:48:19Z",
+      "pushed_at": "2026-12-13T10:09:28Z",
       "updated_at": "2026-11-12T04:55:56Z"
+    },
+    {
+      "name": "truthprint",
+      "url": "https://leemgs.github.io/truthprint/",
+      "description": "Truthprint for synth text approach",
+      "repo_url": "https://github.com/leemgs/truthprint",
+      "pushed_at": "2026-12-13T09:51:49Z",
+      "updated_at": "2026-11-11T04:37:23Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "KIS-based Stock Quant Trader 🚀",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-13T09:18:34Z",
+      "updated_at": "2026-11-12T15:01:24Z"
+    },
+    {
+      "name": "climate-radar",
+      "url": "https://leemgs.github.io/climate-radar/",
+      "description": "Climate Radar:This repository provides a lightweight, fully reproducible reference implementation of the Climate RADAR pipeline",
+      "repo_url": "https://github.com/leemgs/climate-radar",
+      "pushed_at": "2026-12-13T09:04:34Z",
+      "updated_at": "2026-11-13T11:40:02Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "Conference Calendar",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-13T07:18:49Z",
+      "updated_at": "2026-11-12T00:58:46Z"
+    },
+    {
+      "name": "used-notifier",
+      "url": "https://leemgs.github.io/used-notifier/",
+      "description": "Carrot maket product notifier",
+      "repo_url": "https://github.com/leemgs/used-notifier",
+      "pushed_at": "2026-12-13T04:05:31Z",
+      "updated_at": "2026-11-11T16:57:21Z"
     },
     {
       "name": "with-people",
@@ -28,36 +68,12 @@
       "updated_at": "2026-11-12T16:47:36Z"
     },
     {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "KIS-based Stock Quant Trader 🚀",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-12T21:06:04Z",
-      "updated_at": "2026-11-12T15:01:24Z"
-    },
-    {
       "name": "github-projects",
       "url": "https://leemgs.github.io/github-projects/",
       "description": "",
       "repo_url": "https://github.com/leemgs/github-projects",
       "pushed_at": "2026-12-12T18:12:08Z",
       "updated_at": "2026-09-11T05:07:23Z"
-    },
-    {
-      "name": "used-notifier",
-      "url": "https://leemgs.github.io/used-notifier/",
-      "description": "Carrot maket product notifier",
-      "repo_url": "https://github.com/leemgs/used-notifier",
-      "pushed_at": "2026-12-12T11:45:21Z",
-      "updated_at": "2026-11-11T16:57:21Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "Conference Calendar",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-12T09:05:43Z",
-      "updated_at": "2026-11-12T00:58:46Z"
     },
     {
       "name": "samsung-substandard",
@@ -74,14 +90,6 @@
       "repo_url": "https://github.com/leemgs/bucket-list",
       "pushed_at": "2026-12-10T05:17:51Z",
       "updated_at": "2026-09-03T09:48:55Z"
-    },
-    {
-      "name": "truthprint",
-      "url": "https://leemgs.github.io/truthprint/",
-      "description": "Truthprint for synth text approach",
-      "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-04T11:40:29Z",
-      "updated_at": "2026-11-11T04:37:23Z"
     },
     {
       "name": "pension",
@@ -122,14 +130,6 @@
       "repo_url": "https://github.com/leemgs/game-galaga",
       "pushed_at": "2026-12-03T01:28:44Z",
       "updated_at": "2026-12-03T01:26:06Z"
-    },
-    {
-      "name": "climate-radar",
-      "url": "https://leemgs.github.io/climate-radar/",
-      "description": "Climate Radar:This repository provides a lightweight, fully reproducible reference implementation of the Climate RADAR pipeline",
-      "repo_url": "https://github.com/leemgs/climate-radar",
-      "pushed_at": "2026-11-27T05:00:25Z",
-      "updated_at": "2026-11-13T11:40:02Z"
     },
     {
       "name": "semmelweis-pharm",
