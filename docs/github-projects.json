@@ -1,15 +1,39 @@
 {
-  "generated_at": "2026-12-16T05:26:43.837Z",
+  "generated_at": "2026-12-16T10:55:56.775Z",
   "owner": "leemgs",
   "count": 24,
   "projects": [
+    {
+      "name": "truthprint",
+      "url": "https://leemgs.github.io/truthprint/",
+      "description": "Truthprint for synth text approach",
+      "repo_url": "https://github.com/leemgs/truthprint",
+      "pushed_at": "2026-12-16T10:38:43Z",
+      "updated_at": "2026-11-11T04:37:23Z"
+    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "Webinar Calendar (Action Runner: Self-hosted)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-16T05:10:26Z",
+      "pushed_at": "2026-12-16T10:21:31Z",
       "updated_at": "2026-11-12T04:55:56Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "Conference Calendar",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-16T08:21:47Z",
+      "updated_at": "2026-11-12T00:58:46Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "KIS-based Stock Quant Trader 🚀",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-16T06:48:48Z",
+      "updated_at": "2026-11-12T15:01:24Z"
     },
     {
       "name": "stock-alert",
@@ -42,30 +66,6 @@
       "repo_url": "https://github.com/leemgs/samsung-substandard",
       "pushed_at": "2026-12-15T22:56:54Z",
       "updated_at": "2026-11-16T23:06:36Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "Conference Calendar",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-15T13:40:39Z",
-      "updated_at": "2026-11-12T00:58:46Z"
-    },
-    {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "KIS-based Stock Quant Trader 🚀",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-15T13:29:48Z",
-      "updated_at": "2026-11-12T15:01:24Z"
-    },
-    {
-      "name": "truthprint",
-      "url": "https://leemgs.github.io/truthprint/",
-      "description": "Truthprint for synth text approach",
-      "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-14T11:25:39Z",
-      "updated_at": "2026-11-11T04:37:23Z"
     },
     {
       "name": "bucket-list",
