@@ -1,23 +1,63 @@
 {
-  "generated_at": "2026-12-16T10:55:56.775Z",
+  "generated_at": "2026-12-16T20:39:08.452Z",
   "owner": "leemgs",
   "count": 24,
   "projects": [
-    {
-      "name": "truthprint",
-      "url": "https://leemgs.github.io/truthprint/",
-      "description": "Truthprint for synth text approach",
-      "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-16T10:38:43Z",
-      "updated_at": "2026-11-11T04:37:23Z"
-    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "Webinar Calendar (Action Runner: Self-hosted)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-16T10:21:31Z",
+      "pushed_at": "2026-12-16T20:23:51Z",
       "updated_at": "2026-11-12T04:55:56Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "KIS-based Stock Quant Trader 🚀",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-16T18:27:55Z",
+      "updated_at": "2026-11-12T15:01:24Z"
+    },
+    {
+      "name": "stock-alert",
+      "url": "https://leemgs.github.io/stock-alert/",
+      "description": "Stock Alert to catch min/max price of specified stocks in realtime",
+      "repo_url": "https://github.com/leemgs/stock-alert",
+      "pushed_at": "2026-12-16T17:47:25Z",
+      "updated_at": "2026-11-12T16:47:36Z"
+    },
+    {
+      "name": "github-projects",
+      "url": "https://leemgs.github.io/github-projects/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/github-projects",
+      "pushed_at": "2026-12-16T14:23:01Z",
+      "updated_at": "2026-09-11T05:07:23Z"
+    },
+    {
+      "name": "used-notifier",
+      "url": "https://leemgs.github.io/used-notifier/",
+      "description": "Carrot maket product notifier",
+      "repo_url": "https://github.com/leemgs/used-notifier",
+      "pushed_at": "2026-12-16T14:04:01Z",
+      "updated_at": "2026-12-15T11:50:07Z"
+    },
+    {
+      "name": "truthprint",
+      "url": "https://leemgs.github.io/truthprint/",
+      "description": "Truthprint for synth text approach",
+      "repo_url": "https://github.com/leemgs/truthprint",
+      "pushed_at": "2026-12-16T13:58:29Z",
+      "updated_at": "2026-11-11T04:37:23Z"
+    },
+    {
+      "name": "with-people",
+      "url": "https://leemgs.github.io/with-people/",
+      "description": "Photo collection to archive memorable recollection in my life.",
+      "repo_url": "https://github.com/leemgs/with-people",
+      "pushed_at": "2026-12-16T11:44:12Z",
+      "updated_at": "2026-10-15T14:47:33Z"
     },
     {
       "name": "conference_field",
@@ -26,38 +66,6 @@
       "repo_url": "https://github.com/leemgs/conference_field",
       "pushed_at": "2026-12-16T08:21:47Z",
       "updated_at": "2026-11-12T00:58:46Z"
-    },
-    {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "KIS-based Stock Quant Trader 🚀",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-16T06:48:48Z",
-      "updated_at": "2026-11-12T15:01:24Z"
-    },
-    {
-      "name": "stock-alert",
-      "url": "https://leemgs.github.io/stock-alert/",
-      "description": "Stock Alert to catch min/max price of specified stocks in realtime",
-      "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-16T02:49:22Z",
-      "updated_at": "2026-11-12T16:47:36Z"
-    },
-    {
-      "name": "used-notifier",
-      "url": "https://leemgs.github.io/used-notifier/",
-      "description": "Carrot maket product notifier",
-      "repo_url": "https://github.com/leemgs/used-notifier",
-      "pushed_at": "2026-12-16T02:33:09Z",
-      "updated_at": "2026-12-15T11:50:07Z"
-    },
-    {
-      "name": "github-projects",
-      "url": "https://leemgs.github.io/github-projects/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-12-15T23:05:08Z",
-      "updated_at": "2026-09-11T05:07:23Z"
     },
     {
       "name": "samsung-substandard",
@@ -82,14 +90,6 @@
       "repo_url": "https://github.com/leemgs/climate-radar",
       "pushed_at": "2026-12-13T09:04:34Z",
       "updated_at": "2026-11-13T11:40:02Z"
-    },
-    {
-      "name": "with-people",
-      "url": "https://leemgs.github.io/with-people/",
-      "description": "Photo collection to archive memorable recollection in my life.",
-      "repo_url": "https://github.com/leemgs/with-people",
-      "pushed_at": "2026-12-13T01:40:05Z",
-      "updated_at": "2026-10-15T14:47:33Z"
     },
     {
       "name": "hhwsdc.github.io",
