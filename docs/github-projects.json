@@ -1,39 +1,63 @@
 {
-  "generated_at": "2026-12-17T04:32:55.377Z",
+  "generated_at": "2026-12-17T17:28:44.775Z",
   "owner": "leemgs",
   "count": 24,
   "projects": [
-    {
-      "name": "samsung-substandard",
-      "url": "https://leemgs.github.io/samsung-substandard/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-17T04:11:36Z",
-      "updated_at": "2026-11-16T23:06:36Z"
-    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "Webinar Calendar (Action Runner: Self-hosted)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-17T03:21:43Z",
+      "pushed_at": "2026-12-17T17:20:43Z",
       "updated_at": "2026-11-12T04:55:56Z"
     },
     {
-      "name": "stock-alert",
-      "url": "https://leemgs.github.io/stock-alert/",
-      "description": "Stock Alert to catch min/max price of specified stocks in realtime",
-      "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-17T02:03:29Z",
-      "updated_at": "2026-11-12T16:47:36Z"
+      "name": "used-notifier",
+      "url": "https://leemgs.github.io/used-notifier/",
+      "description": "Carrot maket product notifier",
+      "repo_url": "https://github.com/leemgs/used-notifier",
+      "pushed_at": "2026-12-17T15:59:00Z",
+      "updated_at": "2026-12-15T11:50:07Z"
     },
     {
       "name": "stock-quant-trader-kis",
       "url": "http://leemgs.mooo.com:8501/",
       "description": "KIS-based Stock Quant Trader 🚀",
       "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-17T01:08:46Z",
+      "pushed_at": "2026-12-17T14:40:37Z",
       "updated_at": "2026-11-12T15:01:24Z"
+    },
+    {
+      "name": "stock-alert",
+      "url": "https://leemgs.github.io/stock-alert/",
+      "description": "Stock Alert to catch min/max price of specified stocks in realtime",
+      "repo_url": "https://github.com/leemgs/stock-alert",
+      "pushed_at": "2026-12-17T14:00:04Z",
+      "updated_at": "2026-11-12T16:47:36Z"
+    },
+    {
+      "name": "truthprint",
+      "url": "https://leemgs.github.io/truthprint/",
+      "description": "Truthprint for synth text approach",
+      "repo_url": "https://github.com/leemgs/truthprint",
+      "pushed_at": "2026-12-17T13:34:35Z",
+      "updated_at": "2026-11-11T04:37:23Z"
+    },
+    {
+      "name": "github-projects",
+      "url": "https://leemgs.github.io/github-projects/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/github-projects",
+      "pushed_at": "2026-12-17T09:49:42Z",
+      "updated_at": "2026-09-11T05:07:23Z"
+    },
+    {
+      "name": "samsung-substandard",
+      "url": "https://leemgs.github.io/samsung-substandard/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/samsung-substandard",
+      "pushed_at": "2026-12-17T09:42:03Z",
+      "updated_at": "2026-12-17T10:22:08Z"
     },
     {
       "name": "conference_field",
@@ -42,30 +66,6 @@
       "repo_url": "https://github.com/leemgs/conference_field",
       "pushed_at": "2026-12-16T23:45:09Z",
       "updated_at": "2026-11-12T00:58:46Z"
-    },
-    {
-      "name": "used-notifier",
-      "url": "https://leemgs.github.io/used-notifier/",
-      "description": "Carrot maket product notifier",
-      "repo_url": "https://github.com/leemgs/used-notifier",
-      "pushed_at": "2026-12-16T22:17:31Z",
-      "updated_at": "2026-12-15T11:50:07Z"
-    },
-    {
-      "name": "github-projects",
-      "url": "https://leemgs.github.io/github-projects/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-12-16T14:23:01Z",
-      "updated_at": "2026-09-11T05:07:23Z"
-    },
-    {
-      "name": "truthprint",
-      "url": "https://leemgs.github.io/truthprint/",
-      "description": "Truthprint for synth text approach",
-      "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-16T13:58:29Z",
-      "updated_at": "2026-11-11T04:37:23Z"
     },
     {
       "name": "with-people",
