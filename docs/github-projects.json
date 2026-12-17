@@ -1,31 +1,55 @@
 {
-  "generated_at": "2026-12-16T20:39:08.452Z",
+  "generated_at": "2026-12-17T04:32:55.377Z",
   "owner": "leemgs",
   "count": 24,
   "projects": [
+    {
+      "name": "samsung-substandard",
+      "url": "https://leemgs.github.io/samsung-substandard/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/samsung-substandard",
+      "pushed_at": "2026-12-17T04:11:36Z",
+      "updated_at": "2026-11-16T23:06:36Z"
+    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "Webinar Calendar (Action Runner: Self-hosted)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-16T20:23:51Z",
+      "pushed_at": "2026-12-17T03:21:43Z",
       "updated_at": "2026-11-12T04:55:56Z"
-    },
-    {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "KIS-based Stock Quant Trader 🚀",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-16T18:27:55Z",
-      "updated_at": "2026-11-12T15:01:24Z"
     },
     {
       "name": "stock-alert",
       "url": "https://leemgs.github.io/stock-alert/",
       "description": "Stock Alert to catch min/max price of specified stocks in realtime",
       "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-16T17:47:25Z",
+      "pushed_at": "2026-12-17T02:03:29Z",
       "updated_at": "2026-11-12T16:47:36Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "KIS-based Stock Quant Trader 🚀",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-17T01:08:46Z",
+      "updated_at": "2026-11-12T15:01:24Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "Conference Calendar",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-16T23:45:09Z",
+      "updated_at": "2026-11-12T00:58:46Z"
+    },
+    {
+      "name": "used-notifier",
+      "url": "https://leemgs.github.io/used-notifier/",
+      "description": "Carrot maket product notifier",
+      "repo_url": "https://github.com/leemgs/used-notifier",
+      "pushed_at": "2026-12-16T22:17:31Z",
+      "updated_at": "2026-12-15T11:50:07Z"
     },
     {
       "name": "github-projects",
@@ -34,14 +58,6 @@
       "repo_url": "https://github.com/leemgs/github-projects",
       "pushed_at": "2026-12-16T14:23:01Z",
       "updated_at": "2026-09-11T05:07:23Z"
-    },
-    {
-      "name": "used-notifier",
-      "url": "https://leemgs.github.io/used-notifier/",
-      "description": "Carrot maket product notifier",
-      "repo_url": "https://github.com/leemgs/used-notifier",
-      "pushed_at": "2026-12-16T14:04:01Z",
-      "updated_at": "2026-12-15T11:50:07Z"
     },
     {
       "name": "truthprint",
@@ -58,22 +74,6 @@
       "repo_url": "https://github.com/leemgs/with-people",
       "pushed_at": "2026-12-16T11:44:12Z",
       "updated_at": "2026-10-15T14:47:33Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "Conference Calendar",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-16T08:21:47Z",
-      "updated_at": "2026-11-12T00:58:46Z"
-    },
-    {
-      "name": "samsung-substandard",
-      "url": "https://leemgs.github.io/samsung-substandard/",
-      "description": "",
-      "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-15T22:56:54Z",
-      "updated_at": "2026-11-16T23:06:36Z"
     },
     {
       "name": "bucket-list",
