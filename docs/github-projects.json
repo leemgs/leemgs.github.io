@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:28:44.775Z",
+  "generated_at": "2026-12-18T03:50:01.993Z",
   "owner": "leemgs",
   "count": 24,
   "projects": [
@@ -8,39 +8,55 @@
       "url": "https://leemgs.github.io/webinar/",
       "description": "Webinar Calendar (Action Runner: Self-hosted)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-17T17:20:43Z",
+      "pushed_at": "2026-12-18T02:14:29Z",
       "updated_at": "2026-11-12T04:55:56Z"
-    },
-    {
-      "name": "used-notifier",
-      "url": "https://leemgs.github.io/used-notifier/",
-      "description": "Carrot maket product notifier",
-      "repo_url": "https://github.com/leemgs/used-notifier",
-      "pushed_at": "2026-12-17T15:59:00Z",
-      "updated_at": "2026-12-15T11:50:07Z"
-    },
-    {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "KIS-based Stock Quant Trader 🚀",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-17T14:40:37Z",
-      "updated_at": "2026-11-12T15:01:24Z"
     },
     {
       "name": "stock-alert",
       "url": "https://leemgs.github.io/stock-alert/",
       "description": "Stock Alert to catch min/max price of specified stocks in realtime",
       "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-17T14:00:04Z",
+      "pushed_at": "2026-12-18T01:13:49Z",
       "updated_at": "2026-11-12T16:47:36Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "KIS-based Stock Quant Trader 🚀",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-18T01:02:43Z",
+      "updated_at": "2026-11-12T15:01:24Z"
+    },
+    {
+      "name": "used-notifier",
+      "url": "https://leemgs.github.io/used-notifier/",
+      "description": "Carrot maket product notifier",
+      "repo_url": "https://github.com/leemgs/used-notifier",
+      "pushed_at": "2026-12-17T23:49:10Z",
+      "updated_at": "2026-12-15T11:50:07Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "Conference Calendar",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-17T21:44:43Z",
+      "updated_at": "2026-11-12T00:58:46Z"
+    },
+    {
+      "name": "relix",
+      "url": "https://leemgs.github.io/relix/",
+      "description": "ReLiX: Reliability Forecasting in Continuous Integration Pipelines under Resource Constraints",
+      "repo_url": "https://github.com/leemgs/relix",
+      "pushed_at": "2026-12-17T19:03:55Z",
+      "updated_at": "2026-12-17T20:00:21Z"
     },
     {
       "name": "truthprint",
       "url": "https://leemgs.github.io/truthprint/",
       "description": "Truthprint for synth text approach",
       "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-17T13:34:35Z",
+      "pushed_at": "2026-12-17T18:44:52Z",
       "updated_at": "2026-11-11T04:37:23Z"
     },
     {
@@ -58,14 +74,6 @@
       "repo_url": "https://github.com/leemgs/samsung-substandard",
       "pushed_at": "2026-12-17T09:42:03Z",
       "updated_at": "2026-12-17T10:22:08Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "Conference Calendar",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-16T23:45:09Z",
-      "updated_at": "2026-11-12T00:58:46Z"
     },
     {
       "name": "with-people",
@@ -178,14 +186,6 @@
       "repo_url": "https://github.com/leemgs/ai-suit-dashboard",
       "pushed_at": "2026-06-24T02:07:56Z",
       "updated_at": "2026-06-24T01:20:14Z"
-    },
-    {
-      "name": "relix",
-      "url": "https://leemgs.github.io/relix/",
-      "description": "ReLiX: Reliability Forecasting in Continuous Integration Pipelines under Resource Constraints",
-      "repo_url": "https://github.com/leemgs/relix",
-      "pushed_at": "2025-09-23T07:37:06Z",
-      "updated_at": "2025-10-24T08:54:25Z"
     },
     {
       "name": "my-jetson-nano-bot",
