@@ -1,8 +1,7 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="aqua">
 <head>
   <meta charset="utf-8" />
-  <base href="/" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Geunsik Lim — Profile & Resume</title>
   <meta name="description" content="Homepage of Geunsik Lim, software engineer & researcher focusing on embedded systems, OS, and on-device AI." />
@@ -12,10 +11,18 @@
   <link rel="apple-touch-icon" href="/favicon.png" />
   <script>
     // Apply saved theme before first paint to avoid a flash of the wrong theme.
+    // Themes: aqua (default) | midnight | sepia | forest | academic
     (function(){
       try{
-        var t = localStorage.getItem('theme');
-        if(t) document.documentElement.setAttribute('data-theme', t);
+        var allowed = ['aqua','midnight','sepia','forest','academic'];
+        var t = localStorage.getItem('leemgs-theme');
+        if(!t){
+          var legacy = localStorage.getItem('theme');
+          if(legacy === 'dark') t = 'midnight';
+          else if(legacy === 'light') t = 'aqua';
+        }
+        if(!t || allowed.indexOf(t) === -1) t = 'aqua';
+        document.documentElement.setAttribute('data-theme', t);
       }catch(e){}
     })();
   </script>
@@ -39,12 +46,31 @@
       --shadow:0 12px 34px rgba(15,35,75,.28), 0 2px 6px rgba(15,35,75,.18);
       --radius:11px; --maxw:1400px;
       --safe-bottom: env(safe-area-inset-bottom, 0px);
+      /* component palette (default Aqua Blue) */
+      --footer-text:rgba(255,255,255,.9); --footer-shadow:0 1px 2px rgba(0,0,0,.35);
+      --title-shadow:0 1px 0 rgba(255,255,255,.6);
+      --section-shadow:0 1px 0 rgba(255,255,255,.55);
+      --titlebar-shine:inset 0 1px 0 rgba(255,255,255,.9);
+      --soft-bg:rgba(255,255,255,.5);
+      --hover-card-shadow:0 18px 44px rgba(15,35,75,.34), 0 3px 8px rgba(15,35,75,.22);
+      --toggle-text:#1d2430; --toggle-border:rgba(255,255,255,.7);
+      --toggle-1:#ffffff; --toggle-2:#e6edf6; --toggle-3:#d3ddea; --toggle-4:#eef3f9;
+      --toggle-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 2px 5px rgba(10,30,70,.3);
+      --badge-text:#12386d; --badge-border:rgba(90,150,255,.5);
+      --badge-1:rgba(255,255,255,.95); --badge-2:rgba(200,224,255,.7);
+      --btn-text:#0f3a72; --btn-border:rgba(24,78,175,.6);
+      --btn-1:#f4f9ff; --btn-2:#cbe4ff; --btn-3:#5ea0ff; --btn-4:#3f8bff;
+      --btn-shadow:0 1px 0 rgba(255,255,255,.95) inset, 0 -1px 3px rgba(20,60,140,.25) inset, 0 3px 8px rgba(20,60,140,.4);
+      --top-text:#0f3a72; --top-border:rgba(30,90,190,.55);
+      --top-1:#eaf3ff; --top-2:#bcd9ff; --top-3:#7db4ff; --top-4:#a9d0ff;
+      --top-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 4px 10px rgba(20,60,140,.4);
       color-scheme: light;
     }
-    /* "light" toggle keeps the bright Aqua Blue look */
-    html[data-theme="light"]{ color-scheme: light; }
-    /* "dark" toggle = Apple's Graphite / dark-aqua appearance */
-    html[data-theme="dark"]{
+    /* Theme 1 (DEFAULT): Aqua Blue — the original bright Aqua look (also the :root fallback) */
+    html[data-theme="aqua"]{ color-scheme: light; }
+
+    /* Theme 2: Midnight Dark — dark background with bright text (old Graphite / dark-aqua) */
+    html[data-theme="midnight"]{
       --desktop-1:#3a3f47; --desktop-2:#23262c; --desktop-3:#15171b;
       --win:#2b2f36; --win-soft:#23262c;
       --text:#eef1f6; --muted:#9aa3b2; --link:#8fbaff;
@@ -54,7 +80,117 @@
       --sel-1:#5b9dff; --sel-2:#2f6fe0;
       --title-1:#3c424b; --title-2:#2b3037; --title-line:#1c2026;
       --shadow:0 14px 38px rgba(0,0,0,.55), 0 2px 6px rgba(0,0,0,.4);
+      --footer-text:rgba(255,255,255,.82); --footer-shadow:0 1px 2px rgba(0,0,0,.5);
+      --title-shadow:0 1px 0 rgba(0,0,0,.5);
+      --section-shadow:0 1px 0 rgba(0,0,0,.45);
+      --titlebar-shine:inset 0 1px 0 rgba(255,255,255,.14);
+      --soft-bg:rgba(255,255,255,.06);
+      --hover-card-shadow:0 18px 44px rgba(0,0,0,.6);
+      --toggle-text:#eef1f6; --toggle-border:rgba(255,255,255,.18);
+      --toggle-1:#4a515b; --toggle-2:#333941; --toggle-3:#2a2f36; --toggle-4:#3a4049;
+      --toggle-shadow:0 1px 0 rgba(255,255,255,.12) inset, 0 2px 5px rgba(0,0,0,.5);
+      --badge-text:#cfe2ff; --badge-border:rgba(120,170,255,.4);
+      --badge-1:rgba(90,130,200,.35); --badge-2:rgba(50,80,150,.25);
+      --btn-text:#eaf3ff; --btn-border:rgba(120,170,255,.5);
+      --btn-1:#4f7bd0; --btn-2:#3a66bc; --btn-3:#2f5bb0; --btn-4:#274e9e;
+      --btn-shadow:0 1px 0 rgba(255,255,255,.25) inset, 0 3px 8px rgba(0,0,0,.35);
+      --top-text:#e8f2ff; --top-border:rgba(130,175,255,.6);
+      --top-1:#4a6fbd; --top-2:#35579f; --top-3:#2a4b90; --top-4:#3a5dab;
+      --top-shadow:0 1px 0 rgba(255,255,255,.2) inset, 0 4px 10px rgba(0,0,0,.45);
       color-scheme: dark;
+    }
+
+    /* Theme 3: Warm Paper (Sepia) — easy-on-the-eyes warm paper / sepia tone */
+    html[data-theme="sepia"]{
+      --desktop-1:#e6d3b0; --desktop-2:#c3a676; --desktop-3:#806540;
+      --win:#fbf4e4; --win-soft:#f4ead3;
+      --text:#33281c; --muted:#6f5d47; --link:#8a4a12;
+      --border:rgba(90,58,20,.20); --border-strong:rgba(90,58,20,.38);
+      --hover:rgba(140,90,30,.12); --stripe:rgba(110,75,30,.06);
+      --accent:#b06a1e; --accent-deep:#8a4a12;
+      --sel-1:#d9a35c; --sel-2:#b06a1e;
+      --title-1:#fbf2df; --title-2:#ead9b7; --title-line:#cdb790;
+      --shadow:0 12px 30px rgba(70,45,15,.25), 0 2px 6px rgba(70,45,15,.15);
+      --footer-text:#fff8ea; --footer-shadow:0 1px 2px rgba(45,28,8,.55);
+      --title-shadow:0 1px 0 rgba(255,250,240,.7);
+      --section-shadow:0 1px 0 rgba(255,250,240,.85);
+      --titlebar-shine:inset 0 1px 0 rgba(255,250,240,.9);
+      --soft-bg:rgba(120,85,40,.08);
+      --hover-card-shadow:0 18px 40px rgba(70,45,15,.28), 0 3px 8px rgba(70,45,15,.18);
+      --toggle-text:#3a2b18; --toggle-border:rgba(120,80,30,.4);
+      --toggle-1:#fffaf0; --toggle-2:#f1e3c8; --toggle-3:#e3d0ac; --toggle-4:#f6ecd8;
+      --toggle-shadow:0 1px 0 rgba(255,255,255,.8) inset, 0 2px 5px rgba(90,60,20,.25);
+      --badge-text:#6b3d0c; --badge-border:rgba(176,106,30,.5);
+      --badge-1:rgba(255,250,238,.95); --badge-2:rgba(240,220,184,.85);
+      --btn-text:#331a06; --btn-border:rgba(150,85,15,.6);
+      --btn-1:#fff8ea; --btn-2:#f5dcb2; --btn-3:#d99a4d; --btn-4:#cc8938;
+      --btn-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 3px 8px rgba(110,65,15,.32);
+      --top-text:#3a1f08; --top-border:rgba(150,85,15,.6);
+      --top-1:#fff8ea; --top-2:#f5dcb2; --top-3:#e0a35a; --top-4:#e8ba78;
+      --top-shadow:0 1px 0 rgba(255,255,255,.8) inset, 0 4px 10px rgba(110,65,15,.3);
+      color-scheme: light;
+    }
+
+    /* Theme 4: Forest Mint — calm green / nature tone */
+    html[data-theme="forest"]{
+      --desktop-1:#cfe8da; --desktop-2:#7fb99b; --desktop-3:#356a50;
+      --win:#f6fbf7; --win-soft:#eaf4ee;
+      --text:#142c20; --muted:#506b5d; --link:#0f6a43;
+      --border:rgba(16,75,48,.18); --border-strong:rgba(16,75,48,.34);
+      --hover:rgba(30,130,85,.12); --stripe:rgba(20,90,60,.055);
+      --accent:#1f8a5b; --accent-deep:#146b45;
+      --sel-1:#4fb98a; --sel-2:#1f8a5b;
+      --title-1:#f4fbf6; --title-2:#dcefe3; --title-line:#b6d3c2;
+      --shadow:0 12px 30px rgba(12,50,32,.25), 0 2px 6px rgba(12,50,32,.16);
+      --footer-text:rgba(255,255,255,.92); --footer-shadow:0 1px 2px rgba(8,35,22,.45);
+      --title-shadow:0 1px 0 rgba(255,255,255,.7);
+      --section-shadow:0 1px 0 rgba(255,255,255,.85);
+      --titlebar-shine:inset 0 1px 0 rgba(255,255,255,.9);
+      --soft-bg:rgba(20,90,60,.07);
+      --hover-card-shadow:0 18px 42px rgba(12,50,32,.28), 0 3px 8px rgba(12,50,32,.18);
+      --toggle-text:#113524; --toggle-border:rgba(20,100,65,.4);
+      --toggle-1:#f5fcf8; --toggle-2:#dbefe3; --toggle-3:#c2e2d0; --toggle-4:#e9f6ee;
+      --toggle-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 2px 5px rgba(10,60,35,.25);
+      --badge-text:#0d4a2d; --badge-border:rgba(31,138,91,.5);
+      --badge-1:rgba(246,253,248,.95); --badge-2:rgba(200,232,214,.85);
+      --btn-text:#072414; --btn-border:rgba(20,110,70,.6);
+      --btn-1:#f1fbf5; --btn-2:#c8ecd8; --btn-3:#4bb381; --btn-4:#45ab7b;
+      --btn-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 3px 8px rgba(15,75,45,.32);
+      --top-text:#0b3822; --top-border:rgba(20,110,70,.6);
+      --top-1:#f1fbf5; --top-2:#c8ecd8; --top-3:#5cbd92; --top-4:#8ad2ae;
+      --top-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 4px 10px rgba(15,75,45,.3);
+      color-scheme: light;
+    }
+
+    /* Theme 5: Classic Academic — high-contrast slate / navy, made for long reading */
+    html[data-theme="academic"]{
+      --desktop-1:#dfe6f0; --desktop-2:#aebdd1; --desktop-3:#263648;
+      --win:#ffffff; --win-soft:#f0f4fa;
+      --text:#0d1a2b; --muted:#44546c; --link:#0b3d91;
+      --border:rgba(13,32,64,.2); --border-strong:rgba(13,32,64,.4);
+      --hover:rgba(20,55,110,.1); --stripe:rgba(20,40,80,.05);
+      --accent:#1b3a6b; --accent-deep:#0e274b;
+      --sel-1:#3f63a0; --sel-2:#1b3a6b;
+      --title-1:#f8fafc; --title-2:#dce4ef; --title-line:#a7b6c9;
+      --shadow:0 12px 30px rgba(8,22,45,.3), 0 2px 6px rgba(8,22,45,.2);
+      --footer-text:rgba(255,255,255,.94); --footer-shadow:0 1px 2px rgba(0,0,0,.5);
+      --title-shadow:0 1px 0 rgba(255,255,255,.75);
+      --section-shadow:0 1px 0 rgba(255,255,255,.9);
+      --titlebar-shine:inset 0 1px 0 rgba(255,255,255,.92);
+      --soft-bg:rgba(255,255,255,.6);
+      --hover-card-shadow:0 18px 44px rgba(8,22,45,.34), 0 3px 8px rgba(8,22,45,.22);
+      --toggle-text:#10233f; --toggle-border:rgba(20,50,100,.45);
+      --toggle-1:#fbfdff; --toggle-2:#dfe7f3; --toggle-3:#c6d3e6; --toggle-4:#edf2f9;
+      --toggle-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 2px 5px rgba(10,25,55,.3);
+      --badge-text:#122c55; --badge-border:rgba(40,80,150,.5);
+      --badge-1:rgba(255,255,255,.95); --badge-2:rgba(211,224,242,.85);
+      --btn-text:#f4f8ff; --btn-border:rgba(12,35,80,.75);
+      --btn-1:#4a6aa0; --btn-2:#39578a; --btn-3:#284475; --btn-4:#1b355e;
+      --btn-shadow:0 1px 0 rgba(255,255,255,.25) inset, 0 3px 8px rgba(8,22,50,.35);
+      --top-text:#f4f8ff; --top-border:rgba(12,35,80,.75);
+      --top-1:#4a6aa0; --top-2:#39578a; --top-3:#284475; --top-4:#34548a;
+      --top-shadow:0 1px 0 rgba(255,255,255,.25) inset, 0 4px 10px rgba(8,22,50,.4);
+      color-scheme: light;
     }
 
     *{box-sizing:border-box}
@@ -83,9 +219,9 @@
     :focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:8px}
 
     /* Primary site navigation: intentionally limited to the two requested areas. */
-    .site-menu{position:sticky;top:0;z-index:90;display:flex;justify-content:center;gap:10px;padding:10px 16px;
+    .site-menu{position:sticky;top:0;z-index:90;display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:10px 16px;
       background:rgba(20,43,80,.88);border-bottom:1px solid rgba(255,255,255,.25);backdrop-filter:blur(12px)}
-    .site-menu a{color:#fff;font-weight:800;padding:9px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+    .site-menu a{color:#fff;font-weight:800;padding:9px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3);cursor:pointer}
     .site-menu a:hover,.site-menu a[aria-current="page"]{text-decoration:none;background:linear-gradient(180deg,var(--sel-1),var(--sel-2));
       box-shadow:inset 0 1px rgba(255,255,255,.4),0 2px 6px rgba(0,0,0,.25)}
 
@@ -94,17 +230,28 @@
       background:linear-gradient(90deg, var(--sel-1), var(--sel-2));
       box-shadow:0 1px 3px rgba(20,60,140,.5); transition:width .1s linear}
 
-    /* ===== Theme toggle (gel pill) ===== */
-    .theme-toggle{
-      display:inline-flex; align-items:center; gap:8px; cursor:pointer;
-      color:#1d2430; font-size:13px; font-weight:700; padding:7px 14px; border-radius:999px;
-      border:1px solid rgba(255,255,255,.7);
-      background:linear-gradient(180deg,#ffffff, #e6edf6 48%, #d3ddea 52%, #eef3f9);
-      box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 2px 5px rgba(10,30,70,.3);
+    /* ===== Theme picker (top-right gel pill with a compact select) ===== */
+    .theme-picker{
+      display:inline-flex; align-items:center; gap:6px; cursor:pointer;
+      color:var(--toggle-text); font-size:12.5px; font-weight:700;
+      padding:4px 10px 4px 10px; border-radius:999px;
+      border:1px solid var(--toggle-border);
+      background:linear-gradient(180deg, var(--toggle-1), var(--toggle-2) 48%, var(--toggle-3) 52%, var(--toggle-4));
+      box-shadow:var(--toggle-shadow);
     }
-    html[data-theme="dark"] .theme-toggle{color:#eef1f6; border-color:rgba(255,255,255,.18);
-      background:linear-gradient(180deg,#4a515b,#333941 50%,#2a2f36); box-shadow:0 1px 0 rgba(255,255,255,.12) inset, 0 2px 5px rgba(0,0,0,.5)}
-    .theme-toggle:active{transform:translateY(1px)}
+    .theme-picker:focus-within{outline:2px solid var(--accent); outline-offset:2px}
+    .theme-picker-icon{font-size:14px; line-height:1}
+    .theme-select{
+      border:0; background:transparent; color:var(--toggle-text); font:inherit; font-weight:700;
+      cursor:pointer; padding:2px 0; max-width:168px; border-radius:6px;
+    }
+    .theme-select option{color:#1d1f24; background:#ffffff}
+    @media (max-width:700px){
+      .theme-picker{padding:3px 6px 3px 8px; font-size:11.5px; gap:4px}
+      .theme-select{max-width:128px; font-size:11.5px}
+      .site-menu{gap:6px; padding:8px 8px}
+      .site-menu a{padding:7px 12px; font-size:13px}
+    }
 
     /* ===== Hero = translucent "Aqua" window header ===== */
     .hero{
@@ -145,20 +292,17 @@
     .avatar{width:clamp(84px, 22vw, 120px); height:clamp(84px, 22vw, 120px); border-radius:50%;
       object-fit:cover; border:3px solid #fff; box-shadow:0 4px 14px rgba(15,35,75,.35), 0 0 0 1px var(--border-strong)}
     .title{font-size:clamp(23px, 4.5vw, 34px); font-weight:800; letter-spacing:.2px; display:flex; align-items:center; gap:10px; flex-wrap:wrap;
-      text-shadow:0 1px 0 rgba(255,255,255,.6)}
-    html[data-theme="dark"] .title{text-shadow:0 1px 0 rgba(0,0,0,.5)}
+      text-shadow:var(--title-shadow)}
     .title .wave{display:inline-block; animation:wave 2.4s ease-in-out infinite; transform-origin:70% 70%}
     @keyframes wave{0%,60%,100%{transform:rotate(0deg)}10%{transform:rotate(14deg)}20%{transform:rotate(-8deg)}30%{transform:rotate(14deg)}40%{transform:rotate(-4deg)}50%{transform:rotate(10deg)}}
     .subtitle{color:var(--muted); margin-top:6px; line-height:1.5; font-size:clamp(14px, 2.8vw, 16px)}
     .badges{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
-    .badge{ /* glassy aqua capsule */
-      color:#12386d; font-size:12px; font-weight:700; padding:5px 12px; border-radius:999px;
-      border:1px solid rgba(90,150,255,.5);
-      background:linear-gradient(180deg, rgba(255,255,255,.95), rgba(200,224,255,.7));
+    .badge{ /* glassy capsule */
+      color:var(--badge-text); font-size:12px; font-weight:700; padding:5px 12px; border-radius:999px;
+      border:1px solid var(--badge-border);
+      background:linear-gradient(180deg, var(--badge-1), var(--badge-2));
       box-shadow:0 1px 0 rgba(255,255,255,.8) inset, 0 1px 2px rgba(20,60,140,.2);
     }
-    html[data-theme="dark"] .badge{color:#cfe2ff; border-color:rgba(120,170,255,.4);
-      background:linear-gradient(180deg, rgba(90,130,200,.35), rgba(50,80,150,.25))}
 
     /* ===== Layout ===== */
     .grid{display:grid; grid-template-columns:280px 1fr; gap:24px}
@@ -190,8 +334,7 @@
       box-shadow:var(--shadow); overflow:hidden;
       transition:transform .18s ease, box-shadow .18s ease;
     }
-    .section-card:hover{transform:translateY(-2px); box-shadow:0 18px 44px rgba(15,35,75,.34), 0 3px 8px rgba(15,35,75,.22)}
-    html[data-theme="dark"] .section-card:hover{box-shadow:0 18px 44px rgba(0,0,0,.6)}
+    .section-card:hover{transform:translateY(-2px); box-shadow:var(--hover-card-shadow)}
 
     /* Header becomes the window titlebar (brushed metal + traffic lights) */
     .section-header{
@@ -199,10 +342,9 @@
       margin:0; padding:9px 16px 9px 76px;
       background:linear-gradient(180deg, #ffffff 0, var(--title-1) 10%, var(--title-2) 100%);
       border-bottom:1px solid var(--title-line);
-      box-shadow:inset 0 1px 0 rgba(255,255,255,.9);
+      box-shadow:var(--titlebar-shine);
     }
-    html[data-theme="dark"] .section-header,
-    html[data-theme="dark"] .hero::before{box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+    .hero::before{box-shadow:var(--titlebar-shine)}
     .section-header::before{ /* traffic lights */
       content:""; position:absolute; top:50%; left:16px; transform:translateY(-50%);
       width:53px; height:13px;
@@ -218,12 +360,10 @@
     }
     .section-card:hover .section-header::before{filter:drop-shadow(0 1px 1px rgba(20,40,80,.3)) brightness(1.12) saturate(1.15)}
     .section-title{font-size:15.5px; font-weight:800; display:flex; align-items:center; gap:9px; color:var(--text);
-      text-shadow:0 1px 0 rgba(255,255,255,.55)}
-    html[data-theme="dark"] .section-title{text-shadow:0 1px 0 rgba(0,0,0,.45)}
+      text-shadow:var(--section-shadow)}
     .section-title .icon{font-size:18px; line-height:1}
     .pill{font-size:11.5px; color:var(--muted); border:1px solid var(--border-strong); border-radius:999px; padding:4px 10px; white-space:nowrap;
-      background:rgba(255,255,255,.5)}
-    html[data-theme="dark"] .pill{background:rgba(255,255,255,.06)}
+      background:var(--soft-bg)}
 
     /* Card body (padded, faint pinstripes) */
     .section-card > *:not(.section-header){padding-left:22px; padding-right:22px}
@@ -248,33 +388,30 @@
     .btns{display:flex; gap:10px; flex-wrap:wrap}
     .btn{
       display:inline-flex; align-items:center; gap:8px; position:relative; overflow:hidden;
-      color:#0f3a72; font-weight:700; font-size:13.5px; padding:10px 19px; border-radius:999px;
-      border:1px solid rgba(24,78,175,.6);
-      background:linear-gradient(180deg, #f4f9ff 0%, #cbe4ff 45%, #5ea0ff 50%, #3f8bff 100%);
-      box-shadow:0 1px 0 rgba(255,255,255,.95) inset, 0 -1px 3px rgba(20,60,140,.25) inset, 0 3px 8px rgba(20,60,140,.4), 0 1px 0 rgba(255,255,255,.35);
+      color:var(--btn-text); font-weight:700; font-size:13.5px; padding:10px 19px; border-radius:999px;
+      border:1px solid var(--btn-border);
+      background:linear-gradient(180deg, var(--btn-1) 0%, var(--btn-2) 45%, var(--btn-3) 50%, var(--btn-4) 100%);
+      box-shadow:var(--btn-shadow);
       transition:filter .15s ease, transform .1s ease;
     }
     .btn::after{content:""; position:absolute; left:5%; right:5%; top:2px; height:46%; border-radius:999px;
       background:linear-gradient(180deg, rgba(255,255,255,.98), rgba(255,255,255,.25) 70%, rgba(255,255,255,0)); pointer-events:none}
     .btn:hover{filter:brightness(1.07) saturate(1.06); text-decoration:none}
     .btn:active{transform:translateY(1px)}
-    html[data-theme="dark"] .btn{color:#eaf3ff; border-color:rgba(120,170,255,.5);
-      background:linear-gradient(180deg,#4f7bd0,#2f5bb0 50%,#274e9e)}
 
-    footer{color:rgba(255,255,255,.9); text-align:center; padding:40px 10px 72px; text-shadow:0 1px 2px rgba(0,0,0,.35)}
+    footer{color:var(--footer-text); text-align:center; padding:40px 10px 72px; text-shadow:var(--footer-shadow)}
     footer a{color:#fff}
     .hr{height:1px; background:linear-gradient(90deg, transparent, var(--border-strong), transparent); margin:14px 0}
     .chip{display:inline-block; padding:3px 10px; border:1px solid var(--border-strong); border-radius:999px; font-size:11px; color:var(--muted);
-      background:rgba(255,255,255,.5)}
-    html[data-theme="dark"] .chip{background:rgba(255,255,255,.06)}
+      background:var(--soft-bg)}
     .link-row{display:flex; gap:10px; flex-wrap:wrap}
 
     /* ===== Back to top (aqua gel orb) ===== */
     #back-to-top{
       position:fixed; right:20px; bottom:24px; z-index:30; width:46px; height:46px; border-radius:50%;
-      color:#0f3a72; font-size:18px; cursor:pointer; border:1px solid rgba(30,90,190,.55);
-      background:linear-gradient(180deg, #eaf3ff, #bcd9ff 48%, #7db4ff 52%, #a9d0ff);
-      box-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 4px 10px rgba(20,60,140,.4);
+      color:var(--top-text); font-size:18px; cursor:pointer; border:1px solid var(--top-border);
+      background:linear-gradient(180deg, var(--top-1), var(--top-2) 48%, var(--top-3) 52%, var(--top-4));
+      box-shadow:var(--top-shadow);
       display:flex; align-items:center; justify-content:center;
       opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease;
     }
@@ -322,20 +459,29 @@
 <a class="sr-only" href="#profile">Skip to content</a>
 
 <nav class="site-menu" aria-label="Main menu">
-  <a href="/profile/" aria-current="page">About Me</a>
-  <a href="/github-projects.html">Github Project</a>
+  <a href="/">Home</a>
+  <a href="/about-me/">About Me</a>
+  <a href="/profile/" aria-current="page">Profile</a>
+  <a href="/github-projects/">GitHub Projects</a>
 </nav>
 
 <div id="scroll-progress"></div>
 
 <header class="hero">
   <div class="hero-top">
-    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle light/dark theme">
-      <span id="theme-icon" aria-hidden="true">🌙</span> <span id="theme-label">Dark</span>
-    </button>
+    <label class="theme-picker" for="theme-select" title="Design theme">
+      <span class="theme-picker-icon" aria-hidden="true">🎨</span>
+      <select id="theme-select" class="theme-select" aria-label="Design theme">
+        <option value="aqua">Aqua Blue · Default</option>
+        <option value="midnight">Midnight Dark</option>
+        <option value="sepia">Warm Paper · Sepia</option>
+        <option value="forest">Forest Mint</option>
+        <option value="academic">Classic Academic</option>
+      </select>
+    </label>
   </div>
   <div class="hero-inner">
-    <img class="avatar" src="./images/geunsik-pic07-01.jpg" alt="Geunsik Lim photo" />
+    <img class="avatar" src="/images/geunsik-pic07-01.jpg" alt="Geunsik Lim photo" />
     <div>
       <div class="title"><span class="wave" aria-hidden="true">👋</span> Geunsik Lim</div>
       <div class="subtitle">Software Engineer & Researcher @ Samsung Electronics — Embedded Platforms · OS · On-Device AI</div>
@@ -346,12 +492,13 @@
       </div>
       <div style="margin-top:10px">
         <audio controls>
-          <source src="./audio/my_photo01.wav" type="audio/wav" />
+          <source src="/audio/my_photo01.wav" type="audio/wav" />
           Your browser does not support the audio element.
         </audio>
       </div>
       <div class="btns" style="margin-top:12px">
-        <a class="btn" href="https://github.com/leemgs/leemgs.github.io/blob/master/docs/index.html" target="_blank" rel="noopener">Edit on GitHub</a>
+        <a class="btn" href="https://github.com/leemgs/leemgs.github.io/blob/main/docs/profile/index.html" target="_blank" rel="noopener">Edit on GitHub</a>
+        <a class="btn" href="/about-me/editor.html">Edit About Me (WYSIWYG)</a>
         <a class="btn" href="#toc-collapsible">Jump to TOC</a>
       </div>
     </div>
@@ -383,7 +530,7 @@
     <a href="#ack">Acknowledgements</a>
     <a href="#awards">Awards</a>
     <a href="#pubs">Publications</a>
-    <a href="#research-participation">Research Participation</a>
+    <a href="#research-participation">Research Participation &amp; Advisory</a>
     <a href="#education">Education</a>
     <a href="#certs">Certifications</a>
     <a href="#memberships">Membership</a>
@@ -407,7 +554,7 @@
       <a href="#ack">Acknowledgements</a>
       <a href="#awards">Awards</a>
       <a href="#pubs">Publications</a>
-      <a href="#research-participation">Research Participation</a>
+      <a href="#research-participation">Research Participation &amp; Advisory</a>
       <a href="#education">Education</a>
       <a href="#certs">Certifications</a>
       <a href="#memberships">Membership</a>
@@ -437,41 +584,42 @@
         <div><b>Skype</b></div><div>geunsik.lim</div>
         <div><b>Blog</b></div><div><a href="http://blog.naver.com/invain" target="_blank" rel="noopener">http://blog.naver.com/invain</a></div>
         <div><b>Jumpit</b></div><div><a href="https://www.jumpit.co.kr/myjumpit" target="_blank" rel="noopener">https://www.jumpit.co.kr/myjumpit</a></div>
-        <div><b>Twitter</b></div><div><a href="http://www.twitter.com/leemgs" target="_blank" rel="noopener">http://www.twitter.com/leemgs</a></div>
-        <div><b>Facebook</b></div><div><a href="http://www.facebook.com/leemgs" target="_blank" rel="noopener">http://www.facebook.com/leemgs</a></div>
-        <div><b>GitHub Account</b></div><div><a href="https://www.github.com/leemgs/" target="_blank" rel="noopener">https://www.github.com/leemgs/</a></div>
+        <div><b>X (Twitter)</b></div><div><a href="https://x.com/leemgs" target="_blank" rel="noopener">https://x.com/leemgs</a></div>
+        <div><b>Facebook</b></div><div><a href="https://www.facebook.com/leemgs" target="_blank" rel="noopener">https://www.facebook.com/leemgs</a></div>
+        <div><b>GitHub Account</b></div><div><a href="https://github.com/leemgs/" target="_blank" rel="noopener">https://github.com/leemgs/</a></div>
+        <div><b>Cloud</b></div><div><a href="https://myoci.mooo.com/" target="_blank" rel="noopener">Free Oracle Cloud Instance (OCI)</a></div>
         <div><b>MBTI Test</b></div>
         <div>
-          <a href="https://www.16personalities.com/ko/%EC%84%B1%EA%B2%A9%EC%9C%A0%ED%98%95-enfj?utm_source=results-assertive-protagonist&utm_medium=email&utm_campaign=ko&utm_content=type-personality-0" target="_blank" rel="noopener">ENFJ</a>
-          <a href="enfj-geunsiklim.pdf" target="_blank" rel="noopener">(Download the MBTI file)</a>
+          <a href="https://www.16personalities.com/ko/%EC%84%B1%EA%B2%A9%EC%9C%A0%ED%98%95-enfj" target="_blank" rel="noopener">ENFJ</a>
+          <a href="/enfj-geunsiklim.pdf" target="_blank" rel="noopener">(Download the MBTI file)</a>
         </div>
-        <div><b>Atlassian Account</b></div><div><a href="https://leemgs.atlassian.net" target="_blank" rel="noopener">https://leemgs.atlassian.net</a></div>
         <div><b>GitHub Memory</b></div><div><a href="https://www.gitmemory.com/leemgs/" target="_blank" rel="noopener">https://www.gitmemory.com/leemgs/</a></div>
-        <div><b>Google Scholar Citations</b></div><div><a href="http://scholar.google.com/citations?user=Oy8m5Z8AAAAJ" target="_blank" rel="noopener">http://scholar.google.com/citations?hl=en&user=Oy8m5Z8AAAAJ</a></div>
+        <div><b>Google Scholar Citations</b></div><div><a href="https://scholar.google.com/citations?hl=en&user=Oy8m5Z8AAAAJ" target="_blank" rel="noopener">https://scholar.google.com/citations?hl=en&amp;user=Oy8m5Z8AAAAJ</a></div>
         <div><b>ORCID</b></div><div><a href="https://orcid.org/0000-0003-1845-7132" target="_blank" rel="noopener">https://orcid.org/0000-0003-1845-7132</a></div>
-        <div><b>My articles on arXiv</b></div><div><a href="http://arxiv.org/a/lim_g_1" target="_blank" rel="noopener">http://arxiv.org/a/lim_g_1</a></div>
+        <div><b>My articles on arXiv</b></div><div><a href="https://arxiv.org/a/lim_g_1" target="_blank" rel="noopener">https://arxiv.org/a/lim_g_1</a></div>
+        <div><b>My articles on AlphaXiv</b></div><div><a href="https://www.alphaxiv.org/@geunsik-lim" target="_blank" rel="noopener">https://www.alphaxiv.org/@geunsik-lim</a></div>        
         <div><b>Communications ACM account</b></div><div><a href="https://cacm.acm.org/" target="_blank" rel="noopener">https://cacm.acm.org/</a> (id: geunsikl)</div>
         <div><b>IEEE account</b></div><div><a href="https://www.ieee.org/" target="_blank" rel="noopener">https://www.ieee.org/</a> (id: leemgs@gmail.com)</div>
-        <div><b>ScienseWISE</b></div><div><a href="http://sciencewise.info/users/Geunsik_Lim" target="_blank" rel="noopener">http://sciencewise.info/users/Geunsik_Lim</a></div>
+        <div><b>ScienceWISE</b></div><div>sciencewise.info/users/Geunsik_Lim (profile page currently unavailable)</div>
         <div><b>OpenReview Account</b></div><div><a href="https://openreview.net/profile?id=~Geunsik_Lim1" target="_blank" rel="noopener">https://openreview.net/profile?id=~Geunsik_Lim1</a></div>
         <div><b>Researcher ID</b></div><div><a href="https://publons.com/researcher/AAJ-5623-2020" target="_blank" rel="noopener">https://publons.com/researcher/AAJ-5623-2020</a></div>
-        <div><b>ResearchGate</b></div><div><a href="https://www.researchgate.net/profile/Geunsik-Lim-2" target="_blank" rel="noopener">https://www.researchgate.net/profile/Geunsik-Lim-2/</a></div>
+        <div><b>ResearchGate</b></div><div><a href="https://www.researchgate.net/profile/Geunsik-Lim-2" target="_blank" rel="noopener">https://www.researchgate.net/profile/Geunsik-Lim-2</a></div>
         <div><b>Publons ID</b></div><div><a href="https://publons.com/researcher/1390521/geunsik-lim/" target="_blank" rel="noopener">https://publons.com/researcher/1390521/geunsik-lim/</a></div>
-        <div><b>DBLP ID</b></div><div><a href="https://dblp.org/pid/20/9588.html" target="_blank" rel="noopener">https://dblp.org/pid/20/9588</a></div>
+        <div><b>DBLP ID</b></div><div><a href="https://dblp.org/pid/20/9588.html" target="_blank" rel="noopener">https://dblp.org/pid/20/9588.html</a></div>
         <div><b>Semantic Scholar</b></div><div><a href="https://www.semanticscholar.org/author/Geunsik-Lim/8537854" target="_blank" rel="noopener">https://www.semanticscholar.org/author/Geunsik-Lim/8537854</a></div>
         <div><b>Community (Fedora)</b></div><div><a href="http://leemgs.fedorapeople.org/" target="_blank" rel="noopener">http://leemgs.fedorapeople.org/</a></div>
         <div><b>Community (Kandroid)</b></div><div><a href="http://www.kandroid.org/" target="_blank" rel="noopener">http://www.kandroid.org/</a></div>
         <div><b>HomePage (restricted area)</b></div><div><b><a href="http://leemgs.mooo.com" target="_blank" rel="noopener">http://leemgs.mooo.com</a></b> &nbsp; <span class="chip">Power outage period: 23:30 ~ 07:30 (KST)</span></div>
         <div><b>HomePage (open area)</b></div><div><b><a href="https://leemgs.github.io" target="_blank" rel="noopener">https://leemgs.github.io</a></b></div>
         <div><b>Affiliation</b></div><div>Samsung Electronics (Suwon city, South Korea)</div>
-        <div><b>Work Experience</b></div><div>Refer to <a href="http://kr.linkedin.com/in/leemgs" target="_blank" rel="noopener">Linkedin</a></div>
+        <div><b>Work Experience</b></div><div>Refer to <a href="https://www.linkedin.com/in/leemgs" target="_blank" rel="noopener">LinkedIn</a></div>
         <div><b>Military Service</b></div><div>Army 7273 Troop Infantry Branch (26 months)</div>
         <div><b>Bio</b></div>
-        <div>I am a software engineer and researcher specializing in embedded platforms, operating systems, and AI-driven system software at Samsung Electronics. My work focuses on optimizing low-level system components for consumer electronics and IoT devices, including smartphones, TVs, and edge systems. I have strong expertise in Linux kernel internals, memory management, runtime scheduling, and on-device AI. I have contributed to major open-source projects such as Linux, GCC, Glibc, Android, and Tizen, and have shared my work as a speaker and reviewer at conferences like OLS, LCA, ACM/IEEE ICSE, and ACM MobiCom. My research has appeared in top-tier venues such as IEEE T-CE, ACM EuroSys, and ACM/IEEE ICSE, and I have received awards including the IEEE Chester Sall Award and multiple Samsung Best Paper Awards. I also hold several patents related to system optimization and embedded AI deployment. I am passionate about advancing intelligent edge computing and embedded AI, building practical solutions that combine system software and AI to power the next generation of devices.</div>
+        <div>I am a software engineer and researcher specializing in embedded platforms, operating systems, and AI-driven system software at Samsung Electronics. My work focuses on optimizing low-level system components for consumer electronics and IoT devices, including smartphones, TVs, and edge systems. I have strong expertise in Linux kernel internals, memory management, runtime scheduling, and on-device AI. I have contributed to major open-source projects such as Linux, GCC, Glibc, Android, and Tizen, and have shared my work as a speaker and reviewer at conferences like OLS, LCA, ACM/IEEE ICSE, and ACM MobiCom. My research has appeared in top-tier venues such as IEEE TMC, IEEE T-CE, IEEE ESL, ACM EuroSys, and ACM/IEEE ICSE, and I have received awards including the IEEE Chester Sall Award and multiple Samsung Best Paper Awards. I also hold several patents related to system optimization and embedded AI deployment. I am passionate about advancing intelligent edge computing and embedded AI, building practical solutions that combine system software and AI to power the next generation of devices.</div>
       </div>
       <div class="hr"></div>
       <div class="btns">
-        <a class="btn" href="./images/conf.png" target="_blank" rel="noopener">Conference Shortcut</a>
+        <a class="btn" href="/images/conf.png" target="_blank" rel="noopener">Conference Shortcut</a>
         <a class="btn" href="https://leemgs.mooo.com/open/conference/" target="_blank" rel="noopener">Open Conference Page</a>
       </div>
     </section>
@@ -483,11 +631,11 @@
         <span class="pill">Peer-reviewed</span>
       </div>
       <ol>
-        <li><b>Geunsik Lim</b>, “<a href="https://www.computer.org/csdl/journal/tm/5555/01/11640955/2iGhh3UOSwo">Practical Bounded Responsiveness Scheduling for Low-Latency Mobile Systems</a>,” IEEE Transactions on Mobile Computing (TMC) <b><code><span style="color:red;"> SCIE</span></code></b> (Accepted for Publication), Jul. 24, 2026.</li>
-        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11299084/" target="_blank" rel="noopener">User-Aware Adaptive Timer for Low-Overhead Power Management in Mobile/IoT Systems</a>,” IEEE Embedded Systems Letters (ESL) <b><code><span style="color:red;"> SCIE</span></code></b>, vol. 18, no. 6, pp. 646–649, Dec. 2026. DOI: <a href="https://doi.org/10.1109/LES.2025.3643620" target="_blank" rel="noopener">10.1109/LES.2025.3643620</a>.</li>
-        <li><b>Geunsik Lim</b>, Donghyun Kang, and Young Ik Eom, “<a href="https://ieeexplore.ieee.org/document/9237948" target="_blank" rel="noopener">Thread Evolution Kit for Optimizing Thread Operations on CE/IoT Devices</a>,” IEEE Transactions on Consumer Electronics <b><code><span style="color:red;">SCI</span></code></b>, vol. 66, issue 4, pp. 289-298, Nov. 2020.</li>
-        <li><b>Geunsik Lim</b>, Donghwa Lee, and Sang-bum Suh, “<a href="https://ieeexplore.ieee.org/document/7062593/" target="_blank" rel="noopener">Cloud-Based Content Synchronization Method for Collaborative Learning Environment</a>,” International Journal of Advanced Corporate Learning (iJAC), <code>Invited Paper</code>, vol. 8, no. 1, pp. 24-30, Mar. 2015.</li>
-        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://ieeexplore.ieee.org/document/6689690" target="_blank" rel="noopener">Virtual memory partitioning for enhancing application performance in mobile devices</a>,” IEEE Transactions on Consumer Electronics <b><code><span style="color:red;">SCI</span></code></b>, vol. 59, issue 4, pp. 786-794, Nov. 2013.</li>
+        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11299084/" target="_blank" rel="noopener">User-Aware Adaptive Timer for Low-Overhead Power Management in Mobile/IoT Systems</a>,” IEEE Embedded Systems Letters (ESL) <b><code><span style="color:red;">SCIE</span></code></b>, vol. 18, no. 6, pp. 646–649, Dec. 2026. DOI: <a href="https://doi.org/10.1109/LES.2025.3643620" target="_blank" rel="noopener">10.1109/LES.2025.3643620</a>.</li>
+        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11640955" target="_blank" rel="noopener">Practical Bounded Responsiveness Scheduling for Low-Latency Mobile Systems</a>,” IEEE Transactions on Mobile Computing (TMC) <b><code><span style="color:red;">SCIE</span></code></b>, vol. 25, no. 11, pp. 21687–21698, Nov. 2026. DOI: <a href="https://doi.org/10.1109/TMC.2026.3720413" target="_blank" rel="noopener">10.1109/TMC.2026.3720413</a>.</li>
+        <li><b>Geunsik Lim</b>, Donghyun Kang, and Young Ik Eom, “<a href="https://ieeexplore.ieee.org/document/9237948" target="_blank" rel="noopener">Thread Evolution Kit for Optimizing Thread Operations on CE/IoT Devices</a>,” IEEE Transactions on Consumer Electronics (TCE) <b><code><span style="color:red;">SCIE</span></code></b>, vol. 66, no. 4, pp. 289–298, Nov. 2020. DOI: <a href="https://doi.org/10.1109/TCE.2020.3033328" target="_blank" rel="noopener">10.1109/TCE.2020.3033328</a>.</li>
+        <li><b>Geunsik Lim</b>, Donghwa Lee, and Sang-Bum Suh, “<a href="https://doi.org/10.3991/ijac.v8i1.4410" target="_blank" rel="noopener">Cloud-Based Content Synchronization Method for Collaborative Learning Environment</a>,” International Journal of Advanced Corporate Learning (iJAC) <code>Invited Paper</code>, vol. 8, no. 1, pp. 24–30, Mar. 2015.</li>
+        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://ieeexplore.ieee.org/document/6689690" target="_blank" rel="noopener">Virtual Memory Partitioning for Enhancing Application Performance in Mobile Platforms</a>,” IEEE Transactions on Consumer Electronics (TCE) <b><code><span style="color:red;">SCIE</span></code></b>, vol. 59, no. 4, pp. 786–794, Nov. 2013. DOI: <a href="https://doi.org/10.1109/TCE.2013.6689690" target="_blank" rel="noopener">10.1109/TCE.2013.6689690</a>.</li>
       </ol>
     </section>
 
@@ -498,30 +646,29 @@
         <span class="pill">All items visible</span>
       </div>
       <ol>
-
-        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11366259" target="_blank" rel="noopener">Toward Cost-Efficient LLM Serving: A System-Level Memory Optimization Approach</a>,” IEEE Consumer Communications & Networking Conference (CCNC) 2026, Jan-2026. <b><code><span style="color:red;">High-quality </span></code></b></li>
-        <li><b>Geunsik Lim</b>, Donghyun Kang, MyungJoo Ham, and Young Ik Eom, “<a href="https://dl.acm.org/doi/abs/10.1145/3570361.3592518" target="_blank" rel="noopener">SWAM: Revisiting Swap and OOMK for Improving Application Responsiveness on Mobile Devices</a>,” MobiCom 2023 (29th Annual International Conference On Mobile Computing And Networking), May-2023. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li><b>Geunsik Lim</b>, MyungJoo Ham, Jijoong Moon, and Wook Song, “<a href="https://arxiv.org/abs/2101.07961" target="_blank" rel="noopener">LightSys: Lightweight and Efficient CI System for Improving Integration Speed of Software</a>,” 43rd ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Madrid, Spain, May. 2021. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li><b>Geunsik Lim</b>, MyungJoo Ham, Jijoong Moon, Wook Song, Sangjung Woo, and Sewon Oh, “<a href="https://ieeexplore.ieee.org/document/8662017" target="_blank" rel="noopener">TAOS-CI: Lightweight & Modular Continuous Integration System for Edge Computing</a>,” 37th IEEE International Conference on Consumer Electronics (ICCE), Las Vegas, USA, Jan. 2019.</li>
+        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11366259" target="_blank" rel="noopener">Toward Cost-Efficient LLM Serving: A System-Level Memory Optimization Approach</a>,” IEEE Consumer Communications &amp; Networking Conference (CCNC) 2026, Jan. 2026. <b><code><span style="color:red;">High-quality</span></code></b></li>
+        <li><b>Geunsik Lim</b>, Donghyun Kang, MyungJoo Ham, and Young Ik Eom, “<a href="https://dl.acm.org/doi/abs/10.1145/3570361.3592518" target="_blank" rel="noopener">SWAM: Revisiting Swap and OOMK for Improving Application Responsiveness on Mobile Devices</a>,” MobiCom 2023 (29th Annual International Conference on Mobile Computing and Networking), May 2023. <b><code><span style="color:red;">Top-tier</span></code></b></li>
+        <li><b>Geunsik Lim</b>, MyungJoo Ham, Jijoong Moon, and Wook Song, “<a href="https://arxiv.org/abs/2101.07961" target="_blank" rel="noopener">LightSys: Lightweight and Efficient CI System for Improving Integration Speed of Software</a>,” 43rd ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Madrid, Spain, May 2021. <b><code><span style="color:red;">Top-tier</span></code></b></li>
+        <li><b>Geunsik Lim</b>, MyungJoo Ham, Jijoong Moon, Wook Song, Sangjung Woo, and Sewon Oh, “<a href="https://ieeexplore.ieee.org/document/8662017" target="_blank" rel="noopener">TAOS-CI: Lightweight &amp; Modular Continuous Integration System for Edge Computing</a>,” 37th IEEE International Conference on Consumer Electronics (ICCE), Las Vegas, USA, Jan. 2019.</li>
         <li><b>Geunsik Lim</b> and MyungJoo Ham, “<a href="https://dl.acm.org/doi/10.1145/2901318.2901320" target="_blank" rel="noopener">BB: Booting Booster for Consumer Electronics with Modern OS</a>,” The European Conference on Computer Systems (EuroSys), London, UK, Apr. 2016. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li><b>Geunsik Lim</b> and  MyungJoo Ham, “<a href="https://www.usenix.org/conference/atc15/call-for-talks" target="_blank" rel="noopener">Faster Booting in Consumer Electronics</a>,” USENIX Annual Technical Conference (ATC), <b>Practitioner Talk</b>, Santa Clara city, CA, USA, Jul. 2015. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li><b>Geunsik Lim</b> and  MyungJoo Ham, “<a href="https://www.usenix.org/conference/atc15/technical-session/presentation/lim" target="_blank" rel="noopener">Faster Booting in Consumer Electronics</a>,” USENIX Annual Technical Conference (ATC), <b>Poster</b>, Santa Clara city, CA, USA, Jul. 2015. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li><b>Geunsik Lim</b>, Jae-young Hwang, Kyungmin Park, and Sang-Bum Suh, “<a href="https://www.computer.org/csdl/proceedings-article/icmu/2015/07061058/12OmNzEVRWV" target="_blank" rel="noopener">Enhancing Init Scheme for Improving Bootup Time in Mobile Devices</a>,” IEEE International Conference on Mobile Computing and Ubiquitous Networking (ICMU), <b>Invited Session Chair</b>, Hakodate City, Hokkaido, Japan, Jan. 2015. Accepted (Acceptance Rate: 28%).</li>
-        <li><b>Geunsik Lim</b>, Downghwa Lee, and Sang-Bum Suh, “<a href="https://arxiv.org/abs/2101.08891" target="_blank" rel="noopener">Cloud-Based Content Cooperation System to Assist Collaborative Learning Environment</a>,” IEEE International Conference on Teaching, Assessment, and Learning for Engineering (TALE), <b>Invited Session Chair</b>, Wellington, New Zealand, Dec. 2014. Accepted (Acceptance Rate: 34%).</li>
-        <li><b>Geunsik Lim</b> and Sang-Bum Suh, “<a href="https://arxiv.org/pdf/2101.09284" target="_blank" rel="noopener">User-Level memory scheduler for optimizing application performance in NUMA-based multicore systems</a>,” IEEE International Conference on Software Engineering and Service Science (IEEE ICSESS), Beijing, China, Jun. 2014. (Acceptance Rate: 27%).</li>
-        <li><b>Geunsik Lim</b>, Minho Lee, R.J.W.E. Lahaye, and Young Ik Eom, “<a href="https://arxiv.org/abs/2101.08887" target="_blank" rel="noopener">Distributed compilation system for high-speed software build processes</a>,” IEEE International Conference on Big Data and Smart Computing (BigComp), Bangkok, Thailand, Jan. 2014.</li>
-        <li><b>Geunsik Lim</b>, Young Ik Eom, “<a href="https://www.youtube.com/watch?v=Gyy-JhBvxyc" target="_blank" rel="noopener">Accelerating software compilation using HTCondor and Distcc</a>,” Linux Conference on Australia (LCA), “Developer, Testing, Release and CI Automation” Miniconference, Perth, Australia, Jan. 2014. <code>Talk video</code></li>
-        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://arxiv.org/abs/2101.08885" target="_blank" rel="noopener">User-aware power management for mobile devices</a>,” IEEE Global Conference on Consumer Electronics (GCCE), Tokyo, Japan, Oct. 2013.</li>
-        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://arxiv.org/abs/2101.10707" target="_blank" rel="noopener">Enhancing application performance by memory partitioning in Android platforms</a>,” 31st IEEE International Conference on Consumer Electronics (ICCE), Las Vegas, USA, Jan. 2013.</li>
-        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://cosmoss-jigu.github.io/pages/pubs/thrfw-lim-ietbic12.pdf" target="_blank" rel="noopener">Optimized lightweight thread framework for mobile devices</a>,” 3rd International Conference of Institution of Engineering and Technology [IET] Brunei Darussalam, Brunei, Sep. 2012.</li>
-        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://arxiv.org/abs/2101.09359" target="_blank" rel="noopener">Load-balancing for improving user responsiveness on multicore-based embedded systems</a>,” 14th Linux Symposium (OLS), Ottawa, Canada, Jul. 2012.</li>
-        <li><b>Geunsik Lim</b>, Hyun-Jin Choi, Sang-Bum Suh, “<a href="https://www.kernel.org/doc/ols/2011/ols2011-lim.pdf" target="_blank" rel="noopener">NPTL Optimization for Lightweight Embedded Devices</a>,” 13th Linux Symposium (OLS), Ottawa, Canada, Jun-13-2011.</li>
-        <li><b>Geunsik Lim</b>, Jupyung Lee, Sangbum Suh, “<a href="https://www.kernel.org/doc/ols/2010/ols2010-pages-177-188.pdf" target="_blank" rel="noopener">Deploying Preemptible Linux in the Latest Samsung Camcorder</a>,” 12th Linux Symposium (OLS), Ottawa, Canada, Jul-13-2010.</li>
-        <li><b>Geunsik Lim</b>, “Android Platform on S3C6410 board,” 3G Mobile Phone Design Conference, Simcheon/Hongkong, China, 2009.</li>
+        <li><b>Geunsik Lim</b> and MyungJoo Ham, “<a href="https://www.usenix.org/conference/atc15/technical-session/presentation/lim" target="_blank" rel="noopener">Faster Booting in Consumer Electronics</a>,” USENIX Annual Technical Conference (ATC), <b>Practitioner Talk</b>, Santa Clara, CA, USA, Jul. 2015. <b><code><span style="color:red;">Top-tier</span></code></b></li>
+        <li><b>Geunsik Lim</b> and MyungJoo Ham, “<a href="https://www.usenix.org/conference/atc15/technical-session/presentation/lim" target="_blank" rel="noopener">Faster Booting in Consumer Electronics</a>,” USENIX Annual Technical Conference (ATC), <b>Poster</b>, Santa Clara, CA, USA, Jul. 2015. <b><code><span style="color:red;">Top-tier</span></code></b></li>
+        <li><b>Geunsik Lim</b>, Jae-young Hwang, Kyungmin Park, and Sang-Bum Suh, “<a href="https://www.computer.org/csdl/proceedings-article/icmu/2015/07061058/12OmNzEVRWV" target="_blank" rel="noopener">Enhancing Init Scheme for Improving Bootup Time in Mobile Devices</a>,” IEEE International Conference on Mobile Computing and Ubiquitous Networking (ICMU), <b>Invited Session Chair</b>, Hakodate, Hokkaido, Japan, Jan. 2015. Accepted (Acceptance Rate: 28%).</li>
+        <li><b>Geunsik Lim</b>, Donghwa Lee, and Sang-Bum Suh, “<a href="https://arxiv.org/abs/2101.08891" target="_blank" rel="noopener">Cloud-Based Content Cooperation System to Assist Collaborative Learning Environment</a>,” IEEE International Conference on Teaching, Assessment, and Learning for Engineering (TALE), <b>Invited Session Chair</b>, Wellington, New Zealand, Dec. 2014. Accepted (Acceptance Rate: 34%).</li>
+        <li><b>Geunsik Lim</b> and Sang-Bum Suh, “<a href="https://arxiv.org/pdf/2101.09284" target="_blank" rel="noopener">User-Level Memory Scheduler for Optimizing Application Performance in NUMA-Based Multicore Systems</a>,” IEEE International Conference on Software Engineering and Service Science (IEEE ICSESS), Beijing, China, Jun. 2014. (Acceptance Rate: 27%).</li>
+        <li><b>Geunsik Lim</b>, Minho Lee, R.J.W.E. Lahaye, and Young Ik Eom, “<a href="https://arxiv.org/abs/2101.08887" target="_blank" rel="noopener">Distributed Compilation System for High-Speed Software Build Processes</a>,” IEEE International Conference on Big Data and Smart Computing (BigComp), Bangkok, Thailand, Jan. 2014.</li>
+        <li><b>Geunsik Lim</b> and Young Ik Eom, “<a href="https://www.youtube.com/watch?v=Gyy-JhBvxyc" target="_blank" rel="noopener">Accelerating Software Compilation Using HTCondor and Distcc</a>,” Linux Conference Australia (LCA), “Developer, Testing, Release and CI Automation” Miniconference, Perth, Australia, Jan. 2014. <code>Talk video</code></li>
+        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://arxiv.org/abs/2101.08885" target="_blank" rel="noopener">User-Aware Power Management for Mobile Devices</a>,” IEEE Global Conference on Consumer Electronics (GCCE), Tokyo, Japan, Oct. 2013.</li>
+        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://arxiv.org/abs/2101.10707" target="_blank" rel="noopener">Enhancing Application Performance by Memory Partitioning in Android Platforms</a>,” 31st IEEE International Conference on Consumer Electronics (ICCE), Las Vegas, USA, Jan. 2013.</li>
+        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://cosmoss-jigu.github.io/pages/pubs/thrfw-lim-ietbic12.pdf" target="_blank" rel="noopener">Optimized Lightweight Thread Framework for Mobile Devices</a>,” 3rd International Conference of Institution of Engineering and Technology [IET] Brunei Darussalam, Brunei, Sep. 2012.</li>
+        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://arxiv.org/abs/2101.09359" target="_blank" rel="noopener">Load-Balancing for Improving User Responsiveness on Multicore-Based Embedded Systems</a>,” 14th Linux Symposium (OLS), Ottawa, Canada, Jul. 2012.</li>
+        <li><b>Geunsik Lim</b>, Hyun-Jin Choi, and Sang-Bum Suh, “<a href="https://www.kernel.org/doc/ols/2011/ols2011-lim.pdf" target="_blank" rel="noopener">NPTL Optimization for Lightweight Embedded Devices</a>,” 13th Linux Symposium (OLS), Ottawa, Canada, Jun. 2011.</li>
+        <li><b>Geunsik Lim</b>, Jupyung Lee, and Sang-Bum Suh, “<a href="https://www.kernel.org/doc/ols/2010/ols2010-pages-177-188.pdf" target="_blank" rel="noopener">Deploying Preemptible Linux in the Latest Samsung Camcorder</a>,” 12th Linux Symposium (OLS), Ottawa, Canada, Jul. 2010.</li>
+        <li><b>Geunsik Lim</b>, “Android Platform on S3C6410 Board,” 3G Mobile Phone Design Conference, Shenzhen/Hong Kong, China, 2009.</li>
         <li><b>Geunsik Lim</b>, “Android Platform on X86 Netbook,” Beijing Asia Pacific Android Conference (APAC), Beijing, China, 2009.</li>
-        <li><b>Geunsik Lim</b>, “Android Platform on X86 Netbook,” Shanghai Asia Pacific Android Conference (APAC), 2009, Shanghai, China.</li>
-        <li><b>Geunsik Lim</b>, “Mobile Experience with Linux (Android Internals and Prototype on S3c6410),” Linux Conference on Australia (LCA), Mobile Miniconference, Tasmania, Australia, Jan. 2009.</li>
-        <li><b>Geunsik Lim</b>, “Linux-Based Open Mobile Platform: Android features and Enhancement,” International Symposium on Embedded Technology (ISET), Daegu, Korea, 2008.</li>
+        <li><b>Geunsik Lim</b>, “Android Platform on X86 Netbook,” Shanghai Asia Pacific Android Conference (APAC), Shanghai, China, 2009.</li>
+        <li><b>Geunsik Lim</b>, “Mobile Experience with Linux (Android Internals and Prototype on S3C6410),” Linux Conference Australia (LCA), Mobile Miniconference, Tasmania, Australia, Jan. 2009.</li>
+        <li><b>Geunsik Lim</b>, “Linux-Based Open Mobile Platform: Android Features and Enhancement,” International Symposium on Embedded Technology (ISET), Daegu, Korea, 2008.</li>
       </ol>
     </section>
 
@@ -533,8 +680,8 @@
       </div>
       <ol>
         <li>Alexander K. Saeri, Jess Graham, Michael Noetel, Peter Slattery, Dennis Ah-king, Edla Aittokallio, Ibitola Akindehin, Abbas Al Mahdi, Elie Alhajjar, Rafael Andersson Lipcsey, et al., including <b>Geunsik Lim</b>, “<a href="https://arxiv.org/abs/2606.04490" target="_blank" rel="noopener">Prioritization of Risks from Artificial Intelligence: A Delphi Study of 272 International Experts</a>,” arXiv preprint arXiv:2606.04490, Jun. 2026. <code>Delphi Expert Evaluator &middot; Co-author</code></li>
-        <li>MyungJoo Ham, Jijoong Moon, <b>Geunsik Lim</b>, Jaeyun Jung, Hyoungjoo Ahn, Wook Song, Sangjung Woo, Parichay Kapoor, Dongju Chae, Gichan Jang, Yongjoo Ahn, and Jihoon Lee, “<a href="https://arxiv.org/abs/2101.06371" target="_blank" rel="noopener">Nnstreamer: Efficient and Agile Development of On-Device AI System</a>,” 43rd ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Madrid, Spain, May. 2021. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li>MyungJoo Ham and <b>Geunsik Lim</b>, “<a href="https://dl.acm.org/doi/10.1109/ICSE-SEIP.2019.00023" target="_blank" rel="noopener">Making Configurable and Unified Platform, Ready for Broader Future Devices</a>,” 41st ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Montreal, QC, Canada, May. 2019. <b><code><span style="color:red;">Top-tier</span></code></b></li>
+        <li>MyungJoo Ham, Jijoong Moon, <b>Geunsik Lim</b>, Jaeyun Jung, Hyoungjoo Ahn, Wook Song, Sangjung Woo, Parichay Kapoor, Dongju Chae, Gichan Jang, Yongjoo Ahn, and Jihoon Lee, “<a href="https://arxiv.org/abs/2101.06371" target="_blank" rel="noopener">Nnstreamer: Efficient and Agile Development of On-Device AI System</a>,” 43rd ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Madrid, Spain, May 2021. <b><code><span style="color:red;">Top-tier</span></code></b></li>
+        <li>MyungJoo Ham and <b>Geunsik Lim</b>, “<a href="https://dl.acm.org/doi/10.1109/ICSE-SEIP.2019.00023" target="_blank" rel="noopener">Making Configurable and Unified Platform, Ready for Broader Future Devices</a>,” 41st ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Montreal, QC, Canada, May 2019. <b><code><span style="color:red;">Top-tier</span></code></b></li>
       </ol>
     </section>
 
@@ -545,10 +692,10 @@
         <span class="pill">All items visible</span>
       </div>
       <ol>
-        <li><b>Geunsik Lim</b>, MyungJoo Ham, and Jaeyun Jung, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09289753" target="_blank" rel="noopener">VTS: Virtual Testbed System for Cloud-based On-Device AI Application</a>,” KIISE Transactions on Computing Practices : Computing Practices and Letter (CPL), vol. 26, No. 1, Jan. 2020. https://doi.org/10.5626/KTCP.2020.26.1.12. <code>Invited Paper</code></li>
-        <li><b>Geunsik Lim</b>, Dong Hyun Kang, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09277389" target="_blank" rel="noopener">CPU Mediator for Optimizing Thread Operations on IoT Devices</a>,” KIISE Transactions on Computing Practices : Computing Practices and Letter (CPL), vol. 25, No. 12, Dec. 2019. https://doi.org/10.5626/KTCP.2019.25.12.616. <code>Invited Paper</code></li>
-        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02257901" target="_blank" rel="noopener">Resource management framework for improving thread performance on mobile platform</a>,” Journal of the Korean Institute of Information Scientists and Engineers (Journal of KIISE) : Computer Systems and Theory, vol. 40, issue 5, Oct. 2013.</li>
-        <li><b>Geunsik Lim</b>, Seho Lee, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02194664" target="_blank" rel="noopener">Task parallelism system of application for multicore-based mobile platform</a>,” Journal of Korea Information and Communications Society (Journal of KICS), vol.38, issue 6, May 2013. <code>Invited Paper</code></li>
+        <li><b>Geunsik Lim</b>, MyungJoo Ham, and Jaeyun Jung, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09289753" target="_blank" rel="noopener">VTS: Virtual Testbed System for Cloud-Based On-Device AI Application</a>,” KIISE Transactions on Computing Practices (KIISE-CPL) <code>Invited Paper</code>, vol. 26, no. 1, pp. 12–19, Jan. 2020. DOI: <a href="https://doi.org/10.5626/KTCP.2020.26.1.12" target="_blank" rel="noopener">10.5626/KTCP.2020.26.1.12</a>.</li>
+        <li><b>Geunsik Lim</b>, Donghyun Kang, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09277389" target="_blank" rel="noopener">CPU Mediator for Optimizing Thread Operations on IoT Devices</a>,” KIISE Transactions on Computing Practices (KIISE-CPL) <code>Invited Paper</code>, vol. 25, no. 12, pp. 616–621, Dec. 2019. DOI: <a href="https://doi.org/10.5626/KTCP.2019.25.12.616" target="_blank" rel="noopener">10.5626/KTCP.2019.25.12.616</a>.</li>
+        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02257901" target="_blank" rel="noopener">Resource Management Framework for Improving Thread Performance on Mobile Platform</a>,” Journal of the Korean Institute of Information Scientists and Engineers (Journal of KIISE): Computer Systems and Theory, vol. 40, no. 5, Oct. 2013.</li>
+        <li><b>Geunsik Lim</b>, Seho Lee, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02194664" target="_blank" rel="noopener">Task Parallelism System of Application for Multicore-Based Mobile Platform</a>,” Journal of Korea Information and Communications Society (Journal of KICS), vol. 38, no. 6, May 2013. <code>Invited Paper</code></li>
       </ol>
     </section>
 
@@ -559,18 +706,18 @@
         <span class="pill">All items visible</span>
       </div>
       <ol>
-        <li><b>Geunsik Lim</b> and Young Ik Eom, “<a href="https://www.cseric.or.kr/literature/ser_view.php?SnxGubun=INME&mode=total&searchCate=literature&literature=Y&more=Y&research=Y&pg=1&gu=INME000G0&cmd=qryview&SnxIndxNum=217617&rownum=1&totalCnt=7&q1_t=R2V1bnNpayBMaW0=&listUrl=L2xpdGVyYXR1cmUvcmVzdWx0LnBocD9TbnhHdWJ1bj1JTk1FJm1vZGU9dG90YWwmc2VhcmNoQ2F0ZT1saXRlcmF0dXJlJmxpdGVyYXR1cmU9WSZxMT1HZXVuc2lrJTIwTGltJm1vcmU9WSZmMT1NTiZyZXNlYXJjaD1ZJnBnPTE=&f1=MN&q1=Geunsik%20Lim" target="_blank" rel="noopener">Analysis of the Impact of OS Memory Management Policy on the Buildup of Large-scale Software</a>,” Proc. of KIISE Korea Computer Congress (KCC), Jul. 2020.</li>
-        <li><b>Geunsik Lim</b>, Dong Hyun Kang, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763176" target="_blank" rel="noopener">Optimizing Thread Operation for IoT Application</a>,” Proc. of KIISE Korea Computer Congress (KCC), <code>Excellent Presentation Paper Award</code>, Jun. 2019.</li>
-        <li><b>Geunsik Lim</b>, MyungJoo Ham, and Jaeyun Jung, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763184" target="_blank" rel="noopener">Cloud-based Testbed for On-Device AI Application</a>,” Proc. of KIISE Korea Computer Congress (KCC), <code>Excellent Presentation Paper Award</code>, Jun. 2019.</li>
-        <li><b>Geunsik Lim</b> and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02386258" target="_blank" rel="noopener">UNAS: User-space NUMA-aware scheduler for optimizing memory utilization and performance</a>,” Proc. of KICS Winter Conference, Jan. 2014.</li>
-        <li><b>Geunsik Lim</b>, Taehun Kim, R.J.W.E. Lahaye, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02323285" target="_blank" rel="noopener">HTCondor-based distributed compiler network</a>,” Proc. of KIISE Fall Conference, <code>Excellent Paper Award</code>, Nov. 2013.</li>
-        <li><b>Geunsik Lim</b>, Keonwoo Kim, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02408475" target="_blank" rel="noopener">Notrace32-based real-time remote debugging method for optimization of mobile OS</a>,” Proc. of KICS Summer Conference, Jun. 2013.</li>
-        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02217431" target="_blank" rel="noopener">Dynamic thread scheduling framework for improving user responsiveness</a>,” Proc. of KIISE Korea Computer Congress, Jun. 2013.</li>
-        <li><b>Geunsik Lim</b>, Younghyun Joo, and Young Ik Eom, “CoCloud: Revision control based collaborative cloud system for contents cooperation,” Proc. of KICS Joint Conference on Communications and Information, May 2013.</li>
-        <li><b>Geunsik Lim</b>, Seho Lee, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02135946" target="_blank" rel="noopener">BioMP: Migrating OpenMP into Bionic library for Android platform based on ARM multicore</a>,” Proc. of KICS Winter Conference, <code>Excellent Paper Award</code>, Jan. 2013.</li>
-        <li><b>Geunsik Lim</b>, Keonwoo Kim, and Young Ik Eom, “Notrace32: Tracing technology to analyze kernel of Android platform in real-time,” Proc. of KIISE Summer Workshop on Computer Communications, Information Network Society, Aug. 2012.</li>
-        <li><b>Geunsik Lim</b> “Android Platform Internals”, 3rd CELF Korea Technical Jamboree, 2008, Seoul, Korea</li>
-        <li><b>Geunsik Lim</b> “Opensource Business Model and Android Platform”, KIPA (Korea IT Industry Promotion Agency), 2008, Seoul, Korea</li>
+        <li><b>Geunsik Lim</b> and Young Ik Eom, “Analysis of the Impact of OS Memory Management Policy on the Buildup of Large-Scale Software,” Proc. of KIISE Korea Computer Congress (KCC), Jul. 2020.</li>
+        <li><b>Geunsik Lim</b>, Donghyun Kang, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763176" target="_blank" rel="noopener">Optimizing Thread Operation for IoT Application</a>,” Proc. of KIISE Korea Computer Congress (KCC), <code>Excellent Presentation Paper Award</code>, Jun. 2019.</li>
+        <li><b>Geunsik Lim</b>, MyungJoo Ham, and Jaeyun Jung, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763184" target="_blank" rel="noopener">Cloud-Based Testbed for On-Device AI Application</a>,” Proc. of KIISE Korea Computer Congress (KCC), <code>Excellent Presentation Paper Award</code>, Jun. 2019.</li>
+        <li><b>Geunsik Lim</b> and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02386258" target="_blank" rel="noopener">UNAS: User-Space NUMA-Aware Scheduler for Optimizing Memory Utilization and Performance</a>,” Proc. of KICS Winter Conference, Jan. 2014.</li>
+        <li><b>Geunsik Lim</b>, Taehun Kim, R.J.W.E. Lahaye, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02323285" target="_blank" rel="noopener">HTCondor-Based Distributed Compiler Network</a>,” Proc. of KIISE Fall Conference, <code>Excellent Paper Award</code>, Nov. 2013.</li>
+        <li><b>Geunsik Lim</b>, Keonwoo Kim, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02408475" target="_blank" rel="noopener">Notrace32-Based Real-Time Remote Debugging Method for Optimization of Mobile OS</a>,” Proc. of KICS Summer Conference, Jun. 2013.</li>
+        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02217431" target="_blank" rel="noopener">Dynamic Thread Scheduling Framework for Improving User Responsiveness</a>,” Proc. of KIISE Korea Computer Congress, Jun. 2013.</li>
+        <li><b>Geunsik Lim</b>, Younghyun Joo, and Young Ik Eom, “CoCloud: Revision Control Based Collaborative Cloud System for Contents Cooperation,” Proc. of KICS Joint Conference on Communications and Information, May 2013.</li>
+        <li><b>Geunsik Lim</b>, Seho Lee, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02135946" target="_blank" rel="noopener">BioMP: Migrating OpenMP into Bionic Library for Android Platform Based on ARM Multicore</a>,” Proc. of KICS Winter Conference, <code>Excellent Paper Award</code>, Jan. 2013.</li>
+        <li><b>Geunsik Lim</b>, Keonwoo Kim, and Young Ik Eom, “Notrace32: Tracing Technology to Analyze Kernel of Android Platform in Real-Time,” Proc. of KIISE Summer Workshop on Computer Communications, Information Network Society, Aug. 2012.</li>
+        <li><b>Geunsik Lim</b>, “Android Platform Internals,” 3rd CELF Korea Technical Jamboree, Seoul, Korea, 2008.</li>
+        <li><b>Geunsik Lim</b>, “Open-Source Business Model and Android Platform,” KIPA (Korea IT Industry Promotion Agency), Seoul, Korea, 2008.</li>
       </ol>
     </section>
 
@@ -581,18 +728,18 @@
         <span class="pill">All items visible</span>
       </div>
       <ol>
-        <li><b>Geunsik Lim</b> “Task parallelism with KTC & Bionic/OpenMP for Multicore-Based Android”, 11th Korea Android Conference, 2013, www.kandroid.org</li>
-        <li><b>Geunsik Lim</b> “Multicore-Based Memory Issues and Development Tips on ICS”, Samsung Developer Day 2012 (Galaxy S III), Samsung Electronics, Seoul, Korea</li>
-        <li><b>Geunsik Lim</b> “Solving memory leak to avoid LMK operation of Android applications: Valgrind on ARM”, 9th Korea Android Conference, 2012, www.kandroid.org</li>
-        <li><b>Geunsik Lim</b> “Issues that smart device platform developers must know”, Smart Device Developer Conf, KOSTA(Korea Software Technology Association)/MDS Technology, Seoul, Korea, 2011</li>
-        <li><b>Geunsik Lim</b> “Android Kernel Debugging : Ftrace”, 8th Korea Android Conference, 2011, www.kandroid.org</li>
-        <li><b>Geunsik Lim</b> “Android Network and Enhancement”, 7th Korea Android Conference, 2011, www.kandroid.org</li>
-        <li><b>Geunsik Lim</b> “Chrome WebOS Based on Cloud Computing”, 6th Korea Android Conference, 2010, www.kandroid.org</li>
-        <li><b>Geunsik Lim</b> “Optimization Android Performance with GCC Compiler”, 5th Korea Android Conference, 2010, www.kandroid.org</li>
-        <li><b>Geunsik Lim</b> “Prelink and Preload Based Zygote Analysis”, 4th Korea Android Conference, 2009, www.kandroid.org</li>
-        <li><b>Geunsik Lim</b> “Understanding repo to manage android full sources”, 3rd Korea Android Conference, 2009, www.kandroid.org</li>
-        <li><b>Geunsik Lim</b> “Android Porting and Understanding Development Process”, 2nd Korea Android Conference, 2008, www.kandroid.org</li>
-        <li><b>Geunsik Lim</b> “Linux Based Android Kernel Issues”, 1st Korea Android Conference, 2008, www.kandroid.org</li>
+        <li><b>Geunsik Lim</b>, “Task Parallelism with KTC &amp; Bionic/OpenMP for Multicore-Based Android,” 11th Korea Android Conference, 2013, www.kandroid.org.</li>
+        <li><b>Geunsik Lim</b>, “Multicore-Based Memory Issues and Development Tips on ICS,” Samsung Developer Day 2012 (Galaxy S III), Samsung Electronics, Seoul, Korea.</li>
+        <li><b>Geunsik Lim</b>, “Solving Memory Leak to Avoid LMK Operation of Android Applications: Valgrind on ARM,” 9th Korea Android Conference, 2012, www.kandroid.org.</li>
+        <li><b>Geunsik Lim</b>, “Issues That Smart Device Platform Developers Must Know,” Smart Device Developer Conf, KOSTA (Korea Software Technology Association)/MDS Technology, Seoul, Korea, 2011.</li>
+        <li><b>Geunsik Lim</b>, “Android Kernel Debugging: Ftrace,” 8th Korea Android Conference, 2011, www.kandroid.org.</li>
+        <li><b>Geunsik Lim</b>, “Android Network and Enhancement,” 7th Korea Android Conference, 2011, www.kandroid.org.</li>
+        <li><b>Geunsik Lim</b>, “Chrome WebOS Based on Cloud Computing,” 6th Korea Android Conference, 2010, www.kandroid.org.</li>
+        <li><b>Geunsik Lim</b>, “Optimizing Android Performance with GCC Compiler,” 5th Korea Android Conference, 2010, www.kandroid.org.</li>
+        <li><b>Geunsik Lim</b>, “Prelink and Preload Based Zygote Analysis,” 4th Korea Android Conference, 2009, www.kandroid.org.</li>
+        <li><b>Geunsik Lim</b>, “Understanding repo to Manage Android Full Sources,” 3rd Korea Android Conference, 2009, www.kandroid.org.</li>
+        <li><b>Geunsik Lim</b>, “Android Porting and Understanding Development Process,” 2nd Korea Android Conference, 2008, www.kandroid.org.</li>
+        <li><b>Geunsik Lim</b>, “Linux Based Android Kernel Issues,” 1st Korea Android Conference, 2008, www.kandroid.org.</li>
       </ol>
     </section>
 
@@ -603,14 +750,14 @@
         <span class="pill">All items visible</span>
       </div>
       <ol>
-        <li><b>Geunsik Lim</b>, “A method and a lightweight and efficient code inspection system for continuous software integration”, 2020</li>
-        <li><b>Geunsik Lim</b>, “Virtual Testbed System for Cloud-based On-Device AI Application”, 2019</li>
-        <li><b>Geunsik Lim</b>, “A method and configurable system for generating User-defined software platform image”, 2017</li>
-        <li><b>Geunsik Lim</b>, “Enhancing application performance with virtual memory partitioning technique”, 2013</li>
-        <li><b>Geunsik Lim</b>, “Operation Zone Based SMP Scheduler for Effective Task Migration on Multicore Systems”, 2012</li>
-        <li><b>Geunsik Lim</b>, Myung-June Jung, Sang-Bum Suh, Sung-Min Lee, “Apparatus and method for snapshot image segmentation”, Application number 13/105,007, US 2012/0101996</li>
-        <li><b>Geunsik Lim</b>, “Apparatus and method for managing memory in consideration of user response time”, European Patent Application EP2386957, EP20110165602, Publication Date 11/16/2011</li>
-        <li><b>Geunsik Lim</b>, Sang-bum Suh, Ju-pyung Lee, “Apparatus and method for managing memory”, United States Patent Application 20110283080, Publication Date 11/17/2011</li>
+        <li><b>Geunsik Lim</b>, “A Method and a Lightweight and Efficient Code Inspection System for Continuous Software Integration,” 2020.</li>
+        <li><b>Geunsik Lim</b>, “Virtual Testbed System for Cloud-Based On-Device AI Application,” 2019.</li>
+        <li><b>Geunsik Lim</b>, “A Method and Configurable System for Generating User-Defined Software Platform Image,” 2017.</li>
+        <li><b>Geunsik Lim</b>, “Enhancing Application Performance with Virtual Memory Partitioning Technique,” 2013.</li>
+        <li><b>Geunsik Lim</b>, “Operation Zone Based SMP Scheduler for Effective Task Migration on Multicore Systems,” 2012.</li>
+        <li><b>Geunsik Lim</b>, Myung-June Jung, Sang-Bum Suh, and Sung-Min Lee, “<a href="https://patents.google.com/patent/US20120101996A1/en" target="_blank" rel="noopener">Apparatus and Method for Snapshot Image Segmentation</a>,” Application number 13/105,007, US 2012/0101996 A1.</li>
+        <li><b>Geunsik Lim</b>, “<a href="https://patents.google.com/patent/EP2386957A1/en" target="_blank" rel="noopener">Apparatus and Method for Managing Memory in Consideration of User Response Time</a>,” European Patent Application EP2386957, EP20110165602, Publication Date Nov. 16, 2011.</li>
+        <li><b>Geunsik Lim</b>, Sang-Bum Suh, and Ju-Pyung Lee, “<a href="https://patents.google.com/patent/US20110283080A1/en" target="_blank" rel="noopener">Apparatus and Method for Managing Memory</a>,” United States Patent Application 2011/0283080 A1, Publication Date Nov. 17, 2011.</li>
       </ol>
     </section>
 
@@ -621,7 +768,7 @@
         <span class="pill">All items visible</span>
       </div>
       <ol>
-        <li>Paul E. McKenney, “<a href="https://www.semanticscholar.org/paper/When-Do-Real-Time-Systems-Need-Multiple-CPUs-McKenney/a09afb2a5ea136b7ad248bd8e42d70df327cd6b4" target="_blank" rel="noopener">When Do Real Time Systems Need Multiple CPUs?</a>”, IBM Linux Technology Center, Real Time Linux Workshops 2010, Oct-24-2010, <a href="https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html" target="_blank" rel="noopener">perf-book (PDF)</a>, <a href="https://github.com/paulmckrcu/perfbook" target="_blank" rel="noopener">perf-book (GitHub)</a></li>
+        <li>Paul E. McKenney, “<a href="https://www.semanticscholar.org/paper/When-Do-Real-Time-Systems-Need-Multiple-CPUs-McKenney/a09afb2a5ea136b7ad248bd8e42d70df327cd6b4" target="_blank" rel="noopener">When Do Real-Time Systems Need Multiple CPUs?</a>,” IBM Linux Technology Center, Real Time Linux Workshops 2010, Oct. 24, 2010, <a href="https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html" target="_blank" rel="noopener">perf-book (PDF)</a>, <a href="https://github.com/paulmckrcu/perfbook" target="_blank" rel="noopener">perf-book (GitHub)</a>.</li>
       </ol>
     </section>
 
@@ -632,23 +779,23 @@
         <span class="pill">All items visible</span>
       </div>
       <ol>
-        <li><b><a href="https://www.ikld.kr/news/articleView.html?idxno=308958" target="_blank" rel="noopener">Popularity Award</a></b>, <a href="https://aem-auth-prod.mathworks.com/content/mathworks/blueprint/default/campaigns/products/matlab-ai-model-challenge/awards.html?wcmmode=disabled" target="_blank" rel="noopener">MathWorks Korea</a>, <a href="https://www.ikld.kr/news/articleView.html?idxno=308958" target="_blank" rel="noopener">'2025 MatLab AI Model Challenge’</a>, Feb-27-2025</li>
-        <li><b>Samsung Best Paper Award 2023</b>, <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a> Samsung Electronics, "SWAM: Revisiting Swap and OOMK for Improving Application Responsiveness on Mobile Devices", Seoul, KR, Sep-02-2023, <code>Silver Award</code></li>
-        <li><b>Long Service Award</b> from Samsung Electronics, <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, Jan-03-2023, <code>20 Years Long Service Award</code></li>
-        <li><b><a href="https://www.e4ds.com/make/contest/contest_winner.asp?ctidx=7" target="_blank" rel="noopener">Gold Winner</a></b> from ST Micro Electronics Korea, "STM32 Quest Challenge: STM32Cube.AI Recognition 2022", <a href="https://www.e4ds.com/" target="_blank" rel="noopener">E4ds</a>, Nove-06-2022</li>
-        <li><b>1st Opensource Award</b> from Opensource Source Group, Samsung Research, "Inner-source with Opensource culture for the 2021 year", <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, Nov-20-2021, <code>Open Source Award (Personal sector)</code></li>
-        <li><b>1st Opensource Award</b> from Opensource Source Group, Samsung Research, "Best practice with opensource for the 2021 year", <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, Nov-20-2021, <code>Open Source Award (Team sector)</code></li>
-        <li><b>Samsung Best Paper Award 2021</b>, <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a> Samsung Electronics, "Nnstreamer: Efficient and Agile Development of On-Device AI System", Seoul, KR, Nov-08-2021, <code>Gold Award</code></li>
-        <li><b>Embedded Software Industry 有功 褒賞 (Meritorious Service Praise)</b> from The Federation of Korean Information Industries (<a href="https://www.kessia.kr/bbs/board.php?tbl=notice&mode=VIEW&num=258&chr=&category=&findType=&findWord=&sort1=&sort2=&page=1/" target="_blank" rel="noopener">FKII & KEESIA</a>), Korea Embedded Software and System Industry Association (KESSIA), Dec-22-2020, <code>Embedded Software Industry Association President Award</code>, FKII20210125-4-1</li>
-        <li><b><a href="https://www.e4ds.com/ms/news_view.asp?c=ST&ch=2&t=0&idx=11914" target="_blank" rel="noopener">Excellent Award</a></b> from ST Micro Electronics, "STM32MP1 Complete Conquest Quest Challenge", <a href="https://www.e4ds.com/" target="_blank" rel="noopener">E4ds</a>, Aug-03-2020</li>
-        <li><b>Best Code Review Award 2019</b> from DevXday, "Code Review Contest for the 2019 year", <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, Sep-25-2019, <code>2nd Place Award</code></li>
-        <li><b>Best Opinion Award</b> from 2019 Post Conference, <a href="https://www.eiric.or.kr/" target="_blank" rel="noopener">EIRIC</a> (Electronic & Information Research Information Center), "Best Opinion Event for 2019 year", Jul-30-2019</li>
-        <li><b>Samsung Best Paper Award 2019</b>, <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a> Samsung Electronics, "Making Configurable and Unified Platform, Ready for Broader Future Devices", Seoul, KR, Nov-15-2019, <code>Silver Award</code></li>
-        <li><b>Samsung Best Paper Award 2016</b>, <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a> Samsung Electronics, "BB: Booting Booster for Consumer Electronics with Modern OS", Seoul, KR, Nov-28-2016, <code>Gold Award</code></li>
-        <li><b>IEEE CE Chester Sall Award</b>, <a href="https://ctsoc.ieee.org/awards/sall.html" target="_blank" rel="noopener">IEEE Consumer Electronics(CE) Society</a>, "Virtual memory partitioning for enhancing application performance in mobile devices," Lasvegas, US, Jan-11-2016, <code>1st Place Best Paper</code></li>
-        <li><b>Excellent Research Award</b>, <a href="https://ice.skku.edu/" target="_blank" rel="noopener">College of Information & Communication Engineering</a>, Sungkyunkwan University, "Excellent Research Paper for 2013 year", No. 662, 2014</li>
-        <li><b>Product Innovation Award</b> from <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a>, Samsung Electronics, "Deploying the Full-HD Camcorder with Realtime Linux", 2010</li>
-        <li><b>Bravo Award</b>, <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, "Linux-Based DTV Enhancement and Deployment (VxWorks-to-Linux migration)", 2007</li>
+        <li><b><a href="http://www.ikld.kr/news/articleView.html?idxno=308958" target="_blank" rel="noopener">Popularity Award</a></b>, <a href="https://e4ds.com/sub_view.asp?ch=1&idx=20475&t=0" target="_blank" rel="noopener">MathWorks Korea</a>, <a href="http://www.ikld.kr/news/articleView.html?idxno=308958" target="_blank" rel="noopener">2025 MATLAB AI Model Challenge</a>, Feb. 27, 2025.</li>
+        <li><b>Samsung Best Paper Award 2023</b>, <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a> Samsung Electronics, “SWAM: Revisiting Swap and OOMK for Improving Application Responsiveness on Mobile Devices,” Seoul, KR, Sep. 2, 2023, <code>Silver Award</code></li>
+        <li><b>Long Service Award</b> from <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, Jan. 3, 2023, <code>20 Years Long Service Award</code></li>
+        <li><b><a href="https://www.e4ds.com/make/contest/contest_winner.asp?ctidx=7" target="_blank" rel="noopener">Gold Winner</a></b> from ST Micro Electronics Korea, “STM32 Quest Challenge: STM32Cube.AI Recognition 2022,” <a href="https://www.e4ds.com/" target="_blank" rel="noopener">E4ds</a>, Nov. 6, 2022.</li>
+        <li><b>1st Opensource Award</b> from Open Source Group, Samsung Research, “Inner-source with Opensource culture for the 2021 year,” <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, Nov. 20, 2021, <code>Open Source Award (Personal sector)</code></li>
+        <li><b>1st Opensource Award</b> from Open Source Group, Samsung Research, “Best practice with opensource for the 2021 year,” <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, Nov. 20, 2021, <code>Open Source Award (Team sector)</code></li>
+        <li><b>Samsung Best Paper Award 2021</b>, <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a> Samsung Electronics, “Nnstreamer: Efficient and Agile Development of On-Device AI System,” Seoul, KR, Nov. 8, 2021, <code>Gold Award</code></li>
+        <li><b>Embedded Software Industry 有功 褒賞 (Meritorious Service Award)</b> from The Federation of Korean Information Industries (FKII &amp; KESSIA), Korea Embedded Software and System Industry Association (KESSIA), Dec. 22, 2020, <code>Embedded Software Industry Association President Award</code>, FKII20210125-4-1</li>
+        <li><b><a href="https://www.e4ds.com/ms/news_view.asp?c=ST&ch=2&t=0&idx=11914" target="_blank" rel="noopener">Excellent Award</a></b> from ST Micro Electronics, “STM32MP1 Complete Conquest Quest Challenge,” <a href="https://www.e4ds.com/" target="_blank" rel="noopener">E4ds</a>, Aug. 3, 2020.</li>
+        <li><b>Best Code Review Award 2019</b> from DevXday, “Code Review Contest for the 2019 year,” <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, Sep. 25, 2019, <code>2nd Place Award</code></li>
+        <li><b>Best Opinion Award</b> from 2019 Post Conference, EIRIC (Electronic &amp; Information Research Information Center), “Best Opinion Event for 2019 year,” Jul. 30, 2019.</li>
+        <li><b>Samsung Best Paper Award 2019</b>, <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a> Samsung Electronics, “Making Configurable and Unified Platform, Ready for Broader Future Devices,” Seoul, KR, Nov. 15, 2019, <code>Silver Award</code></li>
+        <li><b>Samsung Best Paper Award 2016</b>, <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a> Samsung Electronics, “BB: Booting Booster for Consumer Electronics with Modern OS,” Seoul, KR, Nov. 28, 2016, <code>Gold Award</code></li>
+        <li><b>IEEE CE Chester Sall Award</b>, <a href="https://ctsoc.ieee.org/awards/sall" target="_blank" rel="noopener">IEEE Consumer Technology Society (CTSoc)</a>, “Virtual Memory Partitioning for Enhancing Application Performance in Mobile Platforms,” Las Vegas, USA, Jan. 11, 2016, <code>1st Place Best Paper</code></li>
+        <li><b>Excellent Research Award</b>, <a href="https://ice.skku.edu/" target="_blank" rel="noopener">College of Information &amp; Communication Engineering</a>, Sungkyunkwan University, “Excellent Research Paper for 2013 year,” No. 662, 2014.</li>
+        <li><b>Product Innovation Award</b> from <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a>, Samsung Electronics, “Deploying the Full-HD Camcorder with Realtime Linux,” 2010.</li>
+        <li><b>Bravo Award</b>, <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, “Linux-Based DTV Enhancement and Deployment (VxWorks-to-Linux Migration),” 2007.</li>
       </ol>
     </section>
 
@@ -656,25 +803,30 @@
     <section id="pubs" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">📘</span> Publications</div>
-        <span class="pill">Book</span>
+        <span class="pill">Book · Preprint</span>
       </div>
       <ol>
-        <li>“<a href="http://www.yes24.com/Product/Goods/78869304" target="_blank" rel="noopener">라즈베리파이로 시작하는 핸드메이드 IoT</a>”, BJ Public, 448 pages, 173x230mm, 851g, ISBN 9791190014489, Sep-27-2019, (in Korean) <code>BEST: IT Mobile Top 100 (9weeks)</code></li>
+        <li>“<a href="http://www.yes24.com/Product/Goods/78869304" target="_blank" rel="noopener">라즈베리파이로 시작하는 핸드메이드 IoT</a>,” BJ Public, 448 pages, 173x230mm, 851g, ISBN 9791190014489, Sep. 27, 2019. (in Korean) <code>BEST: IT Mobile Top 100 (9 weeks)</code></li>
+        <li><b>Geunsik Lim</b>, “<a href="https://arxiv.org/abs/2601.18308" target="_blank" rel="noopener">A Generative AI-Driven Reliability Layer for Action-Oriented Disaster Resilience</a>,” arXiv preprint arXiv:2601.18308, Jan. 2026. <code>arXiv preprint</code></li>
       </ol>
     </section>
 
     <!-- Research Participation -->
     <section id="research-participation" class="section-card">
       <div class="section-header">
-        <div class="section-title"><span class="icon">🌍</span> International Research Participation</div>
-        <span class="pill">Expert studies</span>
+        <div class="section-title"><span class="icon">🌍</span> Research Participation &amp; Expert Advisory</div>
+        <span class="pill">Expert studies · Advisory</span>
       </div>
       <ol>
-        <li><b>MIT AI Risk Initiative &mdash; Delphi Study on AI Risk Prioritization</b>, <code>International Expert Evaluator &middot; Co-author</code>, Aug-2025 ~ Nov-2025 (published Jun-2026)<br>
+        <li><b>Korea National Information Society Agency (NIA) &mdash; Expert Advisory on AI Risk Management</b>, <code>Invited Expert Advisor</code>, Dec. 2026<br>
+          Invited as an expert advisor by the AI Policy Division of NIA to share experience from the MIT AI Risk Initiative Delphi study and to advise on a national AI risk management framework and key AI issues for 2027 (online advisory meeting, Dec. 18, 2026).</li>
+        <li><b>University of Oxford &mdash; Expert Survey on Global Governance of AI</b>, <code>Invited Expert Respondent</code>, Dec. 2026<br>
+          Took part as an expert respondent in the survey on the global governance of AI conducted by the research team of Prof. Ranjit Lall (Department of Politics and International Relations, University of Oxford) and Prof. Farsan Ghassim (University College Dublin).</li>
+        <li><b>MIT AI Risk Initiative &mdash; Delphi Study on AI Risk Prioritization</b>, <code>International Expert Evaluator &middot; Co-author</code>, Aug. 2025 ~ Nov. 2025 (published Jun. 2026)<br>
           Served as an international expert evaluator in the three-round Delphi process that prioritized risks from artificial intelligence, which consolidated input from 272 international experts.<br>
           <i>&ldquo;<a href="https://arxiv.org/abs/2606.04490" target="_blank" rel="noopener">Prioritization of Risks from Artificial Intelligence: A Delphi Study of 272 International Experts</a>,&rdquo;</i> MIT AI Risk Initiative, arXiv preprint arXiv:2606.04490, Jun. 2026.</li>
-        <li><b>University of Oxford &mdash; Expert Survey on Global Governance of AI</b>, <code>Invited Expert Respondent</code>, Dec-2026<br>
-          Took part as an expert respondent in the survey on the global governance of AI conducted by the research team of Prof. Ranjit Lall (Department of Politics and International Relations, University of Oxford) and Prof. Farsan Ghassim (University College Dublin).</li>
+        <li><b>Korea Electronics Association (KEA) &mdash; National Human Resources Development Consortium</b>, <code>Expert Advisory Committee</code>, 2024 ~ 2026<br>
+          Served as a subject-matter expert in written advisory reviews for the design of industry training curricula (including 2027 courses) under the KEA National Human Resources Development Consortium.</li>
       </ol>
     </section>
 
@@ -685,9 +837,9 @@
         <span class="pill">Degrees</span>
       </div>
       <ul>
-        <li><b>Ph.D. degree</b>, College of Information & Communication Engineering, Graduate school (<a href="https://dclab-skku.github.io/" target="_blank" rel="noopener">DC-Lab</a>) — Sungkyunkwan University (South Korea)<br>
-          1) Specialized in the page reclamation of the memory management.<br>
-          2) Published the book that describes how to develop the IoT systems on the Raspberry-PI3 board.
+        <li><b>Ph.D. degree</b>, College of Information &amp; Communication Engineering, Graduate School (<a href="https://dclab-skku.github.io/" target="_blank" rel="noopener">DC-Lab</a>) — Sungkyunkwan University (South Korea)<br>
+          1) Specialized in page reclamation in memory management.<br>
+          2) Published a book describing how to develop IoT systems on the Raspberry Pi 3 board.
         </li>
       </ul>
     </section>
@@ -715,22 +867,25 @@
         <span class="pill">Reviewer · TPC (Technical Program Committee)</span>
       </div>
       <ol>
-        <li><a href="https://bentham.manuscriptpoint.com/reviewer/Dashboard/show_dashboard/" target="_blank" rel="noopener">Reviewer for RECENT ADVANCES IN ELECTRICAL &amp; ELECTRONIC ENGINEERING (Bentham Science), MPS-EENG-2026-12</a>, Dec-2026 ~</li>
-        <li><a href="https://mc.manuscriptcentral.com/tmc-cs" target="_blank" rel="noopener">IEEE Transactions on Mobile Computing (TMC), Reviewer</a>, Aug-2026 ~</li>
-        <li>TPC member for GEM 2026: 2026 IEEE Gaming, Entertainment, and Media Conference, Jul-2026 ~</li>
-        <li><a href="https://bentham.manuscriptpoint.com/reviewer/Dashboard/show_dashboard/">Reviewer for BMS-EENG 2026: Embedded Deep Learning for RECENT ADVANCES IN ELECTRICAL & ELECTRONIC ENGINEERING</a> 2026-May ~ </li>                
-        <li><a href="https://cmt3.research.microsoft.com/EDLIE2026/">Reviewer for EDL-IE 2026: Embedded Deep Learning for Real-Time Intelligent Environments</a> 2026-Mar ~ </li>        
-        <li><a href="https://eajournals.org/ejcsit/">Reviewer for European Journal of Computer Sciences and Information Technology</a> 2025-Nov ~ </li>
-        <li><a href="https://sites.google.com/unimib.it/edl-ie2026" target="_blank" rel="noopener">Reviewer for Embedded Deep Learning for Real-Time Intelligent Environments</a>, Sep-2025 ~</li>
-        <li><a href="https://www.icce-berlin.org" target="_blank" rel="noopener">IEEE ICCE-Berlin 2025 TPC member</a>, Jul-2025 ~</li>
-        <li><a href="https://mc.manuscriptcentral.com/taco/" target="_blank" rel="noopener">ACM Transactions on Architecture and Code Optimization (TACO), TPC member</a>, Jun-2025 ~</li>
-        <li><a href="https://www.icce-tw.org/" target="_blank" rel="noopener">IEEE ICC-TW 2025 TPC member</a>, Jun-2025 ~</li>
-        <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43" target="_blank" rel="noopener">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), Reviewer</a>, Aug-2023 ~</li>
-        <li><a href="https://ctsoc.ieee.org/technical/technical-committees.html" target="_blank" rel="noopener">IEEE CTSoc MDA-TC member</a>, Oct-2022 ~</li>
-        <li><a href="https://www.ieee.org/membership/" target="_blank" rel="noopener">IEEE Membership</a>, Mar-2012 ~</li>
-        <li><a href="https://ctsoc.ieee.org/membership.html" target="_blank" rel="noopener">IEEE Consumer Technology Society Membership</a>, May-2012 ~</li>
-        <li><a href="https://www.comsoc.org/membership" target="_blank" rel="noopener">IEEE Communications Society Membership</a>, Sep-2013 ~</li>
-        <li><a href="https://www.bbbkorea.org/en/" target="_blank" rel="noopener">BBB Korea</a>, Volunteer Interpreter, Ocp-2010 ~</li>
+        <li><a href="https://bentham.manuscriptpoint.com/reviewer/Dashboard/show_dashboard/" target="_blank" rel="noopener">Reviewer, Recent Advances in Electrical &amp; Electronic Engineering (Bentham Science)</a>, MPS-EENG-2026-12, Dec. 2026 ~</li>
+        <li><a href="https://icce.org/2027/" target="_blank" rel="noopener">TPC member, IEEE International Conference on Consumer Electronics (ICCE) 2027</a>, Oct. 2026 ~</li>
+        <li><a href="https://www.computer.org/csdl/journal/tm" target="_blank" rel="noopener">Reviewer, IEEE Transactions on Mobile Computing (TMC)</a>, Aug. 2026 ~</li>
+        <li><a href="https://attend.ieee.org/gem-2026/" target="_blank" rel="noopener">TPC member, IEEE Gaming, Entertainment, and Media Conference (GEM) 2026</a>, Jul. 2026 ~</li>
+        <li><a href="https://www.icce-berlin.org/" target="_blank" rel="noopener">TPC member (Main Track), 15th IEEE International Conference on Consumer Electronics (ICCE-Berlin 2026)</a>, Jul. 2026 ~</li>
+        <li><a href="https://bentham.manuscriptpoint.com/reviewer/Dashboard/show_dashboard/" target="_blank" rel="noopener">Reviewer, Recent Advances in Electrical &amp; Electronic Engineering (Bentham Science)</a>, Embedded Deep Learning special issue, May 2026 ~</li>
+        <li><a href="https://cmt3.research.microsoft.com/EDLIE2026/" target="_blank" rel="noopener">Reviewer, EDL-IE 2026: Embedded Deep Learning for Real-Time Intelligent Environments</a>, Mar. 2026 ~</li>
+        <li><a href="https://www.icce-tw.org/" target="_blank" rel="noopener">TPC reviewer, IEEE International Conference on Consumer Electronics – Taiwan (ICCE-Taiwan 2026)</a>, Feb. 2026 ~</li>
+        <li><a href="https://eajournals.org/ejcsit/" target="_blank" rel="noopener">Reviewer, European Journal of Computer Sciences and Information Technology</a>, Nov. 2025 ~</li>
+        <li><a href="https://sites.google.com/unimib.it/edl-ie2026" target="_blank" rel="noopener">Reviewer, Embedded Deep Learning for Real-Time Intelligent Environments (EDL-IE 2025)</a>, Sep. 2025 ~</li>
+        <li><a href="https://www.icce-berlin.org/" target="_blank" rel="noopener">TPC member, IEEE ICCE-Berlin 2025</a>, Jul. 2025 ~</li>
+        <li><a href="https://mc.manuscriptcentral.com/taco/" target="_blank" rel="noopener">Reviewer, ACM Transactions on Architecture and Code Optimization (TACO)</a>, Jun. 2025 ~</li>
+        <li><a href="https://www.icce-tw.org/" target="_blank" rel="noopener">TPC member, IEEE ICCE-Taiwan 2025</a>, Jun. 2025 ~</li>
+        <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43" target="_blank" rel="noopener">Reviewer, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</a>, Aug. 2023 ~</li>
+        <li><a href="https://ctsoc.ieee.org/technical/technical-committees" target="_blank" rel="noopener">IEEE CTSoc MDA-TC member (Machine Learning, Deep Learning and AI in CE Technical Committee)</a>, Oct. 2022 ~</li>
+        <li><a href="https://www.ieee.org/membership/" target="_blank" rel="noopener">IEEE Membership</a>, Mar. 2012 ~</li>
+        <li><a href="https://ctsoc.ieee.org/membership" target="_blank" rel="noopener">IEEE Consumer Technology Society Membership</a>, May 2012 ~</li>
+        <li><a href="https://www.comsoc.org/membership" target="_blank" rel="noopener">IEEE Communications Society Membership</a>, Sep. 2013 ~</li>
+        <li><a href="https://www.bbbkorea.org/en/" target="_blank" rel="noopener">BBB Korea</a>, Volunteer Interpreter, Oct. 2010 ~</li>
         <li>Samsung Electronics, Software Membership 2000 ~ 2002</li>
       </ol>
     </section>
@@ -742,18 +897,16 @@
         <span class="pill">Colleagues</span>
       </div>
       <ol>
-            
         <li><a href="https://dblp.org/pid/176/0569.html" target="_blank" rel="noopener">Heesik Jeon</a>, Software Engineer, Samsung Electronics</li>
         <li><a href="http://www.insun.pe.kr" target="_blank" rel="noopener">Insun Pyo</a>, Software Engineer, Samsung Electronics</li>
         <li><a href="https://bonohubby.com/" target="_blank" rel="noopener">Seungmin Oh</a>, Software Engineer</li>
         <li><a href="https://github.com/myungjoo" target="_blank" rel="noopener">Myungjoo Ham</a>, NNStreamer Founder, Tizen Architect (Machine Learning)</li>
         <li><a href="https://jijoongmoon.github.io/" target="_blank" rel="noopener">Jijoong Moon</a>, Software Engineer, Samsung Electronics</li>
-        <li><a href="https://www.linkedin.com/in/seikwon-kim-bb88283b/" target="_blank" rel="noopener">Seikwon Kim</a>, Principle Engineer at Samsung Electronics</li>
-        <li><a href="https://www.linkedin.com/in/dong-seob-park-20769734/" target="_blank" rel="noopener">Dong-seob Park</a>, Kakao Bank, Software Engineer</li>
-        <li><a href="https://www.linkedin.com/in/heekuk-lee-77aa2b19/" target="_blank" rel="noopener">Heekuk Lee</a>, Principle Engineer at Samsung Electronics</li>
+        <li><a href="https://www.linkedin.com/in/seikwon-kim-bb88283b/" target="_blank" rel="noopener">Seikwon Kim</a>, Principal Engineer at Samsung Electronics</li>
+        <li><a href="https://www.linkedin.com/in/dong-seob-park-20769734/" target="_blank" rel="noopener">Dong-seob Park</a>, KakaoBank, Software Engineer</li>
+        <li><a href="https://www.linkedin.com/in/heekuk-lee-77aa2b19/" target="_blank" rel="noopener">Heekuk Lee</a>, Principal Engineer at Samsung Electronics</li>
         <li><a href="https://noslab.github.io/" target="_blank" rel="noopener">Donghyun Kang</a>, Associate Professor, Dongguk University</li>
-        <li><a href="https://younlea.github.io/" target="_blank" rel="noopener">Younlea Kim</a>, Principle Engineer at Samsung Electronics</li>
-        <li>TBA</li>
+        <li><a href="https://younlea.github.io/" target="_blank" rel="noopener">Younlea Kim</a>, Principal Engineer at Samsung Electronics</li>
       </ol>
     </section>
 
@@ -779,24 +932,35 @@
     });
   });
 
-  // ===== Theme toggle (persisted) =====
+  // ===== Theme switcher (5 themes, persisted in localStorage['leemgs-theme']) =====
   const root = document.documentElement;
-  const themeBtn = document.getElementById('theme-toggle');
-  const themeIcon = document.getElementById('theme-icon');
-  const themeLabel = document.getElementById('theme-label');
+  const themeSelect = document.getElementById('theme-select');
+  const THEME_KEY = 'leemgs-theme';
+  const THEMES = ['aqua','midnight','sepia','forest','academic'];
   function applyTheme(mode){
+    if(THEMES.indexOf(mode) === -1) mode = 'aqua';
     root.setAttribute('data-theme', mode);
-    themeIcon.textContent = mode === 'light' ? '☀️' : '🌙';
-    themeLabel.textContent = mode === 'light' ? 'Light' : 'Dark';
+    if(themeSelect) themeSelect.value = mode;
   }
-  const savedTheme = localStorage.getItem('theme') ||
-    'light'; // Aqua Blue by default
-  applyTheme(savedTheme);
-  themeBtn.addEventListener('click', ()=>{
-    const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-    localStorage.setItem('theme', next);
-    applyTheme(next);
-  });
+  let savedTheme = null;
+  try{ savedTheme = localStorage.getItem(THEME_KEY); }catch(e){}
+  if(!savedTheme){
+    try{
+      const legacy = localStorage.getItem('theme');
+      savedTheme = legacy === 'dark' ? 'midnight' : 'aqua';
+    }catch(e){ savedTheme = 'aqua'; }
+  }
+  applyTheme(savedTheme || 'aqua'); // Aqua Blue by default
+  if(themeSelect){
+    themeSelect.addEventListener('change', ()=>{
+      applyTheme(themeSelect.value);
+      try{
+        localStorage.setItem(THEME_KEY, themeSelect.value);
+        // keep the legacy key in sync for older pages (plan.html)
+        localStorage.setItem('theme', themeSelect.value === 'midnight' ? 'dark' : 'light');
+      }catch(e){}
+    });
+  }
 
   // ===== Scroll progress bar =====
   const progressBar = document.getElementById('scroll-progress');
