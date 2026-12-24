@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-24T04:46:33.842Z",
+  "generated_at": "2026-12-24T18:07:43.141Z",
   "owner": "leemgs",
   "count": 23,
   "projects": [
-    {
-      "name": "samsung-substandard",
-      "url": "https://leemgs.github.io/samsung-substandard/",
-      "description": "🛒 삼성전자 등외급 사내판매(등외품몰) 알리미 — 매주 화·목 GitHub Actions로 신규·판매 중 물품을 수집해 Gmail로 발송, 직원가 비교",
-      "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-24T04:11:23Z",
-      "updated_at": "2026-12-24T03:17:45Z"
-    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-24T03:18:23Z",
+      "pushed_at": "2026-12-24T17:46:52Z",
       "updated_at": "2026-12-19T14:37:02Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-24T16:52:59Z",
+      "updated_at": "2026-12-19T14:36:01Z"
     },
     {
       "name": "truthprint",
       "url": "https://leemgs.github.io/truthprint/",
       "description": "TruthPrint: Invariant-constrained semantic provenance watermarking for LLM-generated text.",
       "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-24T02:30:51Z",
+      "pushed_at": "2026-12-24T16:51:02Z",
       "updated_at": "2026-12-21T10:48:29Z"
     },
     {
@@ -32,16 +32,24 @@
       "url": "https://leemgs.github.io/stock-alert/",
       "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
       "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-24T02:16:22Z",
+      "pushed_at": "2026-12-24T14:39:58Z",
       "updated_at": "2026-12-19T14:35:40Z"
     },
     {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-24T01:59:49Z",
-      "updated_at": "2026-12-19T14:36:01Z"
+      "name": "github-projects",
+      "url": "https://leemgs.github.io/github-projects/",
+      "description": "🗂️ leemgs의 GitHub Pages 프로젝트 목록 허브 — projects.json 자동 갱신과 GMAIL_APP_PASSWORD 시크릿 일괄 업데이터",
+      "repo_url": "https://github.com/leemgs/github-projects",
+      "pushed_at": "2026-12-24T10:22:32Z",
+      "updated_at": "2026-12-19T14:33:14Z"
+    },
+    {
+      "name": "samsung-substandard",
+      "url": "https://leemgs.github.io/samsung-substandard/",
+      "description": "🛒 삼성전자 등외급 사내판매(등외품몰) 알리미 — 매주 화·목 GitHub Actions로 신규·판매 중 물품을 수집해 Gmail로 발송, 직원가 비교",
+      "repo_url": "https://github.com/leemgs/samsung-substandard",
+      "pushed_at": "2026-12-24T10:12:34Z",
+      "updated_at": "2026-12-24T03:17:45Z"
     },
     {
       "name": "conference_field",
@@ -50,14 +58,6 @@
       "repo_url": "https://github.com/leemgs/conference_field",
       "pushed_at": "2026-12-23T22:32:24Z",
       "updated_at": "2026-12-19T14:32:20Z"
-    },
-    {
-      "name": "github-projects",
-      "url": "https://leemgs.github.io/github-projects/",
-      "description": "🗂️ leemgs의 GitHub Pages 프로젝트 목록 허브 — projects.json 자동 갱신과 GMAIL_APP_PASSWORD 시크릿 일괄 업데이터",
-      "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-12-23T09:58:30Z",
-      "updated_at": "2026-12-19T14:33:14Z"
     },
     {
       "name": "used-notifier",
