@@ -1,39 +1,55 @@
 {
-  "generated_at": "2026-12-23T18:28:55.619Z",
+  "generated_at": "2026-12-24T04:46:33.842Z",
   "owner": "leemgs",
   "count": 23,
   "projects": [
+    {
+      "name": "samsung-substandard",
+      "url": "https://leemgs.github.io/samsung-substandard/",
+      "description": "🛒 삼성전자 등외급 사내판매(등외품몰) 알리미 — 매주 화·목 GitHub Actions로 신규·판매 중 물품을 수집해 Gmail로 발송, 직원가 비교",
+      "repo_url": "https://github.com/leemgs/samsung-substandard",
+      "pushed_at": "2026-12-24T04:11:23Z",
+      "updated_at": "2026-12-24T03:17:45Z"
+    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-23T17:58:37Z",
+      "pushed_at": "2026-12-24T03:18:23Z",
       "updated_at": "2026-12-19T14:37:02Z"
-    },
-    {
-      "name": "stock-quant-trader-kis",
-      "url": "http://leemgs.mooo.com:8501/",
-      "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-23T15:21:08Z",
-      "updated_at": "2026-12-19T14:36:01Z"
-    },
-    {
-      "name": "stock-alert",
-      "url": "https://leemgs.github.io/stock-alert/",
-      "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
-      "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-23T14:40:09Z",
-      "updated_at": "2026-12-19T14:35:40Z"
     },
     {
       "name": "truthprint",
       "url": "https://leemgs.github.io/truthprint/",
       "description": "TruthPrint: Invariant-constrained semantic provenance watermarking for LLM-generated text.",
       "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-23T14:19:02Z",
+      "pushed_at": "2026-12-24T02:30:51Z",
       "updated_at": "2026-12-21T10:48:29Z"
+    },
+    {
+      "name": "stock-alert",
+      "url": "https://leemgs.github.io/stock-alert/",
+      "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
+      "repo_url": "https://github.com/leemgs/stock-alert",
+      "pushed_at": "2026-12-24T02:16:22Z",
+      "updated_at": "2026-12-19T14:35:40Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "http://leemgs.mooo.com:8501/",
+      "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-24T01:59:49Z",
+      "updated_at": "2026-12-19T14:36:01Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-23T22:32:24Z",
+      "updated_at": "2026-12-19T14:32:20Z"
     },
     {
       "name": "github-projects",
@@ -42,22 +58,6 @@
       "repo_url": "https://github.com/leemgs/github-projects",
       "pushed_at": "2026-12-23T09:58:30Z",
       "updated_at": "2026-12-19T14:33:14Z"
-    },
-    {
-      "name": "samsung-substandard",
-      "url": "https://leemgs.github.io/samsung-substandard/",
-      "description": "🛒 삼성전자 등외급 사내판매(등외품몰) 알리미 — 매주 화·목 GitHub Actions로 신규·판매 중 물품을 수집해 Gmail로 발송, 직원가 비교",
-      "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-23T03:17:51Z",
-      "updated_at": "2026-12-19T14:35:00Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-22T22:44:15Z",
-      "updated_at": "2026-12-19T14:32:20Z"
     },
     {
       "name": "used-notifier",
