@@ -1,22 +1,14 @@
 {
-  "generated_at": "2026-12-25T04:31:27.201Z",
+  "generated_at": "2026-12-25T18:09:07.799Z",
   "owner": "leemgs",
   "count": 23,
   "projects": [
-    {
-      "name": "semmelweis-pharm",
-      "url": "https://leemgs.github.io/semmelweis-pharm/",
-      "description": "🎓 세멜바이즈 대학교 약학대학 입학부터 졸업까지 정리한 한국어 가이드 — 학업 로드맵, 비용 계산기, 체크리스트 (초대 코드 게이트)",
-      "repo_url": "https://github.com/leemgs/semmelweis-pharm",
-      "pushed_at": "2026-12-25T03:31:18Z",
-      "updated_at": "2026-12-19T14:35:19Z"
-    },
     {
       "name": "stock-quant-trader-kis",
       "url": "http://leemgs.mooo.com:8501/",
       "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
       "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-25T03:29:01Z",
+      "pushed_at": "2026-12-25T17:58:08Z",
       "updated_at": "2026-12-19T14:36:01Z"
     },
     {
@@ -24,7 +16,7 @@
       "url": "https://leemgs.github.io/webinar/",
       "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-25T03:09:48Z",
+      "pushed_at": "2026-12-25T17:42:38Z",
       "updated_at": "2026-12-19T14:37:02Z"
     },
     {
@@ -32,64 +24,104 @@
       "url": "https://leemgs.github.io/truthprint/",
       "description": "TruthPrint: Invariant-constrained semantic provenance watermarking for LLM-generated text.",
       "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-25T03:09:38Z",
+      "pushed_at": "2026-12-25T15:10:48Z",
       "updated_at": "2026-12-21T10:48:29Z"
-    },
-    {
-      "name": "stock-alert",
-      "url": "https://leemgs.github.io/stock-alert/",
-      "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
-      "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-25T02:11:35Z",
-      "updated_at": "2026-12-19T14:35:40Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-24T22:27:47Z",
-      "updated_at": "2026-12-19T14:32:20Z"
-    },
-    {
-      "name": "github-projects",
-      "url": "https://leemgs.github.io/github-projects/",
-      "description": "🗂️ leemgs의 GitHub Pages 프로젝트 목록 허브 — projects.json 자동 갱신과 GMAIL_APP_PASSWORD 시크릿 일괄 업데이터",
-      "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-12-24T10:22:32Z",
-      "updated_at": "2026-12-19T14:33:14Z"
-    },
-    {
-      "name": "samsung-substandard",
-      "url": "https://leemgs.github.io/samsung-substandard/",
-      "description": "🛒 삼성전자 등외급 사내판매(등외품몰) 알리미 — 매주 화·목 GitHub Actions로 신규·판매 중 물품을 수집해 Gmail로 발송, 직원가 비교",
-      "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-24T10:12:34Z",
-      "updated_at": "2026-12-24T03:17:45Z"
-    },
-    {
-      "name": "used-notifier",
-      "url": "https://leemgs.github.io/used-notifier/",
-      "description": "🛒 중고 알리미 — 당근마켓·중고나라·번개장터에서 조건(키워드·지역·가격)에 맞는 신규 매물을 찾아 Gmail·GitHub 이슈로 알려 주는 웹앱",
-      "repo_url": "https://github.com/leemgs/used-notifier",
-      "pushed_at": "2026-12-21T09:43:56Z",
-      "updated_at": "2026-12-22T22:43:01Z"
-    },
-    {
-      "name": "weekend-farm",
-      "url": "https://leemgs.github.io/weekend-farm/",
-      "description": "🌱 주말농장 아지트 — 텃밭 재배 캘린더·대시보드·사진첩과 귀촌·전원생활 정보를 담은 가족용 정적 사이트 (초대 코드 게이트)",
-      "repo_url": "https://github.com/leemgs/weekend-farm",
-      "pushed_at": "2026-12-21T04:16:29Z",
-      "updated_at": "2026-12-19T14:37:20Z"
     },
     {
       "name": "life-plan",
       "url": "https://leemgs.github.io/life-plan/",
       "description": "🧭 55세 재직자를 위한 생애설계·전직·재취업 정보 포털 — 인생 6영역 점검, 채용 공고, 검진 기록, 연금 비교, 예산 계산기",
       "repo_url": "https://github.com/leemgs/life-plan",
-      "pushed_at": "2026-12-20T12:05:37Z",
+      "pushed_at": "2026-12-25T14:41:27Z",
       "updated_at": "2026-12-19T14:31:04Z"
+    },
+    {
+      "name": "weekend-farm",
+      "url": "https://leemgs.github.io/weekend-farm/",
+      "description": "🌱 주말농장 아지트 — 텃밭 재배 캘린더·대시보드·사진첩과 귀촌·전원생활 정보를 담은 가족용 정적 사이트 (초대 코드 게이트)",
+      "repo_url": "https://github.com/leemgs/weekend-farm",
+      "pushed_at": "2026-12-25T14:34:08Z",
+      "updated_at": "2026-12-19T14:37:20Z"
+    },
+    {
+      "name": "web-ssh",
+      "url": "https://leemgs.github.io/web-ssh/",
+      "description": "🖥️ ORBIT Web SSH — 브라우저에서 서버에 접속하는 웹 SSH 터미널 (Node.js 중계 서버, WSS/WS 배포 문서, 접속 코드 게이트)",
+      "repo_url": "https://github.com/leemgs/web-ssh",
+      "pushed_at": "2026-12-25T14:33:52Z",
+      "updated_at": "2026-12-19T14:36:42Z"
+    },
+    {
+      "name": "used-notifier",
+      "url": "https://leemgs.github.io/used-notifier/",
+      "description": "🛒 중고 알리미 — 당근마켓·중고나라·번개장터에서 조건(키워드·지역·가격)에 맞는 신규 매물을 찾아 Gmail·GitHub 이슈로 알려 주는 웹앱",
+      "repo_url": "https://github.com/leemgs/used-notifier",
+      "pushed_at": "2026-12-25T14:33:50Z",
+      "updated_at": "2026-12-22T22:43:01Z"
+    },
+    {
+      "name": "stock-alert",
+      "url": "https://leemgs.github.io/stock-alert/",
+      "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
+      "repo_url": "https://github.com/leemgs/stock-alert",
+      "pushed_at": "2026-12-25T14:33:48Z",
+      "updated_at": "2026-12-19T14:35:40Z"
+    },
+    {
+      "name": "semmelweis-pharm",
+      "url": "https://leemgs.github.io/semmelweis-pharm/",
+      "description": "🎓 세멜바이즈 대학교 약학대학 입학부터 졸업까지 정리한 한국어 가이드 — 학업 로드맵, 비용 계산기, 체크리스트 (초대 코드 게이트)",
+      "repo_url": "https://github.com/leemgs/semmelweis-pharm",
+      "pushed_at": "2026-12-25T14:33:46Z",
+      "updated_at": "2026-12-19T14:35:19Z"
+    },
+    {
+      "name": "samsung-substandard",
+      "url": "https://leemgs.github.io/samsung-substandard/",
+      "description": "🛒 삼성전자 등외급 사내판매(등외품몰) 알리미 — 매주 화·목 GitHub Actions로 신규·판매 중 물품을 수집해 Gmail로 발송, 직원가 비교",
+      "repo_url": "https://github.com/leemgs/samsung-substandard",
+      "pushed_at": "2026-12-25T14:33:45Z",
+      "updated_at": "2026-12-24T03:17:45Z"
+    },
+    {
+      "name": "pension",
+      "url": "https://leemgs.github.io/pension/",
+      "description": "💰 은퇴 후 현금흐름(FI·CIF) 시뮬레이터 — 국민연금·퇴직연금·IRP·주택연금·세금·건보료를 반영한 월 실수령액과 인출 전략 비교",
+      "repo_url": "https://github.com/leemgs/pension",
+      "pushed_at": "2026-12-25T14:33:44Z",
+      "updated_at": "2026-12-19T14:34:14Z"
+    },
+    {
+      "name": "mymemo",
+      "url": "https://leemgs.github.io/mymemo/",
+      "description": "📢 Git 저장소를 백엔드로 쓰는 온라인 포스트잇 메모 — GitHub API로 data/에 직접 커밋, 태그·검색·파일 첨부·접근 암호 지원",
+      "repo_url": "https://github.com/leemgs/mymemo",
+      "pushed_at": "2026-12-25T14:33:42Z",
+      "updated_at": "2026-12-19T14:33:35Z"
+    },
+    {
+      "name": "github-projects",
+      "url": "https://leemgs.github.io/github-projects/",
+      "description": "🗂️ leemgs의 GitHub Pages 프로젝트 목록 허브 — projects.json 자동 갱신과 GMAIL_APP_PASSWORD 시크릿 일괄 업데이터",
+      "repo_url": "https://github.com/leemgs/github-projects",
+      "pushed_at": "2026-12-25T14:33:40Z",
+      "updated_at": "2026-12-19T14:33:14Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-25T14:33:39Z",
+      "updated_at": "2026-12-19T14:32:20Z"
+    },
+    {
+      "name": "bucket-list",
+      "url": "https://leemgs.github.io/bucket-list/",
+      "description": "🌟 내 인생의 버킷리스트(취미 300선)와 세컨라이프 목표를 관리하는 개인 홈페이지 — 완료 체크, 대시보드, 검색, GitHub 자동 저장",
+      "repo_url": "https://github.com/leemgs/bucket-list",
+      "pushed_at": "2026-12-25T14:33:38Z",
+      "updated_at": "2026-12-19T14:31:57Z"
     },
     {
       "name": "with-people",
@@ -98,14 +130,6 @@
       "repo_url": "https://github.com/leemgs/with-people",
       "pushed_at": "2026-12-19T01:48:55Z",
       "updated_at": "2026-12-19T14:37:39Z"
-    },
-    {
-      "name": "web-ssh",
-      "url": "https://leemgs.github.io/web-ssh/",
-      "description": "🖥️ ORBIT Web SSH — 브라우저에서 서버에 접속하는 웹 SSH 터미널 (Node.js 중계 서버, WSS/WS 배포 문서, 접속 코드 게이트)",
-      "repo_url": "https://github.com/leemgs/web-ssh",
-      "pushed_at": "2026-12-19T01:41:57Z",
-      "updated_at": "2026-12-19T14:36:42Z"
     },
     {
       "name": "myoci",
@@ -122,30 +146,6 @@
       "repo_url": "https://github.com/leemgs/game-galaga",
       "pushed_at": "2026-12-19T01:32:17Z",
       "updated_at": "2026-12-19T14:32:37Z"
-    },
-    {
-      "name": "pension",
-      "url": "https://leemgs.github.io/pension/",
-      "description": "💰 은퇴 후 현금흐름(FI·CIF) 시뮬레이터 — 국민연금·퇴직연금·IRP·주택연금·세금·건보료를 반영한 월 실수령액과 인출 전략 비교",
-      "repo_url": "https://github.com/leemgs/pension",
-      "pushed_at": "2026-12-19T01:28:54Z",
-      "updated_at": "2026-12-19T14:34:14Z"
-    },
-    {
-      "name": "mymemo",
-      "url": "https://leemgs.github.io/mymemo/",
-      "description": "📢 Git 저장소를 백엔드로 쓰는 온라인 포스트잇 메모 — GitHub API로 data/에 직접 커밋, 태그·검색·파일 첨부·접근 암호 지원",
-      "repo_url": "https://github.com/leemgs/mymemo",
-      "pushed_at": "2026-12-19T01:20:40Z",
-      "updated_at": "2026-12-19T14:33:35Z"
-    },
-    {
-      "name": "bucket-list",
-      "url": "https://leemgs.github.io/bucket-list/",
-      "description": "🌟 내 인생의 버킷리스트(취미 300선)와 세컨라이프 목표를 관리하는 개인 홈페이지 — 완료 체크, 대시보드, 검색, GitHub 자동 저장",
-      "repo_url": "https://github.com/leemgs/bucket-list",
-      "pushed_at": "2026-12-19T01:20:10Z",
-      "updated_at": "2026-12-19T14:31:57Z"
     },
     {
       "name": "relix",
