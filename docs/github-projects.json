@@ -1,30 +1,38 @@
 {
-  "generated_at": "2026-12-24T18:07:43.141Z",
+  "generated_at": "2026-12-25T04:31:27.201Z",
   "owner": "leemgs",
   "count": 23,
   "projects": [
     {
-      "name": "webinar",
-      "url": "https://leemgs.github.io/webinar/",
-      "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
-      "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-24T17:46:52Z",
-      "updated_at": "2026-12-19T14:37:02Z"
+      "name": "semmelweis-pharm",
+      "url": "https://leemgs.github.io/semmelweis-pharm/",
+      "description": "🎓 세멜바이즈 대학교 약학대학 입학부터 졸업까지 정리한 한국어 가이드 — 학업 로드맵, 비용 계산기, 체크리스트 (초대 코드 게이트)",
+      "repo_url": "https://github.com/leemgs/semmelweis-pharm",
+      "pushed_at": "2026-12-25T03:31:18Z",
+      "updated_at": "2026-12-19T14:35:19Z"
     },
     {
       "name": "stock-quant-trader-kis",
       "url": "http://leemgs.mooo.com:8501/",
       "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
       "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-24T16:52:59Z",
+      "pushed_at": "2026-12-25T03:29:01Z",
       "updated_at": "2026-12-19T14:36:01Z"
+    },
+    {
+      "name": "webinar",
+      "url": "https://leemgs.github.io/webinar/",
+      "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
+      "repo_url": "https://github.com/leemgs/webinar",
+      "pushed_at": "2026-12-25T03:09:48Z",
+      "updated_at": "2026-12-19T14:37:02Z"
     },
     {
       "name": "truthprint",
       "url": "https://leemgs.github.io/truthprint/",
       "description": "TruthPrint: Invariant-constrained semantic provenance watermarking for LLM-generated text.",
       "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-24T16:51:02Z",
+      "pushed_at": "2026-12-25T03:09:38Z",
       "updated_at": "2026-12-21T10:48:29Z"
     },
     {
@@ -32,8 +40,16 @@
       "url": "https://leemgs.github.io/stock-alert/",
       "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
       "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-24T14:39:58Z",
+      "pushed_at": "2026-12-25T02:11:35Z",
       "updated_at": "2026-12-19T14:35:40Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-24T22:27:47Z",
+      "updated_at": "2026-12-19T14:32:20Z"
     },
     {
       "name": "github-projects",
@@ -50,14 +66,6 @@
       "repo_url": "https://github.com/leemgs/samsung-substandard",
       "pushed_at": "2026-12-24T10:12:34Z",
       "updated_at": "2026-12-24T03:17:45Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-23T22:32:24Z",
-      "updated_at": "2026-12-19T14:32:20Z"
     },
     {
       "name": "used-notifier",
@@ -122,14 +130,6 @@
       "repo_url": "https://github.com/leemgs/pension",
       "pushed_at": "2026-12-19T01:28:54Z",
       "updated_at": "2026-12-19T14:34:14Z"
-    },
-    {
-      "name": "semmelweis-pharm",
-      "url": "https://leemgs.github.io/semmelweis-pharm/",
-      "description": "🎓 세멜바이즈 대학교 약학대학 입학부터 졸업까지 정리한 한국어 가이드 — 학업 로드맵, 비용 계산기, 체크리스트 (초대 코드 게이트)",
-      "repo_url": "https://github.com/leemgs/semmelweis-pharm",
-      "pushed_at": "2026-12-19T01:28:47Z",
-      "updated_at": "2026-12-19T14:35:19Z"
     },
     {
       "name": "mymemo",
