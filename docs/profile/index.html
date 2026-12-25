@@ -417,7 +417,7 @@
     }
     #back-to-top.show{opacity:1; pointer-events:auto}
     #back-to-top:hover{transform:translateY(-3px)}
-    @media (max-width:700px){ #back-to-top{bottom:calc(70px + var(--safe-bottom))} }
+    @media (max-width:700px){ #back-to-top{bottom:calc(104px + var(--safe-bottom)); right:14px; width:42px; height:42px; font-size:16px} }
 
     /* ===== Mobile TOC & nav ===== */
     .toc-collapsible{display:none}
@@ -439,11 +439,12 @@
       .title{justify-content:center}
       .badges,.btns{justify-content:center}
       .section-header{padding-left:74px}
+      footer{padding-bottom:calc(108px + var(--safe-bottom))}
       .mobile-nav{
-        display:flex; position:fixed; left:0; right:0; bottom:0; z-index:20;
+        display:flex; flex-wrap:wrap; justify-content:center; align-items:center; position:fixed; left:0; right:0; bottom:0; z-index:20;
         background:linear-gradient(180deg,rgba(40,55,90,.92),rgba(25,35,60,.96)); border-top:1px solid rgba(255,255,255,.15);
         padding:8px max(8px, env(safe-area-inset-left, 8px)) calc(8px + var(--safe-bottom)) max(8px, env(safe-area-inset-right, 8px));
-        overflow-x:auto; gap:8px; backdrop-filter:blur(6px);
+        gap:6px 8px; backdrop-filter:blur(6px);
       }
       .mobile-nav a{
         white-space:nowrap; font-size:12px; padding:7px 12px; border-radius:999px; color:#eaf1ff;
@@ -513,6 +514,7 @@
   <a href="#patents">Patents</a>
   <a href="#awards">Awards</a>
   <a href="#education">Education</a>
+  <a href="#colleagues">Network</a>
 </nav>
 
 <main class="wrap grid">
@@ -534,9 +536,9 @@
     <a href="#education">Education</a>
     <a href="#certs">Certifications</a>
     <a href="#memberships">Membership</a>
-    <a href="#colleagues">Colleagues</a>
+    <a href="#colleagues">Professional Network</a>
     <div class="hr"></div>
-    <div class="chip">Last updated: 2026-12-20</div>
+    <div class="chip">Last updated: 2026-12-25</div>
   </aside>
 
   <!-- Mobile TOC (collapsible) -->
@@ -558,7 +560,7 @@
       <a href="#education">Education</a>
       <a href="#certs">Certifications</a>
       <a href="#memberships">Membership</a>
-      <a href="#colleagues">Colleagues</a>
+      <a href="#colleagues">Professional Network</a>
     </div>
   </details>
 
@@ -897,16 +899,28 @@
         <span class="pill">Colleagues</span>
       </div>
       <ol>
-        <li><a href="https://dblp.org/pid/176/0569.html" target="_blank" rel="noopener">Heesik Jeon</a>, Software Engineer, Samsung Electronics</li>
-        <li><a href="http://www.insun.pe.kr" target="_blank" rel="noopener">Insun Pyo</a>, Software Engineer, Samsung Electronics</li>
-        <li><a href="https://bonohubby.com/" target="_blank" rel="noopener">Seungmin Oh</a>, Software Engineer</li>
-        <li><a href="https://github.com/myungjoo" target="_blank" rel="noopener">Myungjoo Ham</a>, NNStreamer Founder, Tizen Architect (Machine Learning)</li>
-        <li><a href="https://jijoongmoon.github.io/" target="_blank" rel="noopener">Jijoong Moon</a>, Software Engineer, Samsung Electronics</li>
+        <li><a href="https://dblp.org/pid/176/0569.html" target="_blank" rel="noopener">Heesik Jeon (전희식)</a>, Software Engineer, Samsung Electronics · Publications at AAAI, INLG, RecSys, ISMIS (2016–2018) · <a href="https://dblp.org/pid/176/0569.html" target="_blank" rel="noopener">DBLP</a></li>
+        <li><a href="https://www.insun.pe.kr/" target="_blank" rel="noopener">Insun Pyo</a>, Software Engineer, Samsung Electronics · Open-source contributor to Tizen, systemd, and GLib · <a href="https://www.insun.pe.kr/" target="_blank" rel="noopener">Personal Site</a></li>
+        <li><a href="https://bonohubby.com/" target="_blank" rel="noopener">Seungmin Oh</a>, Staff Engineer, Samsung Electronics (with Samsung since 2015) · M.S. in Computer Software Engineering, Sungkyunkwan University · Co-author, <a href="https://aclanthology.org/2026.acl-short.64/" target="_blank" rel="noopener">ACL 2026 (Short)</a>: Late Code Chunking · <a href="https://github.com/bonohubby" target="_blank" rel="noopener">GitHub</a> · <a href="https://bonohubby.com/" target="_blank" rel="noopener">Blog</a></li>
+        <li><a href="https://github.com/myungjoo" target="_blank" rel="noopener">Myungjoo Ham (함명주)</a>, Master (Technology VP), Samsung Research · Ph.D. in Computer Science, University of Illinois Urbana-Champaign (2009, Advisor: Gul Agha) · B.S. in EECS, KAIST · Founder &amp; Maintainer of NNStreamer and NNTrainer · Linux kernel maintainer (devfreq, extcon) · <a href="https://github.com/myungjoo" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/myungjoo-ham-72a1158/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://jijoongmoon.github.io/" target="_blank" rel="noopener">Jijoong Moon (문지중)</a>, Principal Software Engineer, Samsung Research · Ph.D. in Aerospace Engineering, Seoul National University (2010, Advisor: SeungJo Kim) · Founder &amp; Maintainer of NNTrainer · <a href="https://jijoongmoon.github.io/" target="_blank" rel="noopener">Personal Site</a> · <a href="https://github.com/jijoongmoon" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/seikwon-kim-bb88283b/" target="_blank" rel="noopener">Seikwon Kim (김세권)</a>, Principal Engineer, Samsung Electronics · Ph.D. in Computer Science, KAIST (2014–2018, CASys Lab, Advisor: Jaehyuk Huh) · <a href="https://chikdolman.github.io/" target="_blank" rel="noopener">Personal Site</a></li>
-        <li><a href="https://www.linkedin.com/in/dong-seob-park-20769734/" target="_blank" rel="noopener">Dong-seob Park</a>, KakaoBank, Software Engineer</li>
-        <li><a href="https://www.linkedin.com/in/heekuk-lee-77aa2b19/" target="_blank" rel="noopener">Heekuk Lee</a>, Principal Engineer at Samsung Electronics</li>
-        <li><a href="https://noslab.github.io/" target="_blank" rel="noopener">Donghyun Kang</a>, Associate Professor, Dongguk University</li>
-        <li><a href="https://younlea.github.io/" target="_blank" rel="noopener">Younlea Kim</a>, Principal Engineer at Samsung Electronics</li>
+        <li><a href="https://www.linkedin.com/in/dong-seob-park-20769734/" target="_blank" rel="noopener">Dong-seob Park (박동섭)</a>, Cloud Engineer, KakaoBank (formerly NAVER, Samsung Electronics) · B.S. in Computer Science, Hankuk University of Foreign Studies · <a href="https://github.com/joonjeong" target="_blank" rel="noopener">GitHub</a> · <a href="https://dongseobpark.kr/" target="_blank" rel="noopener">Personal Site</a></li>
+        <li><a href="https://www.linkedin.com/in/heekuk-lee-77aa2b19/" target="_blank" rel="noopener">Heekuk Lee (이희국)</a>, Principal Engineer, Samsung Electronics · M.S. in Electrical and Electronics Engineering, Yonsei University (ESCAL Lab; thesis: Improving GPU TLB for Pattern-Aware CNN Performance) · B.S. in Computer Science, Yeungnam University · <a href="http://escal.yonsei.ac.kr/member.html" target="_blank" rel="noopener">Lab Page</a></li>
+        <li><a href="https://noslab.github.io/" target="_blank" rel="noopener">Donghyun Kang (강동현)</a>, Associate Professor, Department of Computer Science and Artificial Intelligence, Dongguk University · Ph.D. in Computer Engineering, Sungkyunkwan University (2018, DCLab, Advisor: Young Ik Eom) · <a href="https://dhkangd.github.io/" target="_blank" rel="noopener">Personal Site</a> · <a href="https://scholar.google.com/citations?hl=ko&amp;user=g2l10tkAAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://noslab.github.io/" target="_blank" rel="noopener">NOSLab</a></li>
+        <li><a href="https://younlea.github.io/" target="_blank" rel="noopener">Younlea Kim (김윤래)</a>, Principal Engineer, Samsung Electronics (Future Robot Task Force · Robot Hand Lab) · M.S. in Robotics, Hanyang University · B.S. in Electronic Computer Engineering, Hanyang University · <a href="https://younlea.github.io/" target="_blank" rel="noopener">Blog</a> · <a href="https://github.com/younlea" target="_blank" rel="noopener">GitHub</a></li>
+        <!-- Research co-authors and academic colleagues -->
+        <li><a href="https://dclab-skku.github.io/members/youngik_eom.html" target="_blank" rel="noopener">Young Ik Eom (엄영익)</a>, Professor Emeritus, College of Computing and Informatics, Sungkyunkwan University (SKKU) · Ph.D. in Computer Science, Seoul National University (1991) · DCLab · <a href="https://dclab-skku.github.io/members/youngik_eom.html" target="_blank" rel="noopener">Lab Page</a></li>
+        <li><a href="https://github.com/jaeyun-jung" target="_blank" rel="noopener">Jaeyun Jung (정재윤)</a>, Software Engineer, Samsung Research · NNStreamer committer (TSC member) · Co-author, ICSE-SEIP 2021 &amp; 2022 · <a href="https://github.com/jaeyun-jung" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sangjungwoo/" target="_blank" rel="noopener">Sangjung Woo (우상정)</a>, Principal Engineer, Samsung Research (AI Center) · NNStreamer committer · Tizen Machine-Learning Domain Architect · Co-author, ICSE-SEIP 2021 &amp; 2022 · <a href="https://github.com/again4you" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/wooksong/" target="_blank" rel="noopener">Wook Song (송욱)</a>, System Architect, NAVER LABS (formerly Samsung Research) · Ph.D. in Computer Science, Seoul National University · NNStreamer core contributor · Co-author, ICSE-SEIP 2021 &amp; 2022 · <a href="https://github.com/wooksong" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/ohsewon" target="_blank" rel="noopener">Sewon Oh</a>, Software Engineer, Samsung Electronics · TAOS-CI committer · Co-author, IEEE ICCE 2019 · <a href="https://github.com/ohsewon" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/kparichay" target="_blank" rel="noopener">Parichay Kapoor</a>, Senior Staff Software Engineer, Meta (formerly Samsung Electronics) · NNStreamer &amp; NNTrainer committer · Co-author, ICSE-SEIP 2021 · <a href="https://github.com/kparichay" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/kparichay/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/dongju-chae" target="_blank" rel="noopener">Dongju Chae (채동주)</a>, Group Lead, MangoBoost (formerly Samsung Research) · Ph.D. in Computer Architecture &amp; System Software, POSTECH (2019) · NNStreamer committer · Co-author, ICSE-SEIP 2021 · <a href="https://github.com/dongju-chae" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/dongju-chae-4062b590/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/gichan-jang" target="_blank" rel="noopener">Gichan Jang (장기찬)</a>, Software Engineer, Samsung Research · NNStreamer committer · Co-author, ICSE-SEIP 2021 &amp; 2022 · <a href="https://github.com/gichan-jang" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/anyj0527" target="_blank" rel="noopener">Yongjoo Ahn (안용주)</a>, Software Engineer, Samsung Electronics · M.S. in Computer Science and Engineering, Seoul National University · NNStreamer committer · Co-author, ICSE-SEIP 2021 &amp; 2022 · <a href="https://github.com/anyj0527" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/helloahn" target="_blank" rel="noopener">Hyoungjoo Ahn</a>, Software Engineer, NAVER (formerly Samsung Electronics) · NNStreamer committer · Co-author, ICSE-SEIP 2021 &amp; 2022 · <a href="https://github.com/helloahn" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/ikseonkang" target="_blank" rel="noopener">Ikseon Kang (강익선)</a>, Principal Researcher, AI Safety Institute, ETRI (formerly Samsung Electronics) · Ph.D. in Management of Technology, Sungkyunkwan University (2016) · Publication: Journal of the Korean Society for Quality Management 44(1), 2016 · <a href="https://www.linkedin.com/in/ikseonkang" target="_blank" rel="noopener">LinkedIn</a></li>
       </ol>
     </section>
 
