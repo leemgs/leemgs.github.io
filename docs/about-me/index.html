@@ -9,189 +9,13 @@
   <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
   <link rel="icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="/favicon.png" />
-  <script>
-    // Apply saved theme before first paint to avoid a flash of the wrong theme.
-    // Themes: aqua (default) | midnight | sepia | forest | academic
-    (function(){
-      try{
-        var allowed = ['aqua','midnight','sepia','forest','academic'];
-        var t = localStorage.getItem('leemgs-theme');
-        if(!t){
-          var legacy = localStorage.getItem('theme');
-          if(legacy === 'dark') t = 'midnight';
-          else if(legacy === 'light') t = 'aqua';
-        }
-        if(!t || allowed.indexOf(t) === -1) t = 'aqua';
-        document.documentElement.setAttribute('data-theme', t);
-      }catch(e){}
-    })();
-  </script>
+  <!-- Shared site theme (single source of truth for every leemgs.github.io page) -->
+  <link rel="stylesheet" href="/assets/site-theme.css" />
+  <script src="/assets/site-theme.js"></script>
   <style>
 
-    /* ===================================================================
-       Aqua UI Theme — inspired by Mac OS X (10.1–10.4) Aqua interface
-       Pinstriped desktop · brushed/gel window chrome · traffic-light dots
-       · glossy blue "gel" buttons · Lucida Grande typography
-       =================================================================== */
-    :root{
-      /* Aqua Blue (default / "light") */
-      --desktop-1:#afc6e6; --desktop-2:#5f86bd; --desktop-3:#39619b;
-      --win:#ffffff; --win-soft:#f3f6fb;
-      --text:#1d1f24; --muted:#6a7180; --link:#1a5fd0;
-      --border:rgba(20,40,80,.16); --border-strong:rgba(20,40,80,.28);
-      --hover:rgba(60,120,230,.10); --stripe:rgba(20,50,110,.055);
-      --accent:#3d7ff5; --accent-deep:#1f5fe0;
-      --sel-1:#6aa6ff; --sel-2:#2f6fe6;           /* Aqua selection gradient */
-      --title-1:#fdfefe; --title-2:#dfe6ef; --title-line:#c3ccd9; /* metal titlebar */
-      --shadow:0 12px 34px rgba(15,35,75,.28), 0 2px 6px rgba(15,35,75,.18);
-      --radius:11px; --maxw:1400px;
-      --safe-bottom: env(safe-area-inset-bottom, 0px);
-      /* component palette (default Aqua Blue) */
-      --footer-text:rgba(255,255,255,.9); --footer-shadow:0 1px 2px rgba(0,0,0,.35);
-      --title-shadow:0 1px 0 rgba(255,255,255,.6);
-      --section-shadow:0 1px 0 rgba(255,255,255,.55);
-      --titlebar-shine:inset 0 1px 0 rgba(255,255,255,.9);
-      --soft-bg:rgba(255,255,255,.5);
-      --hover-card-shadow:0 18px 44px rgba(15,35,75,.34), 0 3px 8px rgba(15,35,75,.22);
-      --toggle-text:#1d2430; --toggle-border:rgba(255,255,255,.7);
-      --toggle-1:#ffffff; --toggle-2:#e6edf6; --toggle-3:#d3ddea; --toggle-4:#eef3f9;
-      --toggle-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 2px 5px rgba(10,30,70,.3);
-      --badge-text:#12386d; --badge-border:rgba(90,150,255,.5);
-      --badge-1:rgba(255,255,255,.95); --badge-2:rgba(200,224,255,.7);
-      --btn-text:#0f3a72; --btn-border:rgba(24,78,175,.6);
-      --btn-1:#f4f9ff; --btn-2:#cbe4ff; --btn-3:#5ea0ff; --btn-4:#3f8bff;
-      --btn-shadow:0 1px 0 rgba(255,255,255,.95) inset, 0 -1px 3px rgba(20,60,140,.25) inset, 0 3px 8px rgba(20,60,140,.4);
-      --top-text:#0f3a72; --top-border:rgba(30,90,190,.55);
-      --top-1:#eaf3ff; --top-2:#bcd9ff; --top-3:#7db4ff; --top-4:#a9d0ff;
-      --top-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 4px 10px rgba(20,60,140,.4);
-      color-scheme: light;
-    }
-    /* Theme 1 (DEFAULT): Aqua Blue — the original bright Aqua look (also the :root fallback) */
-    html[data-theme="aqua"]{ color-scheme: light; }
-
-    /* Theme 2: Midnight Dark — dark background with bright text (old Graphite / dark-aqua) */
-    html[data-theme="midnight"]{
-      --desktop-1:#3a3f47; --desktop-2:#23262c; --desktop-3:#15171b;
-      --win:#2b2f36; --win-soft:#23262c;
-      --text:#eef1f6; --muted:#9aa3b2; --link:#8fbaff;
-      --border:rgba(255,255,255,.10); --border-strong:rgba(255,255,255,.18);
-      --hover:rgba(255,255,255,.08); --stripe:rgba(255,255,255,.05);
-      --accent:#5b9dff; --accent-deep:#2f6fe0;
-      --sel-1:#5b9dff; --sel-2:#2f6fe0;
-      --title-1:#3c424b; --title-2:#2b3037; --title-line:#1c2026;
-      --shadow:0 14px 38px rgba(0,0,0,.55), 0 2px 6px rgba(0,0,0,.4);
-      --footer-text:rgba(255,255,255,.82); --footer-shadow:0 1px 2px rgba(0,0,0,.5);
-      --title-shadow:0 1px 0 rgba(0,0,0,.5);
-      --section-shadow:0 1px 0 rgba(0,0,0,.45);
-      --titlebar-shine:inset 0 1px 0 rgba(255,255,255,.14);
-      --soft-bg:rgba(255,255,255,.06);
-      --hover-card-shadow:0 18px 44px rgba(0,0,0,.6);
-      --toggle-text:#eef1f6; --toggle-border:rgba(255,255,255,.18);
-      --toggle-1:#4a515b; --toggle-2:#333941; --toggle-3:#2a2f36; --toggle-4:#3a4049;
-      --toggle-shadow:0 1px 0 rgba(255,255,255,.12) inset, 0 2px 5px rgba(0,0,0,.5);
-      --badge-text:#cfe2ff; --badge-border:rgba(120,170,255,.4);
-      --badge-1:rgba(90,130,200,.35); --badge-2:rgba(50,80,150,.25);
-      --btn-text:#eaf3ff; --btn-border:rgba(120,170,255,.5);
-      --btn-1:#4f7bd0; --btn-2:#3a66bc; --btn-3:#2f5bb0; --btn-4:#274e9e;
-      --btn-shadow:0 1px 0 rgba(255,255,255,.25) inset, 0 3px 8px rgba(0,0,0,.35);
-      --top-text:#e8f2ff; --top-border:rgba(130,175,255,.6);
-      --top-1:#4a6fbd; --top-2:#35579f; --top-3:#2a4b90; --top-4:#3a5dab;
-      --top-shadow:0 1px 0 rgba(255,255,255,.2) inset, 0 4px 10px rgba(0,0,0,.45);
-      color-scheme: dark;
-    }
-
-    /* Theme 3: Warm Paper (Sepia) — easy-on-the-eyes warm paper / sepia tone */
-    html[data-theme="sepia"]{
-      --desktop-1:#e6d3b0; --desktop-2:#c3a676; --desktop-3:#806540;
-      --win:#fbf4e4; --win-soft:#f4ead3;
-      --text:#33281c; --muted:#6f5d47; --link:#8a4a12;
-      --border:rgba(90,58,20,.20); --border-strong:rgba(90,58,20,.38);
-      --hover:rgba(140,90,30,.12); --stripe:rgba(110,75,30,.06);
-      --accent:#b06a1e; --accent-deep:#8a4a12;
-      --sel-1:#d9a35c; --sel-2:#b06a1e;
-      --title-1:#fbf2df; --title-2:#ead9b7; --title-line:#cdb790;
-      --shadow:0 12px 30px rgba(70,45,15,.25), 0 2px 6px rgba(70,45,15,.15);
-      --footer-text:#fff8ea; --footer-shadow:0 1px 2px rgba(45,28,8,.55);
-      --title-shadow:0 1px 0 rgba(255,250,240,.7);
-      --section-shadow:0 1px 0 rgba(255,250,240,.85);
-      --titlebar-shine:inset 0 1px 0 rgba(255,250,240,.9);
-      --soft-bg:rgba(120,85,40,.08);
-      --hover-card-shadow:0 18px 40px rgba(70,45,15,.28), 0 3px 8px rgba(70,45,15,.18);
-      --toggle-text:#3a2b18; --toggle-border:rgba(120,80,30,.4);
-      --toggle-1:#fffaf0; --toggle-2:#f1e3c8; --toggle-3:#e3d0ac; --toggle-4:#f6ecd8;
-      --toggle-shadow:0 1px 0 rgba(255,255,255,.8) inset, 0 2px 5px rgba(90,60,20,.25);
-      --badge-text:#6b3d0c; --badge-border:rgba(176,106,30,.5);
-      --badge-1:rgba(255,250,238,.95); --badge-2:rgba(240,220,184,.85);
-      --btn-text:#331a06; --btn-border:rgba(150,85,15,.6);
-      --btn-1:#fff8ea; --btn-2:#f5dcb2; --btn-3:#d99a4d; --btn-4:#cc8938;
-      --btn-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 3px 8px rgba(110,65,15,.32);
-      --top-text:#3a1f08; --top-border:rgba(150,85,15,.6);
-      --top-1:#fff8ea; --top-2:#f5dcb2; --top-3:#e0a35a; --top-4:#e8ba78;
-      --top-shadow:0 1px 0 rgba(255,255,255,.8) inset, 0 4px 10px rgba(110,65,15,.3);
-      color-scheme: light;
-    }
-
-    /* Theme 4: Forest Mint — calm green / nature tone */
-    html[data-theme="forest"]{
-      --desktop-1:#cfe8da; --desktop-2:#7fb99b; --desktop-3:#356a50;
-      --win:#f6fbf7; --win-soft:#eaf4ee;
-      --text:#142c20; --muted:#506b5d; --link:#0f6a43;
-      --border:rgba(16,75,48,.18); --border-strong:rgba(16,75,48,.34);
-      --hover:rgba(30,130,85,.12); --stripe:rgba(20,90,60,.055);
-      --accent:#1f8a5b; --accent-deep:#146b45;
-      --sel-1:#4fb98a; --sel-2:#1f8a5b;
-      --title-1:#f4fbf6; --title-2:#dcefe3; --title-line:#b6d3c2;
-      --shadow:0 12px 30px rgba(12,50,32,.25), 0 2px 6px rgba(12,50,32,.16);
-      --footer-text:rgba(255,255,255,.92); --footer-shadow:0 1px 2px rgba(8,35,22,.45);
-      --title-shadow:0 1px 0 rgba(255,255,255,.7);
-      --section-shadow:0 1px 0 rgba(255,255,255,.85);
-      --titlebar-shine:inset 0 1px 0 rgba(255,255,255,.9);
-      --soft-bg:rgba(20,90,60,.07);
-      --hover-card-shadow:0 18px 42px rgba(12,50,32,.28), 0 3px 8px rgba(12,50,32,.18);
-      --toggle-text:#113524; --toggle-border:rgba(20,100,65,.4);
-      --toggle-1:#f5fcf8; --toggle-2:#dbefe3; --toggle-3:#c2e2d0; --toggle-4:#e9f6ee;
-      --toggle-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 2px 5px rgba(10,60,35,.25);
-      --badge-text:#0d4a2d; --badge-border:rgba(31,138,91,.5);
-      --badge-1:rgba(246,253,248,.95); --badge-2:rgba(200,232,214,.85);
-      --btn-text:#072414; --btn-border:rgba(20,110,70,.6);
-      --btn-1:#f1fbf5; --btn-2:#c8ecd8; --btn-3:#4bb381; --btn-4:#45ab7b;
-      --btn-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 3px 8px rgba(15,75,45,.32);
-      --top-text:#0b3822; --top-border:rgba(20,110,70,.6);
-      --top-1:#f1fbf5; --top-2:#c8ecd8; --top-3:#5cbd92; --top-4:#8ad2ae;
-      --top-shadow:0 1px 0 rgba(255,255,255,.85) inset, 0 4px 10px rgba(15,75,45,.3);
-      color-scheme: light;
-    }
-
-    /* Theme 5: Classic Academic — high-contrast slate / navy, made for long reading */
-    html[data-theme="academic"]{
-      --desktop-1:#dfe6f0; --desktop-2:#aebdd1; --desktop-3:#263648;
-      --win:#ffffff; --win-soft:#f0f4fa;
-      --text:#0d1a2b; --muted:#44546c; --link:#0b3d91;
-      --border:rgba(13,32,64,.2); --border-strong:rgba(13,32,64,.4);
-      --hover:rgba(20,55,110,.1); --stripe:rgba(20,40,80,.05);
-      --accent:#1b3a6b; --accent-deep:#0e274b;
-      --sel-1:#3f63a0; --sel-2:#1b3a6b;
-      --title-1:#f8fafc; --title-2:#dce4ef; --title-line:#a7b6c9;
-      --shadow:0 12px 30px rgba(8,22,45,.3), 0 2px 6px rgba(8,22,45,.2);
-      --footer-text:rgba(255,255,255,.94); --footer-shadow:0 1px 2px rgba(0,0,0,.5);
-      --title-shadow:0 1px 0 rgba(255,255,255,.75);
-      --section-shadow:0 1px 0 rgba(255,255,255,.9);
-      --titlebar-shine:inset 0 1px 0 rgba(255,255,255,.92);
-      --soft-bg:rgba(255,255,255,.6);
-      --hover-card-shadow:0 18px 44px rgba(8,22,45,.34), 0 3px 8px rgba(8,22,45,.22);
-      --toggle-text:#10233f; --toggle-border:rgba(20,50,100,.45);
-      --toggle-1:#fbfdff; --toggle-2:#dfe7f3; --toggle-3:#c6d3e6; --toggle-4:#edf2f9;
-      --toggle-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 2px 5px rgba(10,25,55,.3);
-      --badge-text:#122c55; --badge-border:rgba(40,80,150,.5);
-      --badge-1:rgba(255,255,255,.95); --badge-2:rgba(211,224,242,.85);
-      --btn-text:#f4f8ff; --btn-border:rgba(12,35,80,.75);
-      --btn-1:#4a6aa0; --btn-2:#39578a; --btn-3:#284475; --btn-4:#1b355e;
-      --btn-shadow:0 1px 0 rgba(255,255,255,.25) inset, 0 3px 8px rgba(8,22,50,.35);
-      --top-text:#f4f8ff; --top-border:rgba(12,35,80,.75);
-      --top-1:#4a6aa0; --top-2:#39578a; --top-3:#284475; --top-4:#34548a;
-      --top-shadow:0 1px 0 rgba(255,255,255,.25) inset, 0 4px 10px rgba(8,22,50,.4);
-      color-scheme: light;
-    }
+    /* Theme tokens (all themes: aqua · light · midnight · sepia · forest · academic)
+       live in /assets/site-theme.css — shared by every page on this site. */
 
     *{box-sizing:border-box}
     html,body{
@@ -218,12 +42,7 @@
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
     :focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:8px}
 
-    /* Primary site navigation: intentionally limited to the two requested areas. */
-    .site-menu{position:sticky;top:0;z-index:90;display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:10px 16px;
-      background:rgba(20,43,80,.88);border-bottom:1px solid rgba(255,255,255,.25);backdrop-filter:blur(12px)}
-    .site-menu a{color:#fff;font-weight:800;padding:9px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3);cursor:pointer}
-    .site-menu a:hover,.site-menu a[aria-current="page"]{text-decoration:none;background:linear-gradient(180deg,var(--sel-1),var(--sel-2));
-      box-shadow:inset 0 1px rgba(255,255,255,.4),0 2px 6px rgba(0,0,0,.25)}
+    /* Top bar (.site-menu) & theme switcher styles live in /assets/site-theme.css */
 
 
     /* ===== Profile link hub (urban icon cards) ===== */
@@ -266,28 +85,7 @@
       background:linear-gradient(90deg, var(--sel-1), var(--sel-2));
       box-shadow:0 1px 3px rgba(20,60,140,.5); transition:width .1s linear}
 
-    /* ===== Theme picker (top-right gel pill with a compact select) ===== */
-    .theme-picker{
-      display:inline-flex; align-items:center; gap:6px; cursor:pointer;
-      color:var(--toggle-text); font-size:12.5px; font-weight:700;
-      padding:4px 10px 4px 10px; border-radius:999px;
-      border:1px solid var(--toggle-border);
-      background:linear-gradient(180deg, var(--toggle-1), var(--toggle-2) 48%, var(--toggle-3) 52%, var(--toggle-4));
-      box-shadow:var(--toggle-shadow);
-    }
-    .theme-picker:focus-within{outline:2px solid var(--accent); outline-offset:2px}
-    .theme-picker-icon{font-size:14px; line-height:1}
-    .theme-select{
-      border:0; background:transparent; color:var(--toggle-text); font:inherit; font-weight:700;
-      cursor:pointer; padding:2px 0; max-width:168px; border-radius:6px;
-    }
-    .theme-select option{color:#1d1f24; background:#ffffff}
-    @media (max-width:700px){
-      .theme-picker{padding:3px 6px 3px 8px; font-size:11.5px; gap:4px}
-      .theme-select{max-width:128px; font-size:11.5px}
-      .site-menu{gap:6px; padding:8px 8px}
-      .site-menu a{padding:7px 12px; font-size:13px}
-    }
+    /* Theme switcher styles live in /assets/site-theme.css */
 
     /* ===== Hero = translucent "Aqua" window header ===== */
     .hero{
@@ -499,29 +297,20 @@
 <a class="sr-only" href="#profile">Skip to content</a>
 
 <nav class="site-menu" aria-label="Main menu">
-  <a href="/">Home</a>
-  <a href="/about-me/" aria-current="page">About Me</a>
-  <a href="/profile/">Profile</a>
-  <a href="#activity">Activity</a>
-  <a href="/github-projects/">GitHub Projects</a>
-  <a href="/swtrends/">SW Trends</a>
+  <span class="site-menu-spacer" aria-hidden="true"></span>
+  <div class="site-menu-links">
+    <a href="/">Home</a>
+    <a href="/profile/">Profile</a>
+    <a href="/#activity">Activity</a>
+    <a href="/github-projects/">GitHub Projects</a>
+    <a href="/swtrends/">SW Trends</a>
+  </div>
+  <div class="site-theme-slot" data-site-theme-slot></div>
 </nav>
 
 <div id="scroll-progress"></div>
 
 <header class="hero">
-  <div class="hero-top">
-    <label class="theme-picker" for="theme-select" title="Design theme">
-      <span class="theme-picker-icon" aria-hidden="true">🎨</span>
-      <select id="theme-select" class="theme-select" aria-label="Design theme">
-        <option value="aqua">Aqua Blue · Default</option>
-        <option value="midnight">Midnight Dark</option>
-        <option value="sepia">Warm Paper · Sepia</option>
-        <option value="forest">Forest Mint</option>
-        <option value="academic">Classic Academic</option>
-      </select>
-    </label>
-  </div>
   <div class="hero-inner">
     <img class="avatar" src="/images/geunsik-pic07-01.jpg" alt="Geunsik Lim photo" />
     <div>
@@ -644,11 +433,11 @@
     <section id="activity" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">🔗</span> My Activity</div>
-        <span class="pill">27 links</span>
+        <span class="pill">26 links</span>
       </div>
       <div class="link-hub" aria-label="Activity links grouped by category">
         <section class="link-group" aria-label="Academic &amp; Research">
-          <h3 class="link-group-head"><span>01 / Academic &amp; Research</span><span class="cnt">11</span></h3>
+          <h3 class="link-group-head"><span>01 / Academic &amp; Research</span><span class="cnt">10</span></h3>
           <div class="link-grid">
             <a class="link-card " href="https://scholar.google.com/citations?hl=en&amp;user=Oy8m5Z8AAAAJ" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span><span class="ltext"><span class="lname">Google Scholar</span><span class="lsub">Citations · Oy8m5Z8AAAAJ</span></span></a>
             <a class="link-card lime" href="https://orcid.org/0000-0003-1845-7132" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 15.5v-7"/><circle cx="8.5" cy="7.8" r=".7" fill="currentColor"/><path d="M12 8.5h2a3.5 3.5 0 010 7h-2v-7z"/></svg></span><span class="ltext"><span class="lname">ORCID</span><span class="lsub">0000-0003-1845-7132</span></span></a>
@@ -660,7 +449,6 @@
             <a class="link-card sky" href="https://dblp.org/pid/20/9588.html" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span><span class="ltext"><span class="lname">DBLP</span><span class="lsub">pid 20/9588</span></span></a>
             <a class="link-card sky" href="https://www.semanticscholar.org/author/Geunsik-Lim/8537854" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7a3 3 0 013 3v11a2 2 0 00-2-2H4z"/><path d="M20 5h-4a3 3 0 00-3 3v11a2 2 0 012-2h5z"/></svg></span><span class="ltext"><span class="lname">Semantic Scholar</span><span class="lsub">Geunsik Lim · 8537854</span></span></a>
             <a class="link-card lime" href="https://www.researchgate.net/profile/Geunsik-Lim-2" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M12 7.5v4M12 11.5l-5.5 4.5M12 11.5l5.5 4.5"/></svg></span><span class="ltext"><span class="lname">ResearchGate</span><span class="lsub">Geunsik-Lim-2</span></span></a>
-            <a class="link-card  disabled" aria-disabled="true" title="Profile page currently unavailable"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg></span><span class="ltext"><span class="lname">ScienceWISE</span><span class="lsub">unavailable</span></span></a>
           </div>
         </section>
         <section class="link-group" aria-label="Societies &amp; Memberships">
@@ -1017,35 +805,7 @@
     });
   });
 
-  // ===== Theme switcher (5 themes, persisted in localStorage['leemgs-theme']) =====
-  const root = document.documentElement;
-  const themeSelect = document.getElementById('theme-select');
-  const THEME_KEY = 'leemgs-theme';
-  const THEMES = ['aqua','midnight','sepia','forest','academic'];
-  function applyTheme(mode){
-    if(THEMES.indexOf(mode) === -1) mode = 'aqua';
-    root.setAttribute('data-theme', mode);
-    if(themeSelect) themeSelect.value = mode;
-  }
-  let savedTheme = null;
-  try{ savedTheme = localStorage.getItem(THEME_KEY); }catch(e){}
-  if(!savedTheme){
-    try{
-      const legacy = localStorage.getItem('theme');
-      savedTheme = legacy === 'dark' ? 'midnight' : 'aqua';
-    }catch(e){ savedTheme = 'aqua'; }
-  }
-  applyTheme(savedTheme || 'aqua'); // Aqua Blue by default
-  if(themeSelect){
-    themeSelect.addEventListener('change', ()=>{
-      applyTheme(themeSelect.value);
-      try{
-        localStorage.setItem(THEME_KEY, themeSelect.value);
-        // keep the legacy key in sync for older pages (plan.html)
-        localStorage.setItem('theme', themeSelect.value === 'midnight' ? 'dark' : 'light');
-      }catch(e){}
-    });
-  }
+  // ===== Theme switcher: handled by /assets/site-theme.js (shared site-theme key) =====
 
   // ===== Scroll progress bar =====
   const progressBar = document.getElementById('scroll-progress');

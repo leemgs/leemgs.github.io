@@ -7,21 +7,27 @@
   <meta name="description" content="Software Stack Trends for 2024 — 2023년 에디션의 4-레이어 하우스 스타일로 다시 그린 2024 소프트웨어 스택 다이어그램 (PNG 1600×1200 + SVG)." />
   <meta name="theme-color" content="#070b10" />
   <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/assets/site-theme.css" />
+  <script src="/assets/site-theme.js"></script>
   <link rel="stylesheet" href="/swtrends/assets/trends.css" />
 </head>
 <body>
 <nav class="site-menu" aria-label="Main menu">
-  <a href="/">Home</a>
-  <a href="/about-me/">About Me</a>
-  <a href="/profile/">Profile</a>
-  <a href="/github-projects/">GitHub Projects</a>
-  <a href="/swtrends/" aria-current="page">SW Trends</a>
+  <span class="site-menu-spacer" aria-hidden="true"></span>
+  <div class="site-menu-links">
+    <a href="/">Home</a>
+    <a href="/profile/">Profile</a>
+    <a href="/#activity">Activity</a>
+    <a href="/github-projects/">GitHub Projects</a>
+    <a href="/swtrends/" aria-current="page">SW Trends</a>
+  </div>
+  <div class="site-theme-slot" data-site-theme-slot></div>
 </nav>
 
 <main class="wrap narrow">
   <header class="hero">
-    <span class="eyebrow"><span class="dot" style="background:#94a3b8;box-shadow:0 0 0 3px rgba(148,163,184,.2)"></span>Legacy Archive · Rebuilt Diagram</span>
-    <h1 class="display">Software Stack<br>Trends for <span style="color:#94a3b8">2024</span></h1>
+    <span class="eyebrow"><span class="dot" style="background:var(--muted);box-shadow:0 0 0 3px var(--neutral-ring)"></span>Legacy Archive · Rebuilt Diagram</span>
+    <h1 class="display">Software Stack<br>Trends for <span style="color:var(--muted)">2024</span></h1>
     <p class="hero-lead">2023년 에디션(<code>it-trends-2023.png</code>)의 4-레이어 하우스 스타일 그대로 2024년 소프트웨어 스택을 다시 그린 다이어그램입니다. 원본 아카이브에는 2024년 PNG가 없어서 2026-12-26에 새로 제작했습니다.</p>
     <div class="hero-meta">
       <span class="badge lock">ARCHIVED 2024 · REBUILT</span>

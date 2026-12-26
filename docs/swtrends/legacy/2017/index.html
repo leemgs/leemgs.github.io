@@ -7,21 +7,27 @@
   <meta name="description" content="Software Stack Trends for 2017 — leemgs.mooo.com/open/trends/ 에서 원문 그대로 마이그레이션한 아카이브." />
   <meta name="theme-color" content="#070b10" />
   <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/assets/site-theme.css" />
+  <script src="/assets/site-theme.js"></script>
   <link rel="stylesheet" href="/swtrends/assets/trends.css" />
 </head>
 <body>
 <nav class="site-menu" aria-label="Main menu">
-  <a href="/">Home</a>
-  <a href="/about-me/">About Me</a>
-  <a href="/profile/">Profile</a>
-  <a href="/github-projects/">GitHub Projects</a>
-  <a href="/swtrends/" aria-current="page">SW Trends</a>
+  <span class="site-menu-spacer" aria-hidden="true"></span>
+  <div class="site-menu-links">
+    <a href="/">Home</a>
+    <a href="/profile/">Profile</a>
+    <a href="/#activity">Activity</a>
+    <a href="/github-projects/">GitHub Projects</a>
+    <a href="/swtrends/" aria-current="page">SW Trends</a>
+  </div>
+  <div class="site-theme-slot" data-site-theme-slot></div>
 </nav>
 
 <main class="wrap narrow">
   <header class="hero">
-    <span class="eyebrow"><span class="dot" style="background:#94a3b8;box-shadow:0 0 0 3px rgba(148,163,184,.2)"></span>Legacy Archive · 원문 마이그레이션</span>
-    <h1 class="display">Software Stack<br>Trends for <span style="color:#94a3b8">2017</span></h1>
+    <span class="eyebrow"><span class="dot" style="background:var(--muted);box-shadow:0 0 0 3px var(--neutral-ring)"></span>Legacy Archive · 원문 마이그레이션</span>
+    <h1 class="display">Software Stack<br>Trends for <span style="color:var(--muted)">2017</span></h1>
     <p class="hero-lead">기존 <code>leemgs.mooo.com/open/trends/</code>의 2017년 산출물을 내용 수정 없이 옮겨 온 아카이브 페이지입니다.</p>
     <div class="hero-meta">
       <span class="badge lock">ARCHIVED 2017</span>

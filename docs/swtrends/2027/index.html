@@ -7,13 +7,15 @@
   <meta name="description" content="Software Stack Trends for 2027 — 2026년 궤적에서 도출한 2027년 전망과 관전 포인트, 그리고 확정된 2027 일정(사실)을 구분해 정리한 아웃룩." />
   <meta name="theme-color" content="#070b10" />
   <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/assets/site-theme.css" />
+  <script src="/assets/site-theme.js"></script>
   <link rel="stylesheet" href="/swtrends/assets/trends.css" />
   <style>
     .meter{display:grid;gap:10px;margin-top:10px}
     .meter-row{display:grid;grid-template-columns:minmax(150px,220px) 1fr 38px;gap:10px;align-items:center;font-size:.86rem}
-    .meter-track{height:9px;border-radius:999px;background:rgba(148,163,184,.16);overflow:hidden}
-    .meter-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#22d3ee,#a78bfa)}
-    .meter-fill.o{background:linear-gradient(90deg,#fbbf24,#fb7185)}
+    .meter-track{height:9px;border-radius:999px;background:var(--track-bg);overflow:hidden}
+    .meter-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+    .meter-fill.o{background:linear-gradient(90deg,var(--amber),var(--rose))}
     .meter-row .v{font-family:var(--mono);font-size:.8rem;color:var(--muted);text-align:right}
     @media(max-width:640px){.meter-row{grid-template-columns:120px 1fr 30px;font-size:.78rem}}
   </style>
@@ -21,17 +23,21 @@
 <body>
 
 <nav class="site-menu" aria-label="Main menu">
-  <a href="/">Home</a>
-  <a href="/about-me/">About Me</a>
-  <a href="/profile/">Profile</a>
-  <a href="/github-projects/">GitHub Projects</a>
-  <a href="/swtrends/" aria-current="page">SW Trends</a>
+  <span class="site-menu-spacer" aria-hidden="true"></span>
+  <div class="site-menu-links">
+    <a href="/">Home</a>
+    <a href="/profile/">Profile</a>
+    <a href="/#activity">Activity</a>
+    <a href="/github-projects/">GitHub Projects</a>
+    <a href="/swtrends/" aria-current="page">SW Trends</a>
+  </div>
+  <div class="site-theme-slot" data-site-theme-slot></div>
 </nav>
 
 <main class="wrap">
 
   <header class="hero">
-    <span class="eyebrow"><span class="dot" style="background:#fbbf24;box-shadow:0 0 0 3px rgba(251,191,36,.2)"></span>Software Stack Trends · Outlook Issue</span>
+    <span class="eyebrow"><span class="dot" style="background:var(--amber);box-shadow:0 0 0 3px var(--amber-ring)"></span>Software Stack Trends · Outlook Issue</span>
     <h1 class="display">Software Stack<br>Trends for <span style="color:var(--amber)">2027</span></h1>
     <p class="hero-lead">
       2026년의 실제 궤적에서 도출한 <strong>2027년 아웃룩</strong>입니다. 이 페이지는 <strong>전망</strong>이며 사실이 아닙니다.

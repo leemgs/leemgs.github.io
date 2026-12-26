@@ -7,6 +7,8 @@
   <title>Profile HTML Editor</title>
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/site-shell.css">
+  <link rel="stylesheet" href="/assets/site-theme.css">
+  <script src="/assets/site-theme.js"></script>
   <style>
     .editor-shell{width:min(1500px,calc(100% - 24px));margin:24px auto 50px}
     .editor-panel{padding:20px;background:var(--paper);border-radius:12px;box-shadow:0 12px 35px rgba(8,30,65,.35)}
@@ -29,14 +31,29 @@
     #status{min-height:24px;margin:12px 2px 0;font-weight:700}
     #status.error{color:#bd2525}#status.success{color:#167038}
     @media(max-width:760px){.save-panel{grid-template-columns:1fr}.editor-frame,.raw-editor{height:62vh}.toolbar .separator{display:none}}
+    /* --- shared site theme integration (site-theme.css loads after site-shell.css) --- */
+    body{background:repeating-linear-gradient(180deg, rgba(255,255,255,.045) 0 1px, transparent 1px 4px), radial-gradient(1200px 720px at 50% -12%, rgba(255,255,255,.42), transparent 60%), linear-gradient(180deg, var(--desktop-1), var(--desktop-2) 45%, var(--desktop-3)); background-attachment:fixed}
+    .editor-panel{background:var(--win);color:var(--text);border:1px solid var(--border-strong)}
+    .mode-tab{color:var(--muted)}
+    .mode-tab[aria-selected="true"]{background:var(--win);color:var(--accent)}
+    .save-panel input{background:#fff;color:#182237}
+    html[data-theme="midnight"] #status.error{color:#ff9b9b}
+    html[data-theme="midnight"] #status.success{color:#7ee2a8}
   </style>
   <script src="/external-links.js" defer></script>
 </head>
 <body>
   <nav class="site-menu" aria-label="Main menu">
-  <a href="/about-me/" aria-current="page">About Me</a>
-  <a href="/github-projects/">Github Projects</a>
-</nav>
+    <span class="site-menu-spacer" aria-hidden="true"></span>
+    <div class="site-menu-links">
+      <a href="/">Home</a>
+      <a href="/profile/">Profile</a>
+      <a href="/#activity">Activity</a>
+      <a href="/github-projects/">GitHub Projects</a>
+      <a href="/swtrends/">SW Trends</a>
+    </div>
+    <div class="site-theme-slot" data-site-theme-slot></div>
+  </nav>
   <main class="editor-shell">
     <section class="editor-panel">
       <div class="editor-heading">
@@ -151,7 +168,8 @@
       const styles = Array.from(parsed.head.querySelectorAll('style')).map(style => style.outerHTML).join('\n');
       ready = false;
       lastRange = null;
-      frame.srcdoc = `<!doctype html><html><head><base href="${location.origin}/about-me/">${styles}<style>body{background:#eef3f9;padding:18px}.hero-inner,.content{max-width:1100px;margin:0 auto 24px}.editable-region{outline:2px dashed #2879ed;outline-offset:5px}.editable-region:focus{outline:3px solid #2879ed}</style></head><body><div id="editable-profile"><div class="hero-inner editable-region">${hero.innerHTML}</div><div class="content editable-region">${content.innerHTML}</div></div></body></html>`;
+      const theme = document.documentElement.getAttribute('data-theme') || 'aqua';
+      frame.srcdoc = `<!doctype html><html data-theme="${theme}"><head><base href="${location.origin}/about-me/"><link rel="stylesheet" href="/assets/site-theme.css">${styles}<style>body{background:var(--desktop-2,#eef3f9);padding:18px}.hero-inner,.content{max-width:1100px;margin:0 auto 24px}.editable-region{outline:2px dashed #2879ed;outline-offset:5px}.editable-region:focus{outline:3px solid #2879ed}</style></head><body><div id="editable-profile"><div class="hero-inner editable-region">${hero.innerHTML}</div><div class="content editable-region">${content.innerHTML}</div></div></body></html>`;
       frame.addEventListener('load', () => {
         const doc = frame.contentDocument;
         const editableProfile = doc.querySelector('#editable-profile');
