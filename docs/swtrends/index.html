@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Software Stack Trends · 2026 Verified &amp; 2027 Outlook | Geunsik Lim</title>
+  <meta name="description" content="Software Stack Trends — 2026년 실제 출시·표준 사실과 2027년 전망을 도시적 인포그래픽으로 정리한 스택 레이어 대시보드." />
+  <meta name="theme-color" content="#070b10" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/swtrends/assets/trends.css" />
+</head>
+<body>
+
+<nav class="site-menu" aria-label="Main menu">
+  <a href="/">Home</a>
+  <a href="/about-me/">About Me</a>
+  <a href="/profile/">Profile</a>
+  <a href="/github-projects/">GitHub Projects</a>
+  <a href="/swtrends/" aria-current="page">SW Trends</a>
+</nav>
+
+<main class="wrap">
+
+  <!-- ============================================================ HERO -->
+  <header class="hero">
+    <span class="eyebrow"><span class="dot"></span>Software Stack Intelligence · Issue 2026–2027</span>
+    <h1 class="display">Software Stack<br><span class="accent">Trends</span> <span class="thin">/ 2026 → 2027</span></h1>
+    <p class="hero-lead">
+      실리콘·커널·런타임·클라우드·AI 에이전트·보안까지 6개 레이어로 읽는 소프트웨어 스택의 지형.
+      <strong>2026 페이지는 공식 출처로 확인한 “이미 출시된 사실”</strong>만, <strong>2027 페이지는 2026년 궤적에서 도출한 “전망·관전 포인트”</strong>만 담았습니다.
+    </p>
+    <div class="hero-meta">
+      <span class="meta-chip">UPDATED 2026-12-26 KST</span>
+      <span class="meta-chip">COMPILED BY GEUNSIK LIM</span>
+      <span class="meta-chip">6 STACK LAYERS</span>
+      <span class="meta-chip">ZERO-RUNTIME · PURE HTML/CSS/SVG</span>
+    </div>
+
+    <!-- KPI strip: every number is a verified fact from a primary source (see /swtrends/2026/) -->
+    <div class="kpi-strip" aria-label="Verified headline figures">
+      <div class="kpi">
+        <div class="num">7.4</div>
+        <div class="lbl">Linux mainline kernel</div>
+        <div class="sub">released 2026-12-20 · kernel.org</div>
+      </div>
+      <div class="kpi">
+        <div class="num">1.101.0</div>
+        <div class="lbl">Rust stable</div>
+        <div class="sub">released 2026-12-24 · blog.rust-lang.org</div>
+      </div>
+      <div class="kpi">
+        <div class="num">1.38</div>
+        <div class="lbl">Kubernetes</div>
+        <div class="sub">released 2026-12-16</div>
+      </div>
+      <div class="kpi">
+        <div class="num">2026-07-28</div>
+        <div class="lbl">MCP spec revision</div>
+        <div class="sub">latest · modelcontextprotocol.io</div>
+      </div>
+      <div class="kpi">
+        <div class="num">0.3.0</div>
+        <div class="lbl">WASI · native async</div>
+        <div class="sub">shipped 2026-06-11 · wasi.dev</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================ TIMELINE RIBBON -->
+  <section class="block" id="timeline" aria-labelledby="timeline-title">
+    <div class="sec-head">
+      <span class="sec-index">01 / TIMELINE</span>
+      <h2 class="sec-title" id="timeline-title">연도별 타임라인</h2>
+      <p class="sec-sub">기존 <code>leemgs.mooo.com/open/trends/</code> 연도별 아카이브(2001–2025)를 원문 그대로 마이그레이션하고, 2026 · 2027을 이어 붙인 타임라인.</p>
+    </div>
+    <div class="ribbon cols-5">
+      <article class="rnode locked">
+        <div class="yr">2001–2023</div>
+        <div class="nm">Legacy Infographic Archive <span class="badge lock">ARCHIVED</span></div>
+        <p>2001 · 2008 · 2017–2023 인포그래픽 9종(PNG)을 원문 그대로 이전. <a href="/swtrends/legacy/">레거시 아카이브 →</a></p>
+      </article>
+      <article class="rnode locked">
+        <div class="yr">2024</div>
+        <div class="nm">Software Stack Trends for 2024 <span class="badge lock">DIAGRAM</span></div>
+        <p>2023년 하우스 스타일 4-레이어로 다시 그린 2024 스택 다이어그램. <a href="/swtrends/legacy/2024/">2024 페이지 보기 →</a></p>
+      </article>
+      <article class="rnode locked">
+        <div class="yr">2025</div>
+        <div class="nm">2025년도 IT 기술 트렌드 <span class="badge lock">ARCHIVED · KO</span></div>
+        <p>한국어 HTML 본문(4개 레이어)은 원문 그대로 보존하고, 인포그래픽은 4-레이어 다이어그램으로 재제작(원본 AI 이미지는 archive에 보존). <a href="/swtrends/legacy/2025/">2025 아카이브 →</a></p>
+      </article>
+      <article class="rnode verified">
+        <div class="yr">2026</div>
+        <div class="nm">Software Stack Trends for 2026 <span class="badge v">VERIFIED</span></div>
+        <p>2026년에 실제로 출시·적용된 버전과 표준, 규제 일정. 모든 항목에 공식 출처와 날짜. <a href="/swtrends/2026/">2026 페이지 보기 →</a></p>
+      </article>
+      <article class="rnode outlook">
+        <div class="yr">2027</div>
+        <div class="nm">Software Stack Trends for 2027 <span class="badge o">OUTLOOK</span></div>
+        <p>2026년 궤적에서 뽑은 2027년 관전 포인트와 확정된 2027 일정. <a href="/swtrends/2027/">2027 페이지 보기 →</a></p>
+      </article>
+    </div>
+    <div class="year-strip" aria-label="Migrated legacy years">
+      <a class="year-card" href="/swtrends/legacy/2001/"><span class="y">2001</span><span class="t">LEGACY · PNG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2008/"><span class="y">2008</span><span class="t">LEGACY · PNG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2017/"><span class="y">2017</span><span class="t">LEGACY · PNG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2018/"><span class="y">2018</span><span class="t">LEGACY · PNG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2019/"><span class="y">2019</span><span class="t">LEGACY · PNG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2020/"><span class="y">2020</span><span class="t">LEGACY · PNG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2021/"><span class="y">2021</span><span class="t">LEGACY · PNG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2022/"><span class="y">2022</span><span class="t">LEGACY · PNG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2023/"><span class="y">2023</span><span class="t">LEGACY · PNG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2024/"><span class="y">2024</span><span class="t">DIAGRAM · PNG + SVG</span></a>
+      <a class="year-card" href="/swtrends/legacy/2025/"><span class="y">2025</span><span class="t">DIAGRAM · HTML</span></a>
+      <a class="year-card new" href="/swtrends/2026/"><span class="y">2026</span><span class="t">NEW · VERIFIED</span></a>
+      <a class="year-card out" href="/swtrends/2027/"><span class="y">2027</span><span class="t">NEW · OUTLOOK</span></a>
+    </div>
+  </section>
+
+
+  <!-- ============================================================ 4-YEAR DIAGRAM GALLERY -->
+  <section class="block" id="diagrams" aria-labelledby="diagrams-title">
+    <div class="sec-head">
+      <span class="sec-index">02 / STACK DIAGRAMS</span>
+      <h2 class="sec-title" id="diagrams-title">4-Year Stack Diagrams · 2024 → 2027</h2>
+      <p class="sec-sub">2023년 에디션의 4-레이어 하우스 스타일 그대로 다시 그린 스택 다이어그램 4종. 썸네일을 누르면 <span class="mono">1600×1200</span> 원본 PNG가 새 창에서 열립니다.</p>
+    </div>
+    <div class="gallery4">
+      <a class="gal-card" href="/swtrends/assets/diagrams/it-trends-2024.png" target="_blank" rel="noopener">
+        <img src="/swtrends/assets/diagrams/it-trends-2024.png" alt="2024 Software Stack Trends 4-layer diagram" loading="lazy" />
+        <span class="cap"><b>2024</b><span>STACK DIAGRAM · PNG 1600×1200</span></span>
+      </a>
+      <a class="gal-card" href="/swtrends/assets/diagrams/it-trends-2025.png" target="_blank" rel="noopener">
+        <img src="/swtrends/assets/diagrams/it-trends-2025.png" alt="2025 Software Stack Trends 4-layer diagram" loading="lazy" />
+        <span class="cap"><b>2025</b><span>STACK DIAGRAM · PNG 1600×1200</span></span>
+      </a>
+      <a class="gal-card" href="/swtrends/assets/diagrams/it-trends-2026.png" target="_blank" rel="noopener">
+        <img src="/swtrends/assets/diagrams/it-trends-2026.png" alt="2026 Software Stack Trends 4-layer diagram" loading="lazy" />
+        <span class="cap"><b>2026</b><span>VERIFIED · PNG 1600×1200</span></span>
+      </a>
+      <a class="gal-card" href="/swtrends/assets/diagrams/it-trends-2027.png" target="_blank" rel="noopener">
+        <img src="/swtrends/assets/diagrams/it-trends-2027.png" alt="2027 Software Stack Trends 4-layer diagram (OUTLOOK)" loading="lazy" />
+        <span class="cap"><b>2027</b><span>OUTLOOK · PNG 1600×1200</span></span>
+      </a>
+    </div>
+    <p class="sec-sub" style="margin-top:10px">벡터 원본(SVG):
+      <a href="/swtrends/assets/diagrams/it-trends-2024.svg" target="_blank" rel="noopener">2024</a> ·
+      <a href="/swtrends/assets/diagrams/it-trends-2025.svg" target="_blank" rel="noopener">2025</a> ·
+      <a href="/swtrends/assets/diagrams/it-trends-2026.svg" target="_blank" rel="noopener">2026</a> ·
+      <a href="/swtrends/assets/diagrams/it-trends-2027.svg" target="_blank" rel="noopener">2027</a>
+      &nbsp;|&nbsp; 연도별 상세 페이지:
+      <a href="/swtrends/legacy/2024/">2024</a> ·
+      <a href="/swtrends/legacy/2025/">2025</a> ·
+      <a href="/swtrends/2026/">2026</a> ·
+      <a href="/swtrends/2027/">2027</a></p>
+  </section>
+
+  <!-- ============================================================ STACK LAYER MAP -->
+  <section class="block" id="stack-map" aria-labelledby="stack-map-title">
+    <div class="sec-head">
+      <span class="sec-index">03 / STACK MAP</span>
+      <h2 class="sec-title" id="stack-map-title">6-Layer Stack Diagram</h2>
+      <p class="sec-sub"><span class="badge v">VERIFIED</span> 2026년 실제 출시·표준 &nbsp;·&nbsp; <span class="badge o">OUTLOOK</span> 2027년 전망/관전 포인트</p>
+    </div>
+
+    <div class="layer-map">
+      <div class="layer">
+        <div class="idx">L1</div>
+        <div class="lname">Silicon &amp; Hardware<small>SILICON · INTERCONNECT · EDGE</small></div>
+        <div class="chips">
+          <span class="chip">CXL 4.0 spec (128 GT/s)</span>
+          <span class="chip">Linux 7.0 ARM64 64B atomics</span>
+          <span class="chip">7.0 RISC-V Zicfiss/Zicfilp</span>
+          <span class="chip o">ARM64 / NUMA 서버 확산</span>
+          <span class="chip o">CXL 4.0 생태계·CXL 메모리</span>
+          <span class="chip o">엣지 NPU·온디바이스 추론</span>
+        </div>
+      </div>
+      <div class="layer">
+        <div class="idx">L2</div>
+        <div class="lname">Kernel &amp; OS<small>LINUX · DISTRIBUTIONS</small></div>
+        <div class="chips">
+          <span class="chip">Linux 7.0 (2026-04-12)</span>
+          <span class="chip">Linux 7.4 (2026-12-20)</span>
+          <span class="chip">Rust “experimental” 해제</span>
+          <span class="chip">6.18 LTS 유지</span>
+          <span class="chip o">7.4 LTS 지정 여부</span>
+          <span class="chip o">Rust 드라이버 확산</span>
+        </div>
+      </div>
+      <div class="layer">
+        <div class="idx">L3</div>
+        <div class="lname">Runtime &amp; Languages<small>COMPILERS · RUNTIMES</small></div>
+        <div class="chips">
+          <span class="chip">Rust 1.101.0</span>
+          <span class="chip">Python 3.15.3</span>
+          <span class="chip">Go 1.27.5</span>
+          <span class="chip">Node 26 LTS</span>
+          <span class="chip">GCC 16.1 · C++26</span>
+          <span class="chip">JDK 27</span>
+          <span class="chip o">Python 3.16 · Go 1.28</span>
+          <span class="chip o">WASI 1.0 로드맵</span>
+        </div>
+      </div>
+      <div class="layer">
+        <div class="idx">L4</div>
+        <div class="lname">Cloud &amp; Data Infra<small>ORCHESTRATION · DATA · CRYPTO</small></div>
+        <div class="chips">
+          <span class="chip">Kubernetes 1.38</span>
+          <span class="chip">PostgreSQL 19</span>
+          <span class="chip">OpenSSL 4.1</span>
+          <span class="chip">WASI 0.3.3</span>
+          <span class="chip o">Kubernetes 1.39/1.40</span>
+          <span class="chip o">FinOps · AI 컴퓨트 비용</span>
+          <span class="chip o">Wasm 엣지 런타임</span>
+        </div>
+      </div>
+      <div class="layer">
+        <div class="idx">L5</div>
+        <div class="lname">AI &amp; Agent Layer<small>PROTOCOLS · CODING AGENTS · OPEN WEIGHTS</small></div>
+        <div class="chips">
+          <span class="chip">MCP 2026-07-28</span>
+          <span class="chip">Agent Skills → AAIF</span>
+          <span class="chip">Coding agents (Claude Code · Codex · Gemini CLI)</span>
+          <span class="chip o">Stateless MCP · MCP Events</span>
+          <span class="chip o">멀티에이전트 오케스트레이션</span>
+          <span class="chip o">오픈웨이트·온디바이스</span>
+        </div>
+      </div>
+      <div class="layer">
+        <div class="idx">L6</div>
+        <div class="lname">DevEx &amp; Security<small>SUPPLY CHAIN · COMPLIANCE · PQC</small></div>
+        <div class="chips">
+          <span class="chip">EU CRA 신고 의무 개시 2026-09-11</span>
+          <span class="chip">EU AI Act 집행 개시 2026-08-02</span>
+          <span class="chip">Linux 7.0 ML-DSA 검증</span>
+          <span class="chip o">CRA 전면 적용 2027-12-11</span>
+          <span class="chip o">양자내성(PQC) 하이브리드 TLS</span>
+          <span class="chip o">SLSA · SBOM · attestation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ BENTO: pages -->
+  <section class="block" id="issues" aria-labelledby="issues-title">
+    <div class="sec-head">
+      <span class="sec-index">04 / ISSUES</span>
+      <h2 class="sec-title" id="issues-title">이슈 페이지</h2>
+      <p class="sec-sub">연도별 상세 페이지. 사실(2026)과 전망(2027)의 표기 규칙이 다릅니다.</p>
+    </div>
+
+    <div class="bento">
+      <article class="card wide">
+        <span class="badge v">VERIFIED · 2026</span>
+        <h3>Software Stack Trends for 2026</h3>
+        <p>Linux 6.18 LTS → 7.0 → 7.4, Rust 커널 “experimental” 해제, Ubuntu 26.04 LTS, GCC 16.1 C++26 리플렉션, WASI 0.3 네이티브 async, MCP 2026-07-28, Kubernetes 1.38, PostgreSQL 19, EU CRA·AI Act 일정까지 — 2026년에 <strong>실제로 나온 것</strong>만 모았습니다.</p>
+        <ul>
+          <li>월별 릴리스 타임라인 (1월→12월)</li>
+          <li>6개 레이어별 검증 항목 + 공식 출처 링크</li>
+          <li>“2026년 확정 팩트 vs 2027년 예고” 구분 표시</li>
+        </ul>
+        <a class="card-link" href="/swtrends/2026/">2026 상세 페이지 열기 →</a>
+      </article>
+
+      <article class="card wide o">
+        <span class="badge o">OUTLOOK · 2027</span>
+        <h3>Software Stack Trends for 2027</h3>
+        <p>2026년 궤적에서 뽑은 2027년의 관전 포인트. <strong>확정된 2027 일정(사실)</strong>과 <strong>전망(추정)</strong>을 카드 배지로 분리하고, 각 전망에 “근거가 된 2026 사실”을 함께 적었습니다.</p>
+        <ul>
+          <li>2027 확정 일정 캘린더 (CRA 전면 적용, EU AI Act 고위험 규칙, WASI 0.3.x, Debian 14 freeze 등)</li>
+          <li>레이어별 “근거 → 전망 → 관전 지표” 카드</li>
+          <li>임팩트 × 주류화 시점 포지셔닝 매트릭스</li>
+        </ul>
+        <a class="card-link" href="/swtrends/2027/">2027 전망 페이지 열기 →</a>
+      </article>
+
+      <article class="card full">
+        <span class="badge v">MIGRATED · 2026-12-26</span>
+        <h3>Legacy Archive — 기존 연도별 아카이브 (2001–2025)</h3>
+        <p>기존 <code>https://leemgs.mooo.com/open/trends/</code>(Software Trends Forecast)를 원문 그대로 옮겨 왔습니다. <strong>2001 · 2008 · 2017–2023</strong> 인포그래픽 PNG 9종, <strong>2025</strong> 한국어 HTML 페이지(4개 레이어: Application / Middleware / Operating System / Hardware), 원본 허브 HTML과 <code>ai-war-map-20230101.png</code>까지 총 12개 파일을 <code>/swtrends/legacy/archive/</code>에 가공 없이 보존했습니다. 원본 섹션의 외부 링크 컬렉션(Software War · AI War · Linux Kernel Map · AI Model Visualization)도 그대로 이어받았습니다.</p>
+        <ul>
+          <li><a href="/swtrends/legacy/">레거시 아카이브 허브 →</a></li>
+          <li><a href="/swtrends/legacy/2025/">2025년도 IT 기술 트렌드 (HTML) →</a> · <a href="/swtrends/legacy/2023/">2023</a> · <a href="/swtrends/legacy/2022/">2022</a> · <a href="/swtrends/legacy/2021/">2021</a> · <a href="/swtrends/legacy/2020/">2020</a> · <a href="/swtrends/legacy/2019/">2019</a> · <a href="/swtrends/legacy/2018/">2018</a> · <a href="/swtrends/legacy/2017/">2017</a> · <a href="/swtrends/legacy/2008/">2008</a> · <a href="/swtrends/legacy/2001/">2001</a></li>
+          <li><a href="/swtrends/legacy/archive/index.html">원본 허브 HTML (변경 없음)</a> · <a href="https://leemgs.mooo.com/open/trends/" target="_blank" rel="noopener">원본 출처: leemgs.mooo.com/open/trends/</a></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================================ METHOD -->
+  <section class="block" id="method" aria-labelledby="method-title">
+    <div class="sec-head">
+      <span class="sec-index">05 / METHOD</span>
+      <h2 class="sec-title" id="method-title">읽는 법 &amp; 검증 규칙</h2>
+    </div>
+    <div class="bento">
+      <article class="card">
+        <span class="k">Rule 01</span>
+        <h3><span class="badge v">VERIFIED</span></h3>
+        <p>2026 페이지에만 사용. 공식 릴리스 노트·프로젝트 사이트·법령 원문에서 <strong>버전·날짜를 직접 확인</strong>한 항목입니다. 확인하지 못한 수치는 싣지 않습니다.</p>
+      </article>
+      <article class="card o">
+        <span class="k">Rule 02</span>
+        <h3><span class="badge o">OUTLOOK</span></h3>
+        <p>2027 페이지에만 사용. 미래 예측이며 사실이 아닙니다. “근거(2026 사실)”와 “관전 지표”를 반드시 같이 적어 판단할 수 있게 했습니다.</p>
+      </article>
+      <article class="card">
+        <span class="k">Rule 03</span>
+        <h3>날짜 표기</h3>
+        <p>모든 날짜는 <span class="mono">YYYY-MM-DD</span>(KST 기준 아님, 출처가 밝힌 날짜 그대로). 시점 고정: <span class="mono">2026-12-26</span>.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="fnav">
+      <a href="/">leemgs.github.io</a>
+      <a href="/swtrends/2026/">2026 Verified</a>
+      <a href="/swtrends/2027/">2027 Outlook</a>
+      <a href="/swtrends/legacy/">Legacy Archive</a>
+    </div>
+    <div>Software Stack Trends · urban infographic edition · © 2026 Geunsik Lim · Built with pure HTML/CSS/SVG.</div>
+  </footer>
+
+</main>
+</body>
+</html>
