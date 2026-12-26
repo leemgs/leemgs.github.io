@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-label="2001 Software Stack Trends layered diagram">
+<defs><linearGradient id="hdr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3AAEFF"/><stop offset="1" stop-color="#0086E6"/></linearGradient><filter id="sh" x="-10%" y="-30%" width="120%" height="180%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#00365c" flood-opacity="0.28"/></filter></defs>
+<rect x="0" y="0" width="1600" height="1200" fill="#ffffff"/>
+<rect x="460.0" y="24" width="680" height="76" rx="38.0" fill="url(#hdr)" filter="url(#sh)"/>
+<text x="800.0" y="74.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#ffffff" letter-spacing="0.4">2001 Software Stack Trends</text>
+<text x="800.0" y="136" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" fill="#1c1c1c">Ver. 20261226, https://leemgs.github.io/swtrends/</text>
+<line x1="68" y1="402" x2="1568" y2="402" stroke="#141414" stroke-width="3.2" stroke-dasharray="15 11"/>
+<rect x="62.5" y="396.5" width="11" height="11" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="1562.5" y="396.5" width="11" height="11" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<line x1="68" y1="678" x2="1568" y2="678" stroke="#141414" stroke-width="3.2" stroke-dasharray="15 11"/>
+<rect x="62.5" y="672.5" width="11" height="11" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="1562.5" y="672.5" width="11" height="11" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<line x1="68" y1="910" x2="1568" y2="910" stroke="#141414" stroke-width="3.2" stroke-dasharray="15 11"/>
+<rect x="62.5" y="904.5" width="11" height="11" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="1562.5" y="904.5" width="11" height="11" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<text x="192" y="295.5" text-anchor="end" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#C99700">Application</text>
+<text x="192" y="533.7" text-anchor="end" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#1f8f49">Middle-</text>
+<text x="192" y="567.3" text-anchor="end" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#1f8f49">ware</text>
+<text x="192" y="787.7" text-anchor="end" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0b86c4">Operating</text>
+<text x="192" y="821.3" text-anchor="end" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0b86c4">System</text>
+<text x="192" y="1000.5" text-anchor="end" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#4d76a8">Hardware</text>
+<rect x="210.0" y="186.0" width="193.2" height="95.0" rx="3" fill="#FFD829" stroke="#1b1b1b" stroke-width="1.6"/>
+<text x="306.6" y="242.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#111111">CGI</text>
+<rect x="405.2" y="228.5" width="10" height="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="417.2" y="186.0" width="193.2" height="95.0" rx="3" fill="#FFD829" stroke="#1b1b1b" stroke-width="1.6"/>
+<text x="513.9" y="242.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#111111">Web App</text>
+<rect x="612.5" y="228.5" width="10" height="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="624.5" y="186.0" width="193.2" height="95.0" rx="3" fill="#FFD829" stroke="#1b1b1b" stroke-width="1.6"/>
+<text x="721.1" y="226.7" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#111111">HTML /</text>
+<text x="721.1" y="258.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#111111">CSS / JS</text>
+<rect x="819.8" y="228.5" width="10" height="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="831.8" y="186.0" width="193.2" height="95.0" rx="3" fill="#FFD829" stroke="#1b1b1b" stroke-width="1.6"/>
+<text x="928.4" y="242.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#111111">IANA</text>
+<rect x="210.0" y="293.0" width="262.3" height="92.0" rx="3" fill="#FFD829" stroke="#1b1b1b" stroke-width="1.6"/>
+<text x="341.2" y="348.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#111111">GTK</text>
+<rect x="474.3" y="334.0" width="10" height="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="486.3" y="293.0" width="262.3" height="92.0" rx="3" fill="#FFD829" stroke="#1b1b1b" stroke-width="1.6"/>
+<text x="617.5" y="348.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#111111">QT</text>
+<rect x="750.7" y="334.0" width="10" height="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="762.7" y="293.0" width="262.3" height="92.0" rx="3" fill="#FFD829" stroke="#1b1b1b" stroke-width="1.6"/>
+<text x="893.8" y="348.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#111111">OpenOffice</text>
+<rect x="210.0" y="420.0" width="262.3" height="74.0" rx="3" fill="#2ECC71" stroke="#14532d" stroke-width="1.6"/>
+<text x="341.2" y="465.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">Network Protocol</text>
+<rect x="486.3" y="420.0" width="262.3" height="74.0" rx="3" fill="#2ECC71" stroke="#14532d" stroke-width="1.6"/>
+<text x="617.5" y="451.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">DataBase</text>
+<text x="617.5" y="479.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">(Oracle, MySQL)</text>
+<rect x="762.7" y="420.0" width="262.3" height="74.0" rx="3" fill="#2ECC71" stroke="#14532d" stroke-width="1.6"/>
+<text x="893.8" y="465.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">Media Codec</text>
+<rect x="210.0" y="504.5" width="400.5" height="74.0" rx="3" fill="#2ECC71" stroke="#14532d" stroke-width="1.6"/>
+<text x="410.2" y="535.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">Window Manager</text>
+<text x="410.2" y="563.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">(Gnome, KDE)</text>
+<rect x="624.5" y="504.5" width="400.5" height="74.0" rx="3" fill="#2ECC71" stroke="#14532d" stroke-width="1.6"/>
+<text x="824.8" y="549.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">JAVA</text>
+<rect x="210.0" y="589.0" width="400.5" height="74.0" rx="3" fill="#2ECC71" stroke="#14532d" stroke-width="1.6"/>
+<text x="410.2" y="620.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">Web Language</text>
+<text x="410.2" y="648.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">(Perl, PHP, ASP, JSP)</text>
+<rect x="624.5" y="589.0" width="400.5" height="74.0" rx="3" fill="#2ECC71" stroke="#14532d" stroke-width="1.6"/>
+<text x="824.8" y="620.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">Web Browser</text>
+<text x="824.8" y="648.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#111111">(Mozilla, Netscape, IE)</text>
+<rect x="210.0" y="696.0" width="400.5" height="95.0" rx="3" fill="#00B8F4" stroke="#0b3a52" stroke-width="1.6"/>
+<text x="410.2" y="751.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#111111">Virtualization</text>
+<rect x="612.5" y="738.5" width="10" height="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="624.5" y="696.0" width="400.5" height="95.0" rx="3" fill="#00B8F4" stroke="#0b3a52" stroke-width="1.6"/>
+<text x="824.8" y="737.3" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#111111">BSD Kernel</text>
+<text x="824.8" y="766.5" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#111111">(FreeBSD, NetBSD, OpenBSD)</text>
+<rect x="210.0" y="803.0" width="193.2" height="89.0" rx="3" fill="#00B8F4" stroke="#0b3a52" stroke-width="1.6"/>
+<text x="306.6" y="855.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#111111">Linux Kernel</text>
+<rect x="405.2" y="842.5" width="10" height="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="417.2" y="803.0" width="193.2" height="89.0" rx="3" fill="#00B8F4" stroke="#0b3a52" stroke-width="1.6"/>
+<text x="513.9" y="855.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#111111">RTOS</text>
+<rect x="612.5" y="842.5" width="10" height="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="624.5" y="803.0" width="193.2" height="89.0" rx="3" fill="#00B8F4" stroke="#0b3a52" stroke-width="1.6"/>
+<text x="721.1" y="855.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#111111">BSP</text>
+<rect x="819.8" y="842.5" width="10" height="10" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.6"/>
+<rect x="831.8" y="803.0" width="193.2" height="89.0" rx="3" fill="#00B8F4" stroke="#0b3a52" stroke-width="1.6"/>
+<text x="928.4" y="855.9" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#111111">FrameBuffer</text>
+<rect x="210.0" y="934.0" width="153.4" height="112.0" rx="3" fill="#6E98C9" stroke="#22384f" stroke-width="1.6"/>
+<text x="286.7" y="975.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#111111">Embedded SoC</text>
+<text x="286.7" y="996.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#111111">(ARM,</text>
+<text x="286.7" y="1016.7" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#111111">MIPS, SH)</text>
+<rect x="375.4" y="934.0" width="153.4" height="112.0" rx="3" fill="#6E98C9" stroke="#22384f" stroke-width="1.6"/>
+<text x="452.1" y="996.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#111111">PDA</text>
+<rect x="540.8" y="934.0" width="153.4" height="112.0" rx="3" fill="#6E98C9" stroke="#22384f" stroke-width="1.6"/>
+<text x="617.5" y="985.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#111111">Device</text>
+<text x="617.5" y="1008.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#111111">Drivers</text>
+<rect x="706.2" y="934.0" width="153.4" height="112.0" rx="3" fill="#6E98C9" stroke="#22384f" stroke-width="1.6"/>
+<text x="782.9" y="996.6" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#111111">GPU</text>
+<rect x="871.6" y="934.0" width="153.4" height="112.0" rx="3" fill="#6E98C9" stroke="#22384f" stroke-width="1.6"/>
+<text x="948.3" y="985.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#111111">Open</text>
+<text x="948.3" y="1008.2" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#111111">Hardware</text>
+<rect x="1040" y="412" width="230" height="488" rx="4" fill="#A9D0F5" stroke="#2f6aa8" stroke-width="1.8"/>
+<rect x="1052.0" y="424.0" width="206.0" height="110.0" rx="4" fill="rgba(255,255,255,0.78)" stroke="#2f6aa8" stroke-width="1.4"/>
+<text x="1155.0" y="473.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#111111">ERP</text>
+<text x="1155.0" y="501.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#111111">Web-service</text>
+<rect x="1052.0" y="546.0" width="206.0" height="110.0" rx="4" fill="rgba(255,255,255,0.78)" stroke="#2f6aa8" stroke-width="1.4"/>
+<text x="1155.0" y="595.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#111111">Kylix / Delphi</text>
+<text x="1155.0" y="623.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#111111">PowerBuilder</text>
+<rect x="1052.0" y="704.0" width="206.0" height="180.0" rx="4" fill="rgba(255,255,255,0.78)" stroke="#2f6aa8" stroke-width="1.4"/>
+<text x="1155.0" y="788.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#111111">Unix OS</text>
+<text x="1155.0" y="816.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#111111">(AIX, HPUX)</text>
+<rect x="1290" y="178" width="250" height="722" rx="4" fill="#C4C9CE" stroke="#59636e" stroke-width="1.8"/>
+<text x="1415.0" y="222" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#101418">Free Software</text>
+<rect x="1302.0" y="246.0" width="226.0" height="84.0" rx="4" fill="rgba(255,255,255,0.92)" stroke="#59636e" stroke-width="1.4"/>
+<text x="1415.0" y="295.4" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111111">GNU / Free Software</text>
+<rect x="1302.0" y="342.0" width="226.0" height="118.0" rx="4" fill="rgba(255,255,255,0.92)" stroke="#59636e" stroke-width="1.4"/>
+<text x="1415.0" y="408.4" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111111">X11</text>
+<rect x="1302.0" y="472.0" width="226.0" height="84.0" rx="4" fill="rgba(255,255,255,0.92)" stroke="#59636e" stroke-width="1.4"/>
+<text x="1415.0" y="521.4" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111111">GCC</text>
+<rect x="1302.0" y="724.0" width="226.0" height="88.0" rx="4" fill="rgba(255,255,255,0.92)" stroke="#59636e" stroke-width="1.4"/>
+<text x="1415.0" y="762.0" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#111111">Free Open</text>
+<text x="1415.0" y="790.1" text-anchor="middle" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#111111">Source Software</text>
+<text x="210" y="1106" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14.5" fill="#333333">* Original: Software Stack Trends For 2001, Version 20010103, Geunsik Lim (invain@daum.net). Box labels transcribed verbatim from the archived original infographic; unified layout rebuilt 2026-12-26.</text>
+<text x="1568" y="1134" text-anchor="end" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="12.5" fill="#6a6a6a">Software Stack Trends 2001 · rebuilt 2026-12-26 · leemgs.github.io/swtrends/</text>
+</svg>
