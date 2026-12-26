@@ -225,6 +225,42 @@
     .site-menu a:hover,.site-menu a[aria-current="page"]{text-decoration:none;background:linear-gradient(180deg,var(--sel-1),var(--sel-2));
       box-shadow:inset 0 1px rgba(255,255,255,.4),0 2px 6px rgba(0,0,0,.25)}
 
+
+    /* ===== Profile link hub (urban icon cards) ===== */
+    .link-hub{margin-top:18px;display:grid;gap:22px}
+    .link-group{margin:0}
+    .link-group-head{display:flex;align-items:center;gap:10px;margin:0 0 10px;
+      font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;font-size:12px;letter-spacing:.13em;
+      text-transform:uppercase;color:#7fe3f5;font-weight:800}
+    .link-group-head .cnt{font-size:10.5px;color:#7b8fa6;letter-spacing:.04em;border:1px solid rgba(140,180,220,.28);border-radius:999px;padding:1px 8px}
+    .link-group-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(34,211,238,.5),rgba(34,211,238,0))}
+    .link-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(186px,1fr));gap:10px}
+    .link-card{display:flex;align-items:center;gap:11px;min-width:0;padding:11px 13px;border-radius:12px;
+      text-decoration:none;color:#e8f0fa;border:1px solid rgba(140,180,220,.18);
+      background:linear-gradient(160deg,#111c29 0%,#0c141e 100%);
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.04);
+      transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease,background .16s ease}
+    .link-card:hover{text-decoration:none;transform:translateY(-2px);border-color:rgba(34,211,238,.6);
+      box-shadow:0 12px 24px rgba(2,10,20,.45),inset 0 1px 0 rgba(255,255,255,.06)}
+    .link-card .lico{flex:0 0 auto;width:32px;height:32px;display:grid;place-items:center;border-radius:9px;
+      color:#22d3ee;background:rgba(34,211,238,.10);border:1px solid rgba(34,211,238,.26)}
+    .link-card .lico svg{width:17px;height:17px;display:block}
+    .link-card.violet .lico{color:#c4b5fd;background:rgba(167,139,250,.12);border-color:rgba(167,139,250,.32)}
+    .link-card.amber .lico{color:#fcd34d;background:rgba(251,191,36,.12);border-color:rgba(251,191,36,.32)}
+    .link-card.lime .lico{color:#bef264;background:rgba(163,230,53,.10);border-color:rgba(163,230,53,.30)}
+    .link-card.rose .lico{color:#fda4af;background:rgba(251,113,133,.12);border-color:rgba(251,113,133,.30)}
+    .link-card.sky .lico{color:#7dd3fc;background:rgba(56,189,248,.12);border-color:rgba(56,189,248,.30)}
+    .link-card .ltext{min-width:0;display:block}
+    .link-card .lname{display:block;font-weight:800;font-size:.9rem;line-height:1.25;letter-spacing:-.01em;
+      white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .link-card .lsub{display:block;font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+      font-size:.68rem;color:#8fa3b8;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .link-card.disabled{opacity:.58;cursor:default;border-style:dashed;background:linear-gradient(160deg,#0d151f,#0a1018)}
+    .link-card.disabled:hover{transform:none;border-color:rgba(140,180,220,.25);box-shadow:none}
+    .link-card.disabled .lico{color:#94a3b8;background:rgba(148,163,184,.10);border-color:rgba(148,163,184,.25)}
+    @media (max-width:640px){.link-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+      .link-card{padding:9px 10px;gap:9px}.link-card .lico{width:28px;height:28px}.link-card .lname{font-size:.82rem}}
+
     /* ===== Scroll progress (aqua gel) ===== */
     #scroll-progress{position:fixed; top:0; left:0; height:4px; width:0%; z-index:100;
       background:linear-gradient(90deg, var(--sel-1), var(--sel-2));
@@ -464,6 +500,7 @@
   <a href="/about-me/">About Me</a>
   <a href="/profile/" aria-current="page">Profile</a>
   <a href="/github-projects/">GitHub Projects</a>
+  <a href="/trends/">Trends</a>
 </nav>
 
 <div id="scroll-progress"></div>
@@ -584,35 +621,6 @@
         <div><b>IEEE identifier</b></div><div>92541846</div>
         <div><b>EasyChair identifier</b></div><div>leemgs</div>
         <div><b>Skype</b></div><div>geunsik.lim</div>
-        <div><b>Blog</b></div><div><a href="http://blog.naver.com/invain" target="_blank" rel="noopener">http://blog.naver.com/invain</a></div>
-        <div><b>Jumpit</b></div><div><a href="https://www.jumpit.co.kr/myjumpit" target="_blank" rel="noopener">https://www.jumpit.co.kr/myjumpit</a></div>
-        <div><b>X (Twitter)</b></div><div><a href="https://x.com/leemgs" target="_blank" rel="noopener">https://x.com/leemgs</a></div>
-        <div><b>Facebook</b></div><div><a href="https://www.facebook.com/leemgs" target="_blank" rel="noopener">https://www.facebook.com/leemgs</a></div>
-        <div><b>GitHub Account</b></div><div><a href="https://github.com/leemgs/" target="_blank" rel="noopener">https://github.com/leemgs/</a></div>
-        <div><b>Cloud</b></div><div><a href="https://myoci.mooo.com/" target="_blank" rel="noopener">Free Oracle Cloud Instance (OCI)</a></div>
-        <div><b>MBTI Test</b></div>
-        <div>
-          <a href="https://www.16personalities.com/ko/%EC%84%B1%EA%B2%A9%EC%9C%A0%ED%98%95-enfj" target="_blank" rel="noopener">ENFJ</a>
-          <a href="/enfj-geunsiklim.pdf" target="_blank" rel="noopener">(Download the MBTI file)</a>
-        </div>
-        <div><b>GitHub Memory</b></div><div><a href="https://www.gitmemory.com/leemgs/" target="_blank" rel="noopener">https://www.gitmemory.com/leemgs/</a></div>
-        <div><b>Google Scholar Citations</b></div><div><a href="https://scholar.google.com/citations?hl=en&user=Oy8m5Z8AAAAJ" target="_blank" rel="noopener">https://scholar.google.com/citations?hl=en&amp;user=Oy8m5Z8AAAAJ</a></div>
-        <div><b>ORCID</b></div><div><a href="https://orcid.org/0000-0003-1845-7132" target="_blank" rel="noopener">https://orcid.org/0000-0003-1845-7132</a></div>
-        <div><b>My articles on arXiv</b></div><div><a href="https://arxiv.org/a/lim_g_1" target="_blank" rel="noopener">https://arxiv.org/a/lim_g_1</a></div>
-        <div><b>My articles on AlphaXiv</b></div><div><a href="https://www.alphaxiv.org/@geunsik-lim" target="_blank" rel="noopener">https://www.alphaxiv.org/@geunsik-lim</a></div>        
-        <div><b>Communications ACM account</b></div><div><a href="https://cacm.acm.org/" target="_blank" rel="noopener">https://cacm.acm.org/</a> (id: geunsikl)</div>
-        <div><b>IEEE account</b></div><div><a href="https://www.ieee.org/" target="_blank" rel="noopener">https://www.ieee.org/</a> (id: leemgs@gmail.com)</div>
-        <div><b>ScienceWISE</b></div><div>sciencewise.info/users/Geunsik_Lim (profile page currently unavailable)</div>
-        <div><b>OpenReview Account</b></div><div><a href="https://openreview.net/profile?id=~Geunsik_Lim1" target="_blank" rel="noopener">https://openreview.net/profile?id=~Geunsik_Lim1</a></div>
-        <div><b>Researcher ID</b></div><div><a href="https://publons.com/researcher/AAJ-5623-2020" target="_blank" rel="noopener">https://publons.com/researcher/AAJ-5623-2020</a></div>
-        <div><b>ResearchGate</b></div><div><a href="https://www.researchgate.net/profile/Geunsik-Lim-2" target="_blank" rel="noopener">https://www.researchgate.net/profile/Geunsik-Lim-2</a></div>
-        <div><b>Publons ID</b></div><div><a href="https://publons.com/researcher/1390521/geunsik-lim/" target="_blank" rel="noopener">https://publons.com/researcher/1390521/geunsik-lim/</a></div>
-        <div><b>DBLP ID</b></div><div><a href="https://dblp.org/pid/20/9588.html" target="_blank" rel="noopener">https://dblp.org/pid/20/9588.html</a></div>
-        <div><b>Semantic Scholar</b></div><div><a href="https://www.semanticscholar.org/author/Geunsik-Lim/8537854" target="_blank" rel="noopener">https://www.semanticscholar.org/author/Geunsik-Lim/8537854</a></div>
-        <div><b>Community (Fedora)</b></div><div><a href="http://leemgs.fedorapeople.org/" target="_blank" rel="noopener">http://leemgs.fedorapeople.org/</a></div>
-        <div><b>Community (Kandroid)</b></div><div><a href="http://www.kandroid.org/" target="_blank" rel="noopener">http://www.kandroid.org/</a></div>
-        <div><b>HomePage (restricted area)</b></div><div><b><a href="http://leemgs.mooo.com" target="_blank" rel="noopener">http://leemgs.mooo.com</a></b> &nbsp; <span class="chip">Power outage period: 23:30 ~ 07:30 (KST)</span></div>
-        <div><b>HomePage (open area)</b></div><div><b><a href="https://leemgs.github.io" target="_blank" rel="noopener">https://leemgs.github.io</a></b></div>
         <div><b>Affiliation</b></div><div>Samsung Electronics (Suwon city, South Korea)</div>
         <div><b>Work Experience</b></div><div>Refer to <a href="https://www.linkedin.com/in/leemgs" target="_blank" rel="noopener">LinkedIn</a></div>
         <div><b>Military Service</b></div><div>Army 7273 Troop Infantry Branch (26 months)</div>
@@ -620,7 +628,57 @@
         <div>I am a software engineer and researcher specializing in embedded platforms, operating systems, and AI-driven system software at Samsung Electronics. My work focuses on optimizing low-level system components for consumer electronics and IoT devices, including smartphones, TVs, and edge systems. I have strong expertise in Linux kernel internals, memory management, runtime scheduling, and on-device AI. I have contributed to major open-source projects such as Linux, GCC, Glibc, Android, and Tizen, and have shared my work as a speaker and reviewer at conferences like OLS, LCA, ACM/IEEE ICSE, and ACM MobiCom. My research has appeared in top-tier venues such as IEEE TMC, IEEE T-CE, IEEE ESL, ACM EuroSys, and ACM/IEEE ICSE, and I have received awards including the IEEE Chester Sall Award and multiple Samsung Best Paper Awards. I also hold several patents related to system optimization and embedded AI deployment. I am passionate about advancing intelligent edge computing and embedded AI, building practical solutions that combine system software and AI to power the next generation of devices.</div>
       </div>
       <div class="hr"></div>
-      <div class="btns">
+      <div class="link-hub" aria-label="Profile links grouped by category">
+        <section class="link-group" aria-label="Academic &amp; Research">
+          <h3 class="link-group-head"><span>01 / Academic &amp; Research</span><span class="cnt">11</span></h3>
+          <div class="link-grid">
+            <a class="link-card " href="https://scholar.google.com/citations?hl=en&amp;user=Oy8m5Z8AAAAJ" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span><span class="ltext"><span class="lname">Google Scholar</span><span class="lsub">Citations · Oy8m5Z8AAAAJ</span></span></a>
+            <a class="link-card lime" href="https://orcid.org/0000-0003-1845-7132" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 15.5v-7"/><circle cx="8.5" cy="7.8" r=".7" fill="currentColor"/><path d="M12 8.5h2a3.5 3.5 0 010 7h-2v-7z"/></svg></span><span class="ltext"><span class="lname">ORCID</span><span class="lsub">0000-0003-1845-7132</span></span></a>
+            <a class="link-card rose" href="https://arxiv.org/a/lim_g_1" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></svg></span><span class="ltext"><span class="lname">arXiv</span><span class="lsub">lim_g_1</span></span></a>
+            <a class="link-card violet" href="https://www.alphaxiv.org/@geunsik-lim" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></span><span class="ltext"><span class="lname">alphaXiv</span><span class="lsub">@geunsik-lim</span></span></a>
+            <a class="link-card violet" href="https://openreview.net/profile?id=~Geunsik_Lim1" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M9 10.5l2 2 4-4"/></svg></span><span class="ltext"><span class="lname">OpenReview</span><span class="lsub">~Geunsik_Lim1</span></span></a>
+            <a class="link-card amber" href="https://publons.com/researcher/AAJ-5623-2020" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 9h8M8 13h5"/></svg></span><span class="ltext"><span class="lname">ResearcherID / Publons</span><span class="lsub">AAJ-5623-2020</span></span></a>
+            <a class="link-card amber" href="https://publons.com/researcher/1390521/geunsik-lim/" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 9h8M8 13h5"/></svg></span><span class="ltext"><span class="lname">Publons ID</span><span class="lsub">1390521</span></span></a>
+            <a class="link-card sky" href="https://dblp.org/pid/20/9588.html" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span><span class="ltext"><span class="lname">DBLP</span><span class="lsub">pid 20/9588</span></span></a>
+            <a class="link-card sky" href="https://www.semanticscholar.org/author/Geunsik-Lim/8537854" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7a3 3 0 013 3v11a2 2 0 00-2-2H4z"/><path d="M20 5h-4a3 3 0 00-3 3v11a2 2 0 012-2h5z"/></svg></span><span class="ltext"><span class="lname">Semantic Scholar</span><span class="lsub">Geunsik Lim · 8537854</span></span></a>
+            <a class="link-card lime" href="https://www.researchgate.net/profile/Geunsik-Lim-2" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M12 7.5v4M12 11.5l-5.5 4.5M12 11.5l5.5 4.5"/></svg></span><span class="ltext"><span class="lname">ResearchGate</span><span class="lsub">Geunsik-Lim-2</span></span></a>
+            <a class="link-card  disabled" aria-disabled="true" title="Profile page currently unavailable"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg></span><span class="ltext"><span class="lname">ScienceWISE</span><span class="lsub">unavailable</span></span></a>
+          </div>
+        </section>
+        <section class="link-group" aria-label="Societies &amp; Memberships">
+          <h3 class="link-group-head"><span>02 / Societies &amp; Memberships</span><span class="cnt">2</span></h3>
+          <div class="link-grid">
+            <a class="link-card amber" href="https://cacm.acm.org/" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 7.6-8 9-4.6-1.4-8-4.5-8-9V6z"/><path d="M9 14l3-6 3 6M10 12h4"/></svg></span><span class="ltext"><span class="lname">Communications of the ACM</span><span class="lsub">id: geunsikl</span></span></a>
+            <a class="link-card sky" href="https://www.ieee.org/" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.8 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.8-4-9s1.3-6.4 4-9z"/></svg></span><span class="ltext"><span class="lname">IEEE</span><span class="lsub">id: leemgs@gmail.com</span></span></a>
+          </div>
+        </section>
+        <section class="link-group" aria-label="Code &amp; Engineering">
+          <h3 class="link-group-head"><span>03 / Code &amp; Engineering</span><span class="cnt">6</span></h3>
+          <div class="link-grid">
+            <a class="link-card lime" href="https://github.com/leemgs/" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.3a2.8 2.8 0 00-.8-2.2c2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 00-1.3-3.2 4.3 4.3 0 00-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 00-6 0C6.5 2 5.5 2.3 5.5 2.3a4.3 4.3 0 00-.1 3.2A4.6 4.6 0 004 8.7c0 4.7 2.8 5.7 5.5 6a2.8 2.8 0 00-.8 2.2V21"/></svg></span><span class="ltext"><span class="lname">GitHub</span><span class="lsub">@leemgs</span></span></a>
+            <a class="link-card violet" href="https://www.gitmemory.com/leemgs/" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></span><span class="ltext"><span class="lname">GitMemory</span><span class="lsub">leemgs</span></span></a>
+            <a class="link-card sky" href="https://myoci.mooo.com/" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 000-8 5.5 5.5 0 00-10.5 1.5A3.3 3.3 0 007 18z"/></svg></span><span class="ltext"><span class="lname">Oracle Cloud (OCI)</span><span class="lsub">Free ARM instance</span></span></a>
+            <a class="link-card rose" href="https://www.jumpit.co.kr/myjumpit" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 12h18"/></svg></span><span class="ltext"><span class="lname">Jumpit</span><span class="lsub">My Jumpit</span></span></a>
+            <a class="link-card sky" href="http://leemgs.fedorapeople.org/" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><path d="M12 8v8M8.5 10l7 4M15.5 10l-7 4"/></svg></span><span class="ltext"><span class="lname">Fedora People</span><span class="lsub">leemgs.fedorapeople.org</span></span></a>
+            <a class="link-card lime" href="http://www.kandroid.org/" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 7 0 0114 0v6H5z"/><path d="M8 7L6.5 4.5M16 7l1.5-2.5"/><circle cx="9.5" cy="11" r=".7" fill="currentColor"/><circle cx="14.5" cy="11" r=".7" fill="currentColor"/><path d="M8 16v4M16 16v4"/></svg></span><span class="ltext"><span class="lname">Kandroid</span><span class="lsub">kandroid.org</span></span></a>
+          </div>
+        </section>
+        <section class="link-group" aria-label="Social, Blog &amp; Personal">
+          <h3 class="link-group-head"><span>04 / Social, Blog &amp; Personal</span><span class="cnt">8</span></h3>
+          <div class="link-grid">
+            <a class="link-card lime" href="http://blog.naver.com/invain" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4.5-1 10-10-3.5-3.5-10 10z"/><path d="M13 6.5L16.5 10"/></svg></span><span class="ltext"><span class="lname">Naver Blog</span><span class="lsub">blog.naver.com/invain</span></span></a>
+            <a class="link-card sky" href="https://x.com/leemgs" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></span><span class="ltext"><span class="lname">X (Twitter)</span><span class="lsub">@leemgs</span></span></a>
+            <a class="link-card sky" href="https://www.facebook.com/leemgs" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></span><span class="ltext"><span class="lname">Facebook</span><span class="lsub">/leemgs</span></span></a>
+            <a class="link-card violet" href="https://www.16personalities.com/ko/%EC%84%B1%EA%B2%A9%EC%9C%A0%ED%98%95-enfj" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span class="ltext"><span class="lname">MBTI Test</span><span class="lsub">ENFJ · 16Personalities</span></span></a>
+            <a class="link-card violet" href="/enfj-geunsiklim.pdf" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M9 17v-5h1.7a1.5 1.5 0 010 3H9"/></svg></span><span class="ltext"><span class="lname">MBTI 결과 PDF</span><span class="lsub">enfj-geunsiklim.pdf</span></span></a>
+            <a class="link-card sky" href="https://www.linkedin.com/in/leemgs" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg></span><span class="ltext"><span class="lname">LinkedIn</span><span class="lsub">in/leemgs</span></span></a>
+            <a class="link-card rose" href="http://leemgs.mooo.com" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span><span class="ltext"><span class="lname">HomePage (restricted)</span><span class="lsub">SSO · 23:30–07:30 정전</span></span></a>
+            <a class="link-card lime" href="https://leemgs.github.io" target="_blank" rel="noopener"><span class="lico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.8 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.8-4-9s1.3-6.4 4-9z"/></svg></span><span class="ltext"><span class="lname">HomePage (open)</span><span class="lsub">leemgs.github.io</span></span></a>
+          </div>
+        </section>
+      </div>
+      <div class="hr"></div>
+<div class="btns">
         <a class="btn" href="/images/conf.png" target="_blank" rel="noopener">Conference Shortcut</a>
         <a class="btn" href="https://leemgs.mooo.com/open/conference/" target="_blank" rel="noopener">Open Conference Page</a>
       </div>
@@ -900,7 +958,7 @@
       </div>
       <ol>
         <li><a href="https://www.insun.pe.kr/" target="_blank" rel="noopener">Insun Pyo</a>, Software Engineer, Samsung Electronics · Open-source contributor to Tizen, systemd, and GLib · <a href="https://www.insun.pe.kr/" target="_blank" rel="noopener">Personal Site</a></li>
-        <li><a href="https://bonohubby.com/" target="_blank" rel="noopener">Seungmin Oh</a>, Staff Engineer, Samsung Electronics (with Samsung since 2015) · M.S. in Computer Software Engineering, Sungkyunkwan University · <a href="https://aclanthology.org/2026.acl-short.64/" target="_blank" rel="noopener">ACL 2026 (Short)</a>: Late Code Chunking · <a href="https://github.com/bonohubby" target="_blank" rel="noopener">GitHub</a> · <a href="https://bonohubby.com/" target="_blank" rel="noopener">Blog</a></li>
+        <li><a href="https://bonohubby.com/" target="_blank" rel="noopener">Seungmin Oh (오승민)</a>, Staff Engineer, Samsung Electronics (with Samsung since 2015) · M.S. in Computer Software Engineering, Sungkyunkwan University · <a href="https://aclanthology.org/2026.acl-short.64/" target="_blank" rel="noopener">ACL 2026 (Short)</a>: Late Code Chunking · <a href="https://github.com/bonohubby" target="_blank" rel="noopener">GitHub</a> · <a href="https://bonohubby.com/" target="_blank" rel="noopener">Blog</a></li>
         <li><a href="https://github.com/myungjoo" target="_blank" rel="noopener">Myungjoo Ham (함명주)</a>, Master (Technology VP), Samsung Research · Ph.D. in Computer Science, University of Illinois Urbana-Champaign (2009, Advisor: Gul Agha) · B.S. in EECS, KAIST · Founder &amp; Maintainer of NNStreamer and NNTrainer · Linux kernel maintainer (devfreq, extcon) · <a href="https://github.com/myungjoo" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/myungjoo-ham-72a1158/" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://jijoongmoon.github.io/" target="_blank" rel="noopener">Jijoong Moon (문지중)</a>, Principal Software Engineer, Samsung Research · Ph.D. in Aerospace Engineering, Seoul National University (2010, Advisor: SeungJo Kim) · Founder &amp; Maintainer of NNTrainer · <a href="https://jijoongmoon.github.io/" target="_blank" rel="noopener">Personal Site</a> · <a href="https://github.com/jijoongmoon" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/seikwon-kim-bb88283b/" target="_blank" rel="noopener">Seikwon Kim (김세권)</a>, Principal Engineer, Samsung Electronics · Ph.D. in Computer Science, KAIST (2014–2018, CASys Lab, Advisor: Jaehyuk Huh) · <a href="https://chikdolman.github.io/" target="_blank" rel="noopener">Personal Site</a></li>

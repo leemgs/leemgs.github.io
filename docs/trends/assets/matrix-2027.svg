@@ -1,0 +1,58 @@
+<svg viewBox="0 0 1120 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2027 outlook positioning matrix">
+<defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="rgba(34,211,238,.10)"/><stop offset="1" stop-color="rgba(167,139,250,.12)"/></linearGradient></defs>
+<rect x="110" y="50" width="960" height="420" fill="url(#pg)" stroke="rgba(160,190,220,.25)" rx="10"/>
+<line x1="110" y1="386.0" x2="1070" y2="386.0" stroke="rgba(160,190,220,.10)" stroke-dasharray="4 6"/>
+<line x1="110" y1="302.0" x2="1070" y2="302.0" stroke="rgba(160,190,220,.10)" stroke-dasharray="4 6"/>
+<line x1="110" y1="218.0" x2="1070" y2="218.0" stroke="rgba(160,190,220,.10)" stroke-dasharray="4 6"/>
+<line x1="110" y1="134.0" x2="1070" y2="134.0" stroke="rgba(160,190,220,.10)" stroke-dasharray="4 6"/>
+<line x1="282.79999999999995" y1="50" x2="282.79999999999995" y2="470" stroke="rgba(160,190,220,.10)" stroke-dasharray="4 6"/>
+<text x="282.79999999999995" y="492" fill="#8b9cb0" font-family="ui-monospace,monospace" font-size="11" text-anchor="middle">2027 H1</text>
+<line x1="590.0" y1="50" x2="590.0" y2="470" stroke="rgba(160,190,220,.10)" stroke-dasharray="4 6"/>
+<text x="590.0" y="492" fill="#8b9cb0" font-family="ui-monospace,monospace" font-size="11" text-anchor="middle">2027 H2</text>
+<line x1="916.4" y1="50" x2="916.4" y2="470" stroke="rgba(160,190,220,.10)" stroke-dasharray="4 6"/>
+<text x="916.4" y="492" fill="#8b9cb0" font-family="ui-monospace,monospace" font-size="11" text-anchor="middle">2028+</text>
+<text x="98" y="390.0" fill="#5e7188" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">1</text>
+<text x="98" y="306.0" fill="#5e7188" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">2</text>
+<text x="98" y="222.0" fill="#5e7188" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">3</text>
+<text x="98" y="138.0" fill="#5e7188" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">4</text>
+<text x="98" y="54.0" fill="#5e7188" font-family="ui-monospace,monospace" font-size="10" text-anchor="end">5</text>
+<text x="98" y="34" fill="#8b9cb0" font-family="ui-monospace,monospace" font-size="11">IMPACT ↑</text>
+<text x="1070" y="512" fill="#8b9cb0" font-family="ui-monospace,monospace" font-size="11" text-anchor="end">TIME-TO-MAINSTREAM → (주류화 시점)</text>
+<circle cx="302.0" cy="100.4" r="12.6" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="302.0" cy="100.4" r="3" fill="#22d3ee"/>
+<text x="316.0" y="98.4" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="start">Agent Skills · Stateless MCP</text>
+<circle cx="474.8" cy="117.2" r="12.3" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="474.8" cy="117.2" r="3" fill="#22d3ee"/>
+<text x="488.8" y="115.2" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="start">Rust in kernel (drivers)</text>
+<circle cx="935.6" cy="92.0" r="12.8" fill="#fbbf24" fill-opacity="0.22" stroke="#fbbf24" stroke-width="2"/>
+<circle cx="935.6" cy="92.0" r="3" fill="#fbbf24"/>
+<text x="921.6" y="90.0" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="end">CRA 전면 적용 (2027-12-11)</text>
+<circle cx="916.4" cy="142.4" r="11.8" fill="#fbbf24" fill-opacity="0.22" stroke="#fbbf24" stroke-width="2"/>
+<circle cx="916.4" cy="142.4" r="3" fill="#fbbf24"/>
+<text x="902.4" y="140.4" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="end">EU AI Act 고위험 (2027-12-02)</text>
+<circle cx="705.2" cy="201.2" r="10.8" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="705.2" cy="201.2" r="3" fill="#22d3ee"/>
+<text x="719.2" y="199.2" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="start">WASI 0.3.x → 1.0</text>
+<circle cx="782.0" cy="159.2" r="11.6" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="782.0" cy="159.2" r="3" fill="#22d3ee"/>
+<text x="796.0" y="157.2" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="start">PQC 하이브리드 TLS</text>
+<circle cx="398.0" cy="251.6" r="9.9" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="398.0" cy="251.6" r="3" fill="#22d3ee"/>
+<text x="412.0" y="249.6" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="start">Kubernetes 1.39/1.40</text>
+<circle cx="609.2" cy="285.2" r="9.3" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="609.2" cy="285.2" r="3" fill="#22d3ee"/>
+<text x="623.2" y="283.2" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="start">Debian 14 “Forky”</text>
+<circle cx="1002.8" cy="226.4" r="10.3" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="1002.8" cy="226.4" r="3" fill="#22d3ee"/>
+<text x="988.8" y="224.4" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="end">CXL 4.0 생태계</text>
+<circle cx="542.0" cy="167.6" r="11.4" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="542.0" cy="167.6" r="3" fill="#22d3ee"/>
+<text x="556.0" y="165.6" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="start">ARM64 서버 · NUMA</text>
+<circle cx="954.8" cy="192.8" r="10.9" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="954.8" cy="192.8" r="3" fill="#22d3ee"/>
+<text x="940.8" y="190.8" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="end">온디바이스 LLM · NPU</text>
+<circle cx="666.8" cy="234.8" r="10.2" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="666.8" cy="234.8" r="3" fill="#22d3ee"/>
+<text x="680.8" y="232.8" fill="#e8eef5" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700" text-anchor="start">FinOps for AI compute</text>
+<text x="110" y="546" fill="#5e7188" font-family="ui-monospace,monospace" font-size="10">정성 평가 (Geunsik Lim · Pickle 관점, 2026-12-26). 청록 = 2026 근거가 명확한 항목, 노랑 = 규제 데드라인 고정 항목. 좌표는 전망이며 사실이 아님.</text>
+</svg>
