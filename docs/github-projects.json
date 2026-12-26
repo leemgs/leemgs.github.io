@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T04:29:08.914Z",
+  "generated_at": "2026-12-26T17:11:28.020Z",
   "owner": "leemgs",
-  "count": 23,
+  "count": 24,
   "projects": [
     {
       "name": "stock-quant-trader-kis",
       "url": "http://leemgs.mooo.com:8501/",
       "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
       "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-26T03:28:06Z",
+      "pushed_at": "2026-12-26T16:59:34Z",
       "updated_at": "2026-12-19T14:36:01Z"
     },
     {
@@ -16,7 +16,7 @@
       "url": "https://leemgs.github.io/webinar/",
       "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-26T03:03:53Z",
+      "pushed_at": "2026-12-26T16:59:25Z",
       "updated_at": "2026-12-19T14:37:02Z"
     },
     {
@@ -24,8 +24,24 @@
       "url": "https://leemgs.github.io/stock-alert/",
       "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
       "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-26T02:02:06Z",
+      "pushed_at": "2026-12-26T13:58:40Z",
       "updated_at": "2026-12-19T14:35:40Z"
+    },
+    {
+      "name": "linux-smatch-drift",
+      "url": "https://leemgs.github.io/linux-smatch-drift/",
+      "description": "",
+      "repo_url": "https://github.com/leemgs/linux-smatch-drift",
+      "pushed_at": "2026-12-26T10:37:35Z",
+      "updated_at": "2026-12-26T10:40:53Z"
+    },
+    {
+      "name": "github-projects",
+      "url": "https://leemgs.github.io/github-projects/",
+      "description": "🗂️ leemgs의 GitHub Pages 프로젝트 목록 허브 — projects.json 자동 갱신과 GMAIL_APP_PASSWORD 시크릿 일괄 업데이터",
+      "repo_url": "https://github.com/leemgs/github-projects",
+      "pushed_at": "2026-12-26T09:58:01Z",
+      "updated_at": "2026-12-19T14:33:14Z"
     },
     {
       "name": "truthprint",
@@ -106,14 +122,6 @@
       "repo_url": "https://github.com/leemgs/mymemo",
       "pushed_at": "2026-12-25T14:33:42Z",
       "updated_at": "2026-12-19T14:33:35Z"
-    },
-    {
-      "name": "github-projects",
-      "url": "https://leemgs.github.io/github-projects/",
-      "description": "🗂️ leemgs의 GitHub Pages 프로젝트 목록 허브 — projects.json 자동 갱신과 GMAIL_APP_PASSWORD 시크릿 일괄 업데이터",
-      "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-12-25T14:33:40Z",
-      "updated_at": "2026-12-19T14:33:14Z"
     },
     {
       "name": "bucket-list",
