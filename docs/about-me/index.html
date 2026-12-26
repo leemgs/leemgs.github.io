@@ -410,14 +410,17 @@
     li{margin:11px 0; line-height:1.6; font-size:15px}
     li::marker{color:var(--accent); font-weight:700}
 
-    .kv{display:grid; grid-template-columns:210px 1fr; gap:0; margin-top:8px; border-radius:9px; overflow:hidden; border:1px solid var(--border)}
-    .kv > div{min-width:0; overflow-wrap:anywhere; padding:9px 12px; line-height:1.5}
-    .kv > div:nth-child(4n+1), .kv > div:nth-child(4n+2){background:var(--stripe)}
-    .kv > div:nth-of-type(odd){font-weight:700; color:var(--muted); font-size:13px; letter-spacing:.2px; text-transform:uppercase}
-    @media (max-width:700px){
-      .kv{grid-template-columns:1fr; border:0}
-      .kv > div:nth-of-type(odd){padding-bottom:2px; background:transparent !important}
-      .kv > div:nth-of-type(even){padding-top:2px; margin-bottom:6px}
+    /* ===== Profile key/value — compact 2-column bento grid ===== */
+    .kv{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:7px; margin-top:8px}
+    .kv > .kv-item{min-width:0; display:flex; flex-direction:column; gap:2px; padding:7px 13px 8px;
+      border:1px solid var(--border); border-radius:9px; background:var(--stripe); overflow-wrap:anywhere}
+    .kv .k{font-weight:800; color:var(--muted); font-size:11px; line-height:1.35; letter-spacing:.65px; text-transform:uppercase}
+    .kv .v{font-size:14.5px; line-height:1.42; color:var(--text)}
+    .kv > .kv-item.wide .v{font-size:15px; line-height:1.5}
+    .kv > .kv-item.wide{grid-column:1 / -1}
+    @media (max-width:760px){
+      .kv{grid-template-columns:1fr}
+      .kv > .kv-item.wide{grid-column:auto}
     }
 
     /* ===== Buttons = glossy Aqua gel ===== */
@@ -614,22 +617,21 @@
         <span class="pill">Overview</span>
       </div>
       <div class="kv">
-        <div><b>Full name</b></div><div><b>Geunsik Lim</b></div>
-        <div><b>Home (road address)</b></div><div>Dongtanwoncheon-ro 915beon-gil, Youngtong-gu, Suwon-si, South Korea</div>
-        <div><b>Nickname</b></div><div>chiphead (like geek), invain (to no purpose, aimlessly)</div>
-        <div><b>Memories</b></div><div><a href="https://leemgs.github.io/with-people/" target="_blank" rel="noopener">A picture of memories</a> with friends and companions</div>
-        <div><b>E-mail</b></div><div><b>leemgs.at.gmail.com</b></div>
-        <div><b>Gtalker (Hangout)</b></div><div>leemgs.agmail.com</div>
-        <div><b>ICQ</b></div><div>46455794</div>
-        <div><b>EDAS identifier</b></div><div>743415</div>
-        <div><b>IEEE identifier</b></div><div>92541846</div>
-        <div><b>EasyChair identifier</b></div><div>leemgs</div>
-        <div><b>Skype</b></div><div>geunsik.lim</div>
-        <div><b>Affiliation</b></div><div>Samsung Electronics (Suwon city, South Korea)</div>
-        <div><b>Work Experience</b></div><div>Refer to <a href="https://www.linkedin.com/in/leemgs" target="_blank" rel="noopener">LinkedIn</a></div>
-        <div><b>Military Service</b></div><div>Army 7273 Troop Infantry Branch (26 months)</div>
-        <div><b>Bio</b></div>
-        <div>I am a software engineer and researcher specializing in embedded platforms, operating systems, and AI-driven system software at Samsung Electronics. My work focuses on optimizing low-level system components for consumer electronics and IoT devices, including smartphones, TVs, and edge systems. I have strong expertise in Linux kernel internals, memory management, runtime scheduling, and on-device AI. I have contributed to major open-source projects such as Linux, GCC, Glibc, Android, and Tizen, and have shared my work as a speaker and reviewer at conferences like OLS, LCA, ACM/IEEE ICSE, and ACM MobiCom. My research has appeared in top-tier venues such as IEEE TMC, IEEE T-CE, IEEE ESL, ACM EuroSys, and ACM/IEEE ICSE, and I have received awards including the IEEE Chester Sall Award and multiple Samsung Best Paper Awards. I also hold several patents related to system optimization and embedded AI deployment. I am passionate about advancing intelligent edge computing and embedded AI, building practical solutions that combine system software and AI to power the next generation of devices.</div>
+        <div class="kv-item"><div class="k">Full name</div><div class="v"><b>Geunsik Lim</b></div></div>
+        <div class="kv-item"><div class="k">Affiliation</div><div class="v">Samsung Electronics (Suwon city, South Korea)</div></div>
+        <div class="kv-item wide"><div class="k">Home (road address)</div><div class="v">Dongtanwoncheon-ro 915beon-gil, Youngtong-gu, Suwon-si, South Korea</div></div>
+        <div class="kv-item"><div class="k">E-mail</div><div class="v"><b>leemgs.at.gmail.com</b></div></div>
+        <div class="kv-item"><div class="k">Gtalker (Hangout)</div><div class="v">leemgs.agmail.com</div></div>
+        <div class="kv-item"><div class="k">Nickname</div><div class="v">chiphead (like geek), invain (to no purpose, aimlessly)</div></div>
+        <div class="kv-item"><div class="k">Memories</div><div class="v"><a href="https://leemgs.github.io/with-people/" target="_blank" rel="noopener">A picture of memories</a> with friends and companions</div></div>
+        <div class="kv-item"><div class="k">EDAS identifier</div><div class="v">743415</div></div>
+        <div class="kv-item"><div class="k">IEEE identifier</div><div class="v">92541846</div></div>
+        <div class="kv-item"><div class="k">EasyChair identifier</div><div class="v">leemgs</div></div>
+        <div class="kv-item"><div class="k">ICQ</div><div class="v">46455794</div></div>
+        <div class="kv-item"><div class="k">Skype</div><div class="v">geunsik.lim</div></div>
+        <div class="kv-item"><div class="k">Military Service</div><div class="v">Army 7273 Troop Infantry Branch (26 months)</div></div>
+        <div class="kv-item wide"><div class="k">Work Experience</div><div class="v">Refer to <a href="https://www.linkedin.com/in/leemgs" target="_blank" rel="noopener">LinkedIn</a></div></div>
+        <div class="kv-item wide"><div class="k">Bio</div><div class="v">I am a software engineer and researcher specializing in embedded platforms, operating systems, and AI-driven system software at Samsung Electronics. My work focuses on optimizing low-level system components for consumer electronics and IoT devices, including smartphones, TVs, and edge systems. I have strong expertise in Linux kernel internals, memory management, runtime scheduling, and on-device AI. I have contributed to major open-source projects such as Linux, GCC, Glibc, Android, and Tizen, and have shared my work as a speaker and reviewer at conferences like OLS, LCA, ACM/IEEE ICSE, and ACM MobiCom. My research has appeared in top-tier venues such as IEEE TMC, IEEE T-CE, IEEE ESL, ACM EuroSys, and ACM/IEEE ICSE, and I have received awards including the IEEE Chester Sall Award and multiple Samsung Best Paper Awards. I also hold several patents related to system optimization and embedded AI deployment. I am passionate about advancing intelligent edge computing and embedded AI, building practical solutions that combine system software and AI to power the next generation of devices.</div></div>
       </div>
       <div class="hr"></div>
 <div class="btns">
