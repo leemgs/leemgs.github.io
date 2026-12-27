@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="leemgs.github.io logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061A2B"/><stop offset="1" stop-color="#075985"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0EA5E9"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+    <radialGradient id="g1" cx="0.86" cy="0.05" r="0.75"><stop offset="0" stop-color="#0EA5E9" stop-opacity="0.42"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.04" cy="1.05" r="0.65"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.30"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#FFFFFF" fill-opacity="0.07"/></pattern>
+    <clipPath id="round"><rect width="1280" height="320" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#dots)"/>
+    <rect width="1280" height="320" fill="url(#g1)"/>
+    <rect width="1280" height="320" fill="url(#g2)"/>
+    <circle cx="1140" cy="30" r="150" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="2"/>
+    <circle cx="1140" cy="30" r="220" fill="none" stroke="#0EA5E9" stroke-opacity="0.12" stroke-width="2"/>
+    <circle cx="40" cy="320" r="120" fill="none" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="2"/>
+    <rect x="0" y="315" width="1280" height="5" fill="url(#acc)" opacity="0.9"/>
+  </g>
+  <circle cx="150" cy="160" r="104" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="150" cy="160" r="86" fill="url(#acc)"/>
+  <circle cx="150" cy="160" r="86" fill="none" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="2"/>
+  <circle cx="150" cy="160" r="78" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <g transform="translate(98,108) scale(1.04)" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 50L50 16L88 50"/><path d="M22 46V84H78V46"/><rect x="42" y="60" width="16" height="24" rx="2"/></g>
+  <text x="1244" y="52" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#FFFFFF" fill-opacity="0.42">github.com/leemgs/leemgs.github.io</text>
+  <text x="272" y="122" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="60" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">leemgs.github.io</text>
+  <text x="272" y="188" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#E5E7EB" fill-opacity="0.92">임근식(Geunsik Lim)의 개인 홈페이지 — GitHub Pages 프로필·연구·프로젝트 허브</text>
+  <rect x="272.0" y="252" width="121.6" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#38BDF8" stroke-opacity="0.45"/><circle cx="288.0" cy="268" r="4.5" fill="#F1E05A"/><text x="298.0" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#F1F5F9">JavaScript</text><rect x="401.6" y="252" width="119.6" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="414.6" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#CBD5E1">github-pages</text><rect x="529.2" y="252" width="92.9" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="542.2" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#CBD5E1">homepage</text><rect x="630.1" y="252" width="150.5" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="643.1" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#CBD5E1">personal-website</text>
+</svg>
