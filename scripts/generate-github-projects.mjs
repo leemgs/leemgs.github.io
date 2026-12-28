@@ -11,7 +11,7 @@
  * the API rate limit but is not required for public repositories.
  */
 
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 
@@ -65,7 +65,7 @@ function projectUrl(repo) {
 async function main() {
   const repos = await listRepos();
   const candidates = repos.filter(
-    (r) => !r.fork && !r.archived && r.name.toLowerCase() !== SELF,
+    (r) => r.has_pages && !r.private && !r.fork && !r.archived && r.name.toLowerCase() !== SELF,
   );
 
   const projects = [];
@@ -92,6 +92,18 @@ async function main() {
     projects,
   };
 
+  // Keep the timestamp stable when the project data is unchanged.
+  // Otherwise every scheduled run creates an unnecessary commit.
+  try {
+    const previous = JSON.parse(readFileSync(OUTPUT, 'utf8'));
+    if (previous.owner === payload.owner && previous.count === payload.count &&
+        JSON.stringify(previous.projects) === JSON.stringify(payload.projects)) {
+      console.log('No changes to publish.');
+      return;
+    }
+  } catch (err) {
+    if (err.code !== 'ENOENT' && !(err instanceof SyntaxError)) throw err;
+  }
   writeFileSync(OUTPUT, JSON.stringify(payload, null, 2) + '\n');
   console.log(`Wrote ${projects.length} project(s) to ${OUTPUT}`);
 }
