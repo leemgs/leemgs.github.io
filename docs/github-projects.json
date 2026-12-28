@@ -1,110 +1,118 @@
 {
-  "generated_at": "2026-12-28T04:38:02.170Z",
+  "generated_at": "2026-12-28T21:51:25.968Z",
   "owner": "leemgs",
-  "count": 25,
+  "count": 18,
   "projects": [
-    {
-      "name": "truthprint",
-      "url": "https://leemgs.github.io/truthprint/",
-      "description": "TruthPrint: Invariant-constrained semantic provenance watermarking for LLM-generated text.",
-      "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-28T03:49:33Z",
-      "updated_at": "2026-12-27T04:12:34Z"
-    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-28T02:57:17Z",
+      "pushed_at": "2026-12-28T21:35:50Z",
       "updated_at": "2026-12-27T04:12:44Z"
     },
     {
-      "name": "stock-alert",
-      "url": "https://leemgs.github.io/stock-alert/",
-      "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
-      "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-28T01:57:14Z",
-      "updated_at": "2026-12-27T04:12:22Z"
+      "name": "mymemo",
+      "url": "https://leemgs.github.io/mymemo/",
+      "description": "📢 Git 저장소를 백엔드로 쓰는 온라인 포스트잇 메모 — GitHub API로 data/에 직접 커밋, 태그·검색·파일 첨부·접근 암호 지원",
+      "repo_url": "https://github.com/leemgs/mymemo",
+      "pushed_at": "2026-12-28T21:05:04Z",
+      "updated_at": "2026-12-27T04:07:50Z"
     },
     {
       "name": "stock-quant-trader-kis",
       "url": "https://leemgs.github.io/stock-quant-trader-kis/",
       "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
       "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-28T01:44:35Z",
+      "pushed_at": "2026-12-28T20:24:21Z",
       "updated_at": "2026-12-27T04:12:25Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-27T21:49:51Z",
-      "updated_at": "2026-12-27T03:00:57Z"
-    },
-    {
-      "name": "with-people",
-      "url": "https://leemgs.github.io/with-people/",
-      "description": "📸 사진을 연도 폴더에 올리면 목록 갱신·페이지 생성·배포까지 자동으로 되는 GitHub Pages 웹 앨범",
-      "repo_url": "https://github.com/leemgs/with-people",
-      "pushed_at": "2026-12-27T10:33:56Z",
-      "updated_at": "2026-12-27T04:12:46Z"
     },
     {
       "name": "weekend-farm",
       "url": "https://leemgs.github.io/weekend-farm/",
       "description": "🌱 주말농장 아지트 — 텃밭 재배 캘린더·대시보드·사진첩과 귀촌·전원생활 정보를 담은 가족용 정적 사이트 (초대 코드 게이트)",
       "repo_url": "https://github.com/leemgs/weekend-farm",
-      "pushed_at": "2026-12-27T10:33:53Z",
-      "updated_at": "2026-12-27T04:12:45Z"
+      "pushed_at": "2026-12-28T20:06:37Z",
+      "updated_at": "2026-12-28T20:06:41Z"
     },
     {
-      "name": "web-ssh",
-      "url": "https://leemgs.github.io/web-ssh/",
-      "description": "🖥️ ORBIT Web SSH — 브라우저에서 서버에 접속하는 웹 SSH 터미널 (Node.js 중계 서버, WSS/WS 배포 문서, 접속 코드 게이트)",
-      "repo_url": "https://github.com/leemgs/web-ssh",
-      "pushed_at": "2026-12-27T10:33:47Z",
-      "updated_at": "2026-12-27T04:12:43Z"
+      "name": "bucket-list",
+      "url": "https://leemgs.github.io/bucket-list/",
+      "description": "🌟 내 인생의 버킷리스트(취미 300선)와 세컨라이프 목표를 관리하는 개인 홈페이지 — 완료 체크, 대시보드, 검색, GitHub 자동 저장",
+      "repo_url": "https://github.com/leemgs/bucket-list",
+      "pushed_at": "2026-12-28T19:01:50Z",
+      "updated_at": "2026-12-27T02:56:48Z"
+    },
+    {
+      "name": "life-plan",
+      "url": "https://leemgs.github.io/life-plan/",
+      "description": "🧭 55세 재직자를 위한 생애설계·전직·재취업 정보 포털 — 인생 6영역 점검, 채용 공고, 검진 기록, 연금 비교, 예산 계산기",
+      "repo_url": "https://github.com/leemgs/life-plan",
+      "pushed_at": "2026-12-28T19:01:44Z",
+      "updated_at": "2026-12-27T03:38:36Z"
     },
     {
       "name": "used-notifier",
       "url": "https://leemgs.github.io/used-notifier/",
       "description": "🛒 중고 알리미 — 당근마켓·중고나라·번개장터에서 조건(키워드·지역·가격)에 맞는 신규 매물을 찾아 Gmail·GitHub 이슈로 알려 주는 웹앱",
       "repo_url": "https://github.com/leemgs/used-notifier",
-      "pushed_at": "2026-12-27T10:33:38Z",
+      "pushed_at": "2026-12-28T19:01:37Z",
       "updated_at": "2026-12-27T04:12:39Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-28T18:10:29Z",
+      "updated_at": "2026-12-27T03:00:57Z"
+    },
+    {
+      "name": "game-galaga",
+      "url": "https://leemgs.github.io/game-galaga/",
+      "description": "👾 단일 HTML + Canvas로 만든 오리지널 편대 슈팅 게임 'Formation Strike' — 난이도 모드와 하이스코어 지원",
+      "repo_url": "https://github.com/leemgs/game-galaga",
+      "pushed_at": "2026-12-28T18:09:32Z",
+      "updated_at": "2026-12-27T03:05:05Z"
     },
     {
       "name": "semmelweis-pharm",
       "url": "https://leemgs.github.io/semmelweis-pharm/",
       "description": "🎓 세멜바이즈 대학교 약학대학 입학부터 졸업까지 정리한 한국어 가이드 — 학업 로드맵, 비용 계산기, 체크리스트 (초대 코드 게이트)",
       "repo_url": "https://github.com/leemgs/semmelweis-pharm",
-      "pushed_at": "2026-12-27T10:32:33Z",
+      "pushed_at": "2026-12-28T18:03:42Z",
       "updated_at": "2026-12-27T04:12:09Z"
+    },
+    {
+      "name": "with-people",
+      "url": "https://leemgs.github.io/with-people/",
+      "description": "📸 사진을 연도 폴더에 올리면 목록 갱신·페이지 생성·배포까지 자동으로 되는 GitHub Pages 웹 앨범",
+      "repo_url": "https://github.com/leemgs/with-people",
+      "pushed_at": "2026-12-28T17:52:29Z",
+      "updated_at": "2026-12-27T04:12:46Z"
+    },
+    {
+      "name": "web-ssh",
+      "url": "https://leemgs.github.io/web-ssh/",
+      "description": "🖥️ ORBIT Web SSH — 브라우저에서 서버에 접속하는 웹 SSH 터미널 (Node.js 중계 서버, WSS/WS 배포 문서, 접속 코드 게이트)",
+      "repo_url": "https://github.com/leemgs/web-ssh",
+      "pushed_at": "2026-12-28T17:52:25Z",
+      "updated_at": "2026-12-27T04:12:43Z"
     },
     {
       "name": "samsung-substandard",
       "url": "https://leemgs.github.io/samsung-substandard/",
       "description": "🛒 삼성전자 등외급 사내판매(등외품몰) 알리미 — 매주 화·목 GitHub Actions로 신규·판매 중 물품을 수집해 Gmail로 발송, 직원가 비교",
       "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-27T10:32:27Z",
+      "pushed_at": "2026-12-28T17:51:49Z",
       "updated_at": "2026-12-27T04:12:05Z"
-    },
-    {
-      "name": "relix",
-      "url": "https://leemgs.github.io/relix/",
-      "description": "ReLiX: Reliability Forecasting in Continuous Integration Pipelines under Resource Constraints",
-      "repo_url": "https://github.com/leemgs/relix",
-      "pushed_at": "2026-12-27T10:32:14Z",
-      "updated_at": "2026-12-27T04:12:00Z"
     },
     {
       "name": "pension",
       "url": "https://leemgs.github.io/pension/",
       "description": "💰 은퇴 후 현금흐름(FI·CIF) 시뮬레이터 — 국민연금·퇴직연금·IRP·주택연금·세금·건보료를 반영한 월 실수령액과 인출 전략 비교",
       "repo_url": "https://github.com/leemgs/pension",
-      "pushed_at": "2026-12-27T10:31:55Z",
+      "pushed_at": "2026-12-28T17:51:31Z",
       "updated_at": "2026-12-27T04:11:54Z"
     },
     {
@@ -112,96 +120,32 @@
       "url": "https://myoci.mooo.com/",
       "description": "☁️ Oracle Cloud Always Free ARM 인스턴스 자동 생성 스크립트 — fault domain 순회, 429 백오프, 성공 메일 알림, 인스턴스 현황 대시보드",
       "repo_url": "https://github.com/leemgs/myoci",
-      "pushed_at": "2026-12-27T10:31:37Z",
+      "pushed_at": "2026-12-28T17:51:21Z",
       "updated_at": "2026-12-27T04:09:28Z"
-    },
-    {
-      "name": "mymemo",
-      "url": "https://leemgs.github.io/mymemo/",
-      "description": "📢 Git 저장소를 백엔드로 쓰는 온라인 포스트잇 메모 — GitHub API로 data/에 직접 커밋, 태그·검색·파일 첨부·접근 암호 지원",
-      "repo_url": "https://github.com/leemgs/mymemo",
-      "pushed_at": "2026-12-27T10:31:33Z",
-      "updated_at": "2026-12-27T04:07:50Z"
-    },
-    {
-      "name": "my-jetson-nano-bot",
-      "url": "https://leemgs.github.io/my-jetson-nano-bot/",
-      "description": "NVIDIA Jetson Nano 기반 오픈소스 교육용 로봇 봇 — 웹 브라우저로 조작하는 AI 로봇",
-      "repo_url": "https://github.com/leemgs/my-jetson-nano-bot",
-      "pushed_at": "2026-12-27T10:31:24Z",
-      "updated_at": "2026-12-27T04:03:39Z"
-    },
-    {
-      "name": "linux-smatch-drift",
-      "url": "https://leemgs.github.io/linux-smatch-drift/",
-      "description": "Smatch static-analysis warning drift study on Linux — archived 2012 v3.3-rc stream vs Linux 7.4 (2026) anchor",
-      "repo_url": "https://github.com/leemgs/linux-smatch-drift",
-      "pushed_at": "2026-12-27T10:31:02Z",
-      "updated_at": "2026-12-27T03:48:27Z"
     },
     {
       "name": "hibrain-prof-notifier",
       "url": "https://leemgs.github.io/hibrain-prof-notifier/",
       "description": "Hibrain 임용 공지 알리미 — 산학·비전임 포함 교수 채용 공고 수집·이메일 알림, 56세 희망퇴직 박사 맞춤 대시보드",
       "repo_url": "https://github.com/leemgs/hibrain-prof-notifier",
-      "pushed_at": "2026-12-27T10:30:21Z",
+      "pushed_at": "2026-12-28T17:50:29Z",
       "updated_at": "2026-12-27T03:24:07Z"
+    },
+    {
+      "name": "stock-alert",
+      "url": "https://leemgs.github.io/stock-alert/",
+      "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
+      "repo_url": "https://github.com/leemgs/stock-alert",
+      "pushed_at": "2026-12-28T17:31:03Z",
+      "updated_at": "2026-12-27T04:12:22Z"
     },
     {
       "name": "github-projects",
       "url": "https://leemgs.github.io/github-projects/",
       "description": "🗂️ leemgs의 GitHub Pages 프로젝트 목록 허브 — projects.json 자동 갱신과 GMAIL_APP_PASSWORD 시크릿 일괄 업데이터",
       "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-12-27T10:30:04Z",
+      "pushed_at": "2026-12-28T12:34:29Z",
       "updated_at": "2026-12-27T03:13:34Z"
-    },
-    {
-      "name": "game-galaga",
-      "url": "https://leemgs.github.io/game-galaga/",
-      "description": "👾 단일 HTML + Canvas로 만든 오리지널 편대 슈팅 게임 'Formation Strike' — 난이도 모드와 하이스코어 지원",
-      "repo_url": "https://github.com/leemgs/game-galaga",
-      "pushed_at": "2026-12-27T10:29:35Z",
-      "updated_at": "2026-12-27T03:05:05Z"
-    },
-    {
-      "name": "bucket-list",
-      "url": "https://leemgs.github.io/bucket-list/",
-      "description": "🌟 내 인생의 버킷리스트(취미 300선)와 세컨라이프 목표를 관리하는 개인 홈페이지 — 완료 체크, 대시보드, 검색, GitHub 자동 저장",
-      "repo_url": "https://github.com/leemgs/bucket-list",
-      "pushed_at": "2026-12-27T10:29:16Z",
-      "updated_at": "2026-12-27T02:56:48Z"
-    },
-    {
-      "name": "ai-suit-dashboard",
-      "url": "https://leemgs.github.io/ai-suit-dashboard/",
-      "description": "AI Litigation Dashboard — 글로벌 AI 소송 데이터를 수집·시각화하는 리스크 분석 대시보드 (v1.5)",
-      "repo_url": "https://github.com/leemgs/ai-suit-dashboard",
-      "pushed_at": "2026-12-27T10:28:31Z",
-      "updated_at": "2026-12-27T11:28:33Z"
-    },
-    {
-      "name": "life-plan",
-      "url": "https://leemgs.github.io/life-plan/",
-      "description": "🧭 55세 재직자를 위한 생애설계·전직·재취업 정보 포털 — 인생 6영역 점검, 채용 공고, 검진 기록, 연금 비교, 예산 계산기",
-      "repo_url": "https://github.com/leemgs/life-plan",
-      "pushed_at": "2026-12-25T14:41:27Z",
-      "updated_at": "2026-12-27T03:38:36Z"
-    },
-    {
-      "name": "climate-radar",
-      "url": "https://leemgs.github.io/climate-radar/",
-      "description": "Climate Radar:This repository provides a lightweight, fully reproducible reference implementation of the Climate RADAR pipeline",
-      "repo_url": "https://github.com/leemgs/climate-radar",
-      "pushed_at": "2026-12-13T09:04:34Z",
-      "updated_at": "2026-12-27T02:58:42Z"
-    },
-    {
-      "name": "hhwsdc.github.io",
-      "url": "https://leemgs.github.io/hhwsdc.github.io/",
-      "description": "화성시 화옹지구 서부발전 협의회(화서협) 공식 웹사이트 — 경기남부 공항·물류·서해안 균형발전",
-      "repo_url": "https://github.com/leemgs/hhwsdc.github.io",
-      "pushed_at": "2026-12-08T04:22:36Z",
-      "updated_at": "2026-12-27T03:21:55Z"
     }
   ]
 }
