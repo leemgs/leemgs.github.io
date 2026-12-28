@@ -89,56 +89,29 @@
 
     /* Theme switcher styles live in /assets/site-theme.css */
 
-    /* ===== Hero = translucent "Aqua" window header ===== */
-    .hero{
-      position:relative; max-width:var(--maxw); margin:22px auto 0; padding:0;
-      border-radius:14px 14px var(--radius) var(--radius);
-      background:var(--win);
-      border:1px solid var(--border-strong);
-      box-shadow:var(--shadow);
-      overflow:hidden;
+    /* ===== Profile head — moved from the old top hero into the My Profile card ===== */
+    .profile-head{
+      display:grid; grid-template-columns:120px minmax(0,1fr); gap:22px; align-items:center;
     }
-    .hero::before{ /* brushed titlebar strip */
-      content:""; display:block; height:28px;
-      background:linear-gradient(180deg,#ffffff 0, var(--title-1) 9%, var(--title-2) 100%);
-      border-bottom:1px solid var(--title-line);
-      box-shadow:inset 0 1px 0 rgba(255,255,255,.95);
-    }
-    .hero::after{ /* traffic lights on the hero titlebar */
-      content:""; position:absolute; top:8px; left:15px; width:53px; height:13px;
-      background:
-        radial-gradient(circle closest-side at 40% 30%, rgba(255,255,255,.95) 0 10%, rgba(255,255,255,.4) 30%, rgba(255,255,255,0) 48%) 0 0/13px 13px no-repeat,
-        radial-gradient(circle closest-side at 40% 30%, rgba(255,255,255,.95) 0 10%, rgba(255,255,255,.4) 30%, rgba(255,255,255,0) 48%) 20px 0/13px 13px no-repeat,
-        radial-gradient(circle closest-side at 40% 30%, rgba(255,255,255,.95) 0 10%, rgba(255,255,255,.4) 30%, rgba(255,255,255,0) 48%) 40px 0/13px 13px no-repeat,
-        radial-gradient(circle closest-side at 50% 50%, #ff8079 0%, #ff5f57 55%, #db453d 90%, #c93a33 97%, transparent 100%) 0 0/13px 13px no-repeat,
-        radial-gradient(circle closest-side at 50% 50%, #ffd06a 0%, #febc2e 55%, #e6a51d 90%, #d3971a 97%, transparent 100%) 20px 0/13px 13px no-repeat,
-        radial-gradient(circle closest-side at 50% 50%, #52db69 0%, #28c840 55%, #1cac31 90%, #189e2b 97%, transparent 100%) 40px 0/13px 13px no-repeat;
-      filter:drop-shadow(0 1px 1px rgba(20,40,80,.35));
-      transition:filter .18s ease;
-    }
-    .hero:hover::after{filter:drop-shadow(0 1px 1px rgba(20,40,80,.35)) brightness(1.12) saturate(1.15)}
-    .hero-top{position:absolute; top:6px; right:14px; z-index:3; margin:0; display:flex}
-    .hero-inner{
-      max-width:none; margin:0; display:grid; grid-template-columns:120px 1fr; gap:24px; align-items:center;
-      padding:26px 28px 28px;
-      background:
-        repeating-linear-gradient(180deg, transparent 0 3px, var(--stripe) 3px 4px),
-        radial-gradient(700px 300px at 8% -40%, rgba(90,150,255,.14), transparent 60%);
-    }
+    .profile-head-main{min-width:0}
     .avatar{width:clamp(84px, 22vw, 120px); height:clamp(84px, 22vw, 120px); border-radius:50%;
       object-fit:cover; border:3px solid #fff; box-shadow:0 4px 14px rgba(15,35,75,.35), 0 0 0 1px var(--border-strong)}
-    .title{font-size:clamp(23px, 4.5vw, 34px); font-weight:800; letter-spacing:.2px; display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+    .title{font-size:clamp(22px, 3.4vw, 30px); font-weight:800; letter-spacing:.2px; display:flex; align-items:center; gap:10px; flex-wrap:wrap;
       text-shadow:var(--title-shadow)}
     .title .wave{display:inline-block; animation:wave 2.4s ease-in-out infinite; transform-origin:70% 70%}
     @keyframes wave{0%,60%,100%{transform:rotate(0deg)}10%{transform:rotate(14deg)}20%{transform:rotate(-8deg)}30%{transform:rotate(14deg)}40%{transform:rotate(-4deg)}50%{transform:rotate(10deg)}}
     .subtitle{color:var(--muted); margin-top:6px; line-height:1.5; font-size:clamp(14px, 2.8vw, 16px)}
-    .badges{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+    .badges{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
     .badge{ /* glassy capsule */
       color:var(--badge-text); font-size:12px; font-weight:700; padding:5px 12px; border-radius:999px;
       border:1px solid var(--badge-border);
       background:linear-gradient(180deg, var(--badge-1), var(--badge-2));
       box-shadow:0 1px 0 rgba(255,255,255,.8) inset, 0 1px 2px rgba(20,60,140,.2);
     }
+    .profile-audio{margin-top:12px}
+    .profile-audio audio{display:block; width:100%}
+    .profile-actions{margin-top:12px}
+    .profile-head + .kv{margin-top:16px}
 
     /* ===== Layout ===== */
     .grid{display:grid; grid-template-columns:280px 1fr; gap:24px}
@@ -180,7 +153,6 @@
       border-bottom:1px solid var(--title-line);
       box-shadow:var(--titlebar-shine);
     }
-    .hero::before{box-shadow:var(--titlebar-shine)}
     .section-header::before{ /* traffic lights */
       content:""; position:absolute; top:50%; left:16px; transform:translateY(-50%);
       width:53px; height:13px;
@@ -273,8 +245,7 @@
     .mobile-nav{display:none}
     @media (max-width:700px){
       .wrap{padding:16px}
-      .hero{margin:12px; border-radius:12px}
-      .hero-inner{grid-template-columns:1fr; text-align:center; justify-items:center}
+      .profile-head{grid-template-columns:1fr; text-align:center; justify-items:center; gap:14px}
       .title{justify-content:center}
       .badges,.btns{justify-content:center}
       .section-header{padding-left:74px}
@@ -311,32 +282,6 @@
 </nav>
 
 <div id="scroll-progress"></div>
-
-<header class="hero">
-  <div class="hero-inner">
-    <img class="avatar" src="/images/geunsik-pic07-01.jpg" alt="Geunsik Lim photo" />
-    <div>
-      <div class="title"><span class="wave" aria-hidden="true">👋</span> Geunsik Lim</div>
-      <div class="subtitle">Software Engineer & Researcher @ Samsung Electronics — Embedded Platforms · OS · On-Device AI</div>
-      <div class="badges">
-        <span class="badge">Linux kernel · GCC · Glibc · Android · Tizen</span>
-        <span class="badge">Memory management · Scheduling · Edge AI</span>
-        <span class="badge">IEEE T-CE · EuroSys · ICSE</span>
-      </div>
-      <div style="margin-top:10px">
-        <audio controls>
-          <source src="/audio/my_photo01.wav" type="audio/wav" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="btns" style="margin-top:12px">
-        <a class="btn" href="https://github.com/leemgs/leemgs.github.io/blob/main/docs/index.html" target="_blank" rel="noopener">Edit on GitHub</a>
-        <a class="btn" href="/about-me/editor.html">Edit About Me (WYSIWYG)</a>
-        <a class="btn" href="#toc-collapsible">Jump to TOC</a>
-      </div>
-    </div>
-  </div>
-</header>
 
 <nav class="mobile-nav" aria-label="Quick sections">
   <a href="#profile">Profile</a>
@@ -409,6 +354,29 @@
       <div class="section-header">
         <div class="section-title"><span class="icon">🧑‍💻</span> My Profile</div>
         <span class="pill">Overview</span>
+      </div>
+      <div class="profile-head">
+        <img class="avatar" src="/images/geunsik-pic07-01.jpg" alt="Geunsik Lim photo" />
+        <div class="profile-head-main">
+          <div class="title"><span class="wave" aria-hidden="true">👋</span> Geunsik Lim</div>
+          <div class="subtitle">Software Engineer &amp; Researcher @ Samsung Electronics — Embedded Platforms · OS · On-Device AI</div>
+          <div class="badges">
+            <span class="badge">Linux kernel · GCC · Glibc · Android · Tizen</span>
+            <span class="badge">Memory management · Scheduling · Edge AI</span>
+            <span class="badge">IEEE T-CE · EuroSys · ICSE</span>
+          </div>
+          <div class="profile-audio">
+            <audio controls>
+              <source src="/audio/my_photo01.wav" type="audio/wav" />
+              Your browser does not support the audio element.
+            </audio>
+          </div>
+          <div class="btns profile-actions">
+            <a class="btn" href="https://github.com/leemgs/leemgs.github.io/blob/main/docs/index.html" target="_blank" rel="noopener">Edit on GitHub</a>
+            <a class="btn" href="/about-me/editor.html">Edit About Me (WYSIWYG)</a>
+            <a class="btn" href="#toc-collapsible">Jump to TOC</a>
+          </div>
+        </div>
       </div>
       <div class="kv">
         <div class="kv-item"><div class="k">Full name</div><div class="v"><b>Geunsik Lim</b></div></div>
