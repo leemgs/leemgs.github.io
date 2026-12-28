@@ -1,0 +1,70 @@
+/* First-author publication record (see first-author-chart.js).
+   Series colors: validated categorical slots 1-4 (blue, orange, aqua, yellow),
+   light steps on the light themes, dark steps on Midnight. */
+.far{
+  --far-ij:#257de0; --far-ic:#f47230; --far-dj:#00b894; --far-dc:#f2a600;
+  position:relative;
+}
+html[data-theme="midnight"] .far{
+  --far-ij:#338ced; --far-ic:#e76624; --far-dj:#00a888; --far-dc:#d28e05;
+}
+
+/* Summary tiles */
+.far-tiles{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:10px; margin-top:4px}
+.far-tile{min-width:0; padding:12px 14px 11px; border:1px solid var(--border); border-radius:10px; background:var(--stripe)}
+.far-tile--accent{border-color:var(--accent-border, var(--border-strong)); background:var(--accent-bg, var(--stripe))}
+.far-tile-v{font-size:30px; line-height:1.05; font-weight:800; color:var(--text); font-variant-numeric:tabular-nums; letter-spacing:-.5px}
+.far-tile--accent .far-tile-v{color:var(--accent)}
+.far-tile-k{margin-top:5px; font-size:11px; font-weight:800; letter-spacing:.6px; text-transform:uppercase; color:var(--muted)}
+.far-tile-s{margin-top:2px; font-size:12.5px; color:var(--muted)}
+@media (max-width:760px){ .far-tiles{grid-template-columns:repeat(2, minmax(0,1fr))} .far-tile-v{font-size:26px} }
+
+/* Legend */
+.far-legend{display:flex; flex-wrap:wrap; gap:6px 18px; margin:16px 0 4px; font-size:13px; color:var(--text)}
+.far-legend-i{display:inline-flex; align-items:center; gap:7px}
+.far-legend-i b{font-variant-numeric:tabular-nums}
+.far-sw{display:inline-block; width:11px; height:11px; border-radius:3px; flex:none}
+.far-sw.far-ij,.far-seg.far-ij{background:var(--far-ij); fill:var(--far-ij)}
+.far-sw.far-ic,.far-seg.far-ic{background:var(--far-ic); fill:var(--far-ic)}
+.far-sw.far-dj,.far-seg.far-dj{background:var(--far-dj); fill:var(--far-dj)}
+.far-sw.far-dc,.far-seg.far-dc{background:var(--far-dc); fill:var(--far-dc)}
+
+/* Plot */
+.far-plot{position:relative; margin-top:6px}
+.far-svg svg{display:block; width:100%; height:auto; overflow:visible}
+.far-grid{stroke:var(--border); stroke-width:1}
+.far-axis{stroke:var(--border-strong); stroke-width:1}
+.far-tick{fill:var(--muted); font-size:11px; font-variant-numeric:tabular-nums}
+.far-total{fill:var(--text); font-size:11.5px; font-weight:700; font-variant-numeric:tabular-nums}
+.far-hit{fill:transparent}
+.far-col{cursor:default; outline:none}
+.far-col.is-on .far-hit,.far-col:focus-visible .far-hit{fill:var(--hover)}
+.far-col:focus-visible .far-hit{stroke:var(--accent); stroke-width:1.5}
+
+/* Tooltip */
+.far-tip{position:absolute; z-index:5; width:max-content; max-width:min(320px, 92%); pointer-events:none;
+  padding:9px 11px; border-radius:9px; border:1px solid var(--border-strong); background:var(--win); color:var(--text);
+  box-shadow:0 8px 22px rgba(0,0,0,.18); font-size:12.5px; line-height:1.4}
+.far-tip[hidden]{display:none}
+.far-tip-h{font-weight:800; margin-bottom:5px}
+.far-tip-row{display:flex; align-items:center; gap:7px}
+.far-tip-l{flex:1; color:var(--muted)}
+.far-tip-n{font-weight:700; font-variant-numeric:tabular-nums}
+.far-tip-list{margin:6px 0 0; padding:6px 0 0 16px; border-top:1px solid var(--border)}
+.far-tip-list li{margin:2px 0; font-size:12px; line-height:1.35}
+.far-tip-list li::marker{color:var(--muted)}
+.far-tip-list .far-more{list-style:none; margin-left:-16px; color:var(--muted)}
+.far-badge{display:inline-block; margin-left:5px; padding:0 5px; border:1px solid var(--border-strong); border-radius:5px;
+  font-size:10px; font-weight:700; color:var(--muted); vertical-align:1px}
+
+/* Table view + note */
+.far-table{margin-top:10px; font-size:13px}
+.far-table summary{cursor:pointer; color:var(--link); font-weight:700; width:max-content}
+.far-table-wrap{overflow-x:auto; margin-top:8px}
+.far-table table{border-collapse:collapse; width:100%; min-width:520px; font-variant-numeric:tabular-nums}
+.far-table th,.far-table td{padding:5px 9px; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap}
+.far-table th:first-child{text-align:left}
+.far-table thead th{color:var(--muted); font-size:11.5px; font-weight:800}
+.far-table tfoot th,.far-table tfoot td,.far-table .far-tot{font-weight:800}
+.far-note{margin:10px 0 0; font-size:12px; color:var(--muted)}
+.far-noscript{color:var(--muted); font-size:13.5px}

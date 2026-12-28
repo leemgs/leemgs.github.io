@@ -12,6 +12,8 @@
   <!-- Shared site theme (single source of truth for every leemgs.github.io page) -->
   <link rel="stylesheet" href="/assets/site-theme.css" />
   <script src="/assets/site-theme.js"></script>
+  <link rel="stylesheet" href="/assets/first-author-chart.css" />
+  <script src="/assets/first-author-chart.js" defer></script>
   <style>
 
     /* Theme tokens (all themes: aqua · light · midnight · sepia · forest · academic)
@@ -338,6 +340,7 @@
 
 <nav class="mobile-nav" aria-label="Quick sections">
   <a href="#profile">Profile</a>
+  <a href="#first-author">Record</a>
   <a href="#activity">Activity</a>
   <a href="#intl-journals">Journals</a>
   <a href="#intl-confs-1st">Confs (1st)</a>
@@ -353,6 +356,7 @@
   <aside class="tocbar" id="toc">
     <h3>Contents</h3>
     <a href="#profile">My Profile</a>
+    <a href="#first-author">First-Author Record</a>
     <a href="#activity">My Activity</a>
     <a href="#intl-journals">International Journals</a>
     <a href="#intl-confs-1st">International Conferences (1st/Corresponding)</a>
@@ -378,6 +382,7 @@
     <summary>Contents</summary>
     <div class="toc-body">
       <a href="#profile">My Profile</a>
+      <a href="#first-author">First-Author Record</a>
       <a href="#activity">My Activity</a>
       <a href="#intl-journals">International Journals</a>
       <a href="#intl-confs-1st">International Conferences (1st/Corresponding)</a>
@@ -427,6 +432,15 @@
         <a class="btn" href="/images/conf.png" target="_blank" rel="noopener">Conference Shortcut</a>
         <a class="btn" href="https://leemgs.mooo.com/open/conference/" target="_blank" rel="noopener">Open Conference Page</a>
       </div>
+    </section>
+
+    <!-- First-Author Publication Record (chart drawn by /assets/first-author-chart.js from the lists below) -->
+    <section id="first-author" class="section-card">
+      <div class="section-header">
+        <div class="section-title"><span class="icon">📊</span> First-Author Publication Record</div>
+        <span class="pill">Auto-counted from this page</span>
+      </div>
+      <div class="far" id="far-root"><p class="far-noscript">The first-author record chart needs JavaScript. All papers are listed in the sections below.</p></div>
     </section>
 
     <!-- My Activity -->
