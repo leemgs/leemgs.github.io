@@ -195,6 +195,62 @@
       .kv > .kv-item.wide{grid-column:auto}
     }
 
+    /* ===== Membership — KPI chips · role filter tabs · 2-column card grid ===== */
+    .mem-kpis{display:flex; flex-wrap:wrap; gap:8px; margin-top:2px}
+    .mem-kpi{display:inline-flex; align-items:baseline; gap:7px; padding:5px 12px 6px; border-radius:999px;
+      border:1px solid var(--border); background:var(--stripe)}
+    .mem-kpi b{font-size:17px; line-height:1; font-weight:800; color:var(--text); font-variant-numeric:tabular-nums}
+    .mem-kpi span{font-size:11px; font-weight:800; letter-spacing:.5px; text-transform:uppercase; color:var(--muted)}
+    .mem-kpi.is-tpc b{color:var(--accent)}
+    .mem-kpi.is-rev b{color:var(--violet)}
+    .mem-kpi.is-soc b{color:var(--amber)}
+    .mem-kpi.is-oth b{color:var(--rose)}
+
+    .mem-tabs{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+    .mem-tab{display:inline-flex; align-items:center; gap:7px; cursor:pointer; font:inherit; font-size:12.5px; font-weight:800; line-height:1.2;
+      padding:6px 12px; border-radius:999px; color:var(--text); border:1px solid var(--border-strong);
+      background:linear-gradient(180deg,var(--toggle-1),var(--toggle-2) 48%,var(--toggle-3) 52%,var(--toggle-4)); box-shadow:var(--toggle-shadow)}
+    .mem-tab:hover{filter:brightness(1.05)}
+    .mem-tab:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+    .mem-tab .mem-tab-n{font-size:10.5px; font-weight:800; font-variant-numeric:tabular-nums; color:var(--muted);
+      padding:1px 6px; border-radius:999px; border:1px solid var(--border); background:var(--soft-bg)}
+    .mem-tab.is-active{background:linear-gradient(180deg,var(--sel-1),var(--sel-2)); color:#fff; border-color:transparent;
+      box-shadow:0 1px 0 rgba(255,255,255,.35) inset, 0 1px 2px rgba(20,60,140,.35)}
+    .mem-tab.is-active .mem-tab-n{color:#fff; border-color:rgba(255,255,255,.45); background:rgba(255,255,255,.18)}
+
+    .mem-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; margin-top:14px}
+    @media (max-width:760px){ .mem-grid{grid-template-columns:1fr} }
+    .mem-card{--mc:var(--accent); min-width:0; display:flex; flex-direction:column; gap:7px; padding:11px 13px 12px;
+      border:1px solid var(--border); border-radius:10px; background:var(--stripe); overflow-wrap:anywhere;
+      transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease}
+    .mem-card[data-cat="tpc"]{--mc:var(--accent)}
+    .mem-card[data-cat="rev"]{--mc:var(--violet)}
+    .mem-card[data-cat="soc"]{--mc:var(--amber)}
+    .mem-card[data-cat="oth"]{--mc:var(--rose)}
+    .mem-card:hover{transform:translateY(-1px); border-color:color-mix(in srgb, var(--mc) 55%, var(--border));
+      box-shadow:0 8px 18px rgba(0,0,0,.14)}
+    .mem-card[hidden]{display:none}
+    .mem-top{display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap}
+    .mem-role{display:inline-flex; align-items:center; gap:5px; font-size:10.5px; font-weight:800; letter-spacing:.5px; text-transform:uppercase;
+      padding:3px 9px; border-radius:999px; color:var(--mc); border:1px solid var(--border-strong);
+      border-color:color-mix(in srgb, var(--mc) 45%, transparent); background:color-mix(in srgb, var(--mc) 13%, transparent); white-space:nowrap}
+    .mem-period{display:inline-flex; align-items:center; gap:6px; font-size:11.5px; font-weight:700; color:var(--muted); white-space:nowrap;
+      font-variant-numeric:tabular-nums; padding:3px 9px; border-radius:999px; border:1px solid var(--border); background:var(--soft-bg)}
+    .mem-dot{width:7px; height:7px; border-radius:50%; background:var(--ok); flex:none;
+      box-shadow:0 0 0 3px color-mix(in srgb, var(--ok) 22%, transparent); animation:memPulse 2.4s ease-in-out infinite}
+    @keyframes memPulse{0%,100%{box-shadow:0 0 0 2px color-mix(in srgb, var(--ok) 26%, transparent)}50%{box-shadow:0 0 0 5px color-mix(in srgb, var(--ok) 8%, transparent)}}
+    .mem-title{font-weight:800; font-size:14.5px; line-height:1.38; color:var(--link); text-decoration:none}
+    a.mem-title:hover{text-decoration:underline}
+    .mem-title--plain{color:var(--text)}
+    .mem-meta{align-self:flex-start; font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace; font-size:11px; line-height:1.4;
+      color:var(--muted); padding:2px 8px; border-radius:6px; border:1px solid var(--border); background:var(--win)}
+    @media (prefers-reduced-motion:reduce){ .mem-dot{animation:none} .mem-card{transition:none} }
+    @media print{
+      .mem-tabs{display:none}
+      .mem-grid{grid-template-columns:repeat(2, minmax(0,1fr))}
+      .mem-card, .mem-card[hidden]{display:flex !important; break-inside:avoid}
+    }
+
     /* ===== Buttons = glossy Aqua gel ===== */
     .btns{display:flex; gap:10px; flex-wrap:wrap}
     .btn{
@@ -709,28 +765,107 @@
         <div class="section-title"><span class="icon">🤝</span> Membership</div>
         <span class="pill">Reviewer · TPC (Technical Program Committee)</span>
       </div>
-      <ol>
-        <li><a href="https://bentham.manuscriptpoint.com/reviewer/Dashboard/show_dashboard/" target="_blank" rel="noopener">Reviewer, Recent Advances in Electrical &amp; Electronic Engineering (Bentham Science)</a>, MPS-EENG-2026-12, Dec. 2026 ~</li>
-        <li><a href="https://icce.org/2027/" target="_blank" rel="noopener">TPC member, IEEE International Conference on Consumer Electronics (ICCE) 2027</a>, Oct. 2026 ~</li>
-        <li><a href="https://www.computer.org/csdl/journal/tm" target="_blank" rel="noopener">Reviewer, IEEE Transactions on Mobile Computing (TMC)</a>, Aug. 2026 ~</li>
-        <li><a href="https://attend.ieee.org/gem-2026/" target="_blank" rel="noopener">TPC member, IEEE Gaming, Entertainment, and Media Conference (GEM) 2026</a>, Jul. 2026 ~</li>
-        <li><a href="https://www.icce-berlin.org/" target="_blank" rel="noopener">TPC member (Main Track), 15th IEEE International Conference on Consumer Electronics (ICCE-Berlin 2026)</a>, Jul. 2026 ~</li>
-        <li><a href="https://bentham.manuscriptpoint.com/reviewer/Dashboard/show_dashboard/" target="_blank" rel="noopener">Reviewer, Recent Advances in Electrical &amp; Electronic Engineering (Bentham Science)</a>, Embedded Deep Learning special issue, May 2026 ~</li>
-        <li><a href="https://cmt3.research.microsoft.com/EDLIE2026/" target="_blank" rel="noopener">Reviewer, EDL-IE 2026: Embedded Deep Learning for Real-Time Intelligent Environments</a>, Mar. 2026 ~</li>
-        <li><a href="https://www.icce-tw.org/" target="_blank" rel="noopener">TPC reviewer, IEEE International Conference on Consumer Electronics – Taiwan (ICCE-Taiwan 2026)</a>, Feb. 2026 ~</li>
-        <li><a href="https://eajournals.org/ejcsit/" target="_blank" rel="noopener">Reviewer, European Journal of Computer Sciences and Information Technology</a>, Nov. 2025 ~</li>
-        <li><a href="https://sites.google.com/unimib.it/edl-ie2026" target="_blank" rel="noopener">Reviewer, Embedded Deep Learning for Real-Time Intelligent Environments (EDL-IE 2025)</a>, Sep. 2025 ~</li>
-        <li><a href="https://www.icce-berlin.org/" target="_blank" rel="noopener">TPC member, IEEE ICCE-Berlin 2025</a>, Jul. 2025 ~</li>
-        <li><a href="https://mc.manuscriptcentral.com/taco/" target="_blank" rel="noopener">Reviewer, ACM Transactions on Architecture and Code Optimization (TACO)</a>, Jun. 2025 ~</li>
-        <li><a href="https://www.icce-tw.org/" target="_blank" rel="noopener">TPC member, IEEE ICCE-Taiwan 2025</a>, Jun. 2025 ~</li>
-        <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43" target="_blank" rel="noopener">Reviewer, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</a>, Aug. 2023 ~</li>
-        <li><a href="https://ctsoc.ieee.org/technical/technical-committees" target="_blank" rel="noopener">IEEE CTSoc MDA-TC member (Machine Learning, Deep Learning and AI in CE Technical Committee)</a>, Oct. 2022 ~</li>
-        <li><a href="https://www.ieee.org/membership/" target="_blank" rel="noopener">IEEE Membership</a>, Mar. 2012 ~</li>
-        <li><a href="https://ctsoc.ieee.org/membership" target="_blank" rel="noopener">IEEE Consumer Technology Society Membership</a>, May 2012 ~</li>
-        <li><a href="https://www.comsoc.org/membership" target="_blank" rel="noopener">IEEE Communications Society Membership</a>, Sep. 2013 ~</li>
-        <li><a href="https://www.bbbkorea.org/en/" target="_blank" rel="noopener">BBB Korea</a>, Volunteer Interpreter, Oct. 2010 ~</li>
-        <li>Samsung Electronics, Software Membership 2000 ~ 2002</li>
-      </ol>
+      <div class="mem-kpis" aria-label="Membership summary">
+        <span class="mem-kpi mem-kpi--all"><b data-mem-count="all">20</b><span>Total</span></span>
+        <span class="mem-kpi is-tpc"><b data-mem-count="tpc">6</b><span>TPC</span></span>
+        <span class="mem-kpi is-rev"><b data-mem-count="rev">8</b><span>Reviewer</span></span>
+        <span class="mem-kpi is-soc"><b data-mem-count="soc">4</b><span>Society / Committee</span></span>
+        <span class="mem-kpi is-oth"><b data-mem-count="oth">2</b><span>Community / Past</span></span>
+      </div>
+      <div class="mem-tabs" role="group" aria-label="Filter membership by role">
+        <button type="button" class="mem-tab is-active" data-filter="all" aria-pressed="true">All <span class="mem-tab-n" data-mem-count="all">20</span></button>
+        <button type="button" class="mem-tab" data-filter="tpc" aria-pressed="false">TPC <span class="mem-tab-n" data-mem-count="tpc">6</span></button>
+        <button type="button" class="mem-tab" data-filter="rev" aria-pressed="false">Reviewer <span class="mem-tab-n" data-mem-count="rev">8</span></button>
+        <button type="button" class="mem-tab" data-filter="soc" aria-pressed="false">Society &amp; Committee <span class="mem-tab-n" data-mem-count="soc">4</span></button>
+        <button type="button" class="mem-tab" data-filter="oth" aria-pressed="false">Other <span class="mem-tab-n" data-mem-count="oth">2</span></button>
+      </div>
+      <div class="mem-grid" id="mem-grid">
+        <article class="mem-card" data-cat="rev">
+          <div class="mem-top"><span class="mem-role">Reviewer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Dec. 2026 ~</span></div>
+          <a class="mem-title" href="https://bentham.manuscriptpoint.com/reviewer/Dashboard/show_dashboard/" target="_blank" rel="noopener">Recent Advances in Electrical &amp; Electronic Engineering (Bentham Science)</a>
+          <span class="mem-meta">MPS-EENG-2026-12</span>
+        </article>
+        <article class="mem-card" data-cat="tpc">
+          <div class="mem-top"><span class="mem-role">TPC Member</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Oct. 2026 ~</span></div>
+          <a class="mem-title" href="https://icce.org/2027/" target="_blank" rel="noopener">IEEE International Conference on Consumer Electronics (ICCE) 2027</a>
+        </article>
+        <article class="mem-card" data-cat="rev">
+          <div class="mem-top"><span class="mem-role">Reviewer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Aug. 2026 ~</span></div>
+          <a class="mem-title" href="https://www.computer.org/csdl/journal/tm" target="_blank" rel="noopener">IEEE Transactions on Mobile Computing (TMC)</a>
+        </article>
+        <article class="mem-card" data-cat="tpc">
+          <div class="mem-top"><span class="mem-role">TPC Member</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Jul. 2026 ~</span></div>
+          <a class="mem-title" href="https://attend.ieee.org/gem-2026/" target="_blank" rel="noopener">IEEE Gaming, Entertainment, and Media Conference (GEM) 2026</a>
+        </article>
+        <article class="mem-card" data-cat="tpc">
+          <div class="mem-top"><span class="mem-role">TPC Member</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Jul. 2026 ~</span></div>
+          <a class="mem-title" href="https://www.icce-berlin.org/" target="_blank" rel="noopener">15th IEEE International Conference on Consumer Electronics (ICCE-Berlin 2026)</a>
+          <span class="mem-meta">Main Track</span>
+        </article>
+        <article class="mem-card" data-cat="rev">
+          <div class="mem-top"><span class="mem-role">Reviewer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>May 2026 ~</span></div>
+          <a class="mem-title" href="https://bentham.manuscriptpoint.com/reviewer/Dashboard/show_dashboard/" target="_blank" rel="noopener">Recent Advances in Electrical &amp; Electronic Engineering (Bentham Science)</a>
+          <span class="mem-meta">Embedded Deep Learning special issue</span>
+        </article>
+        <article class="mem-card" data-cat="rev">
+          <div class="mem-top"><span class="mem-role">Reviewer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Mar. 2026 ~</span></div>
+          <a class="mem-title" href="https://cmt3.research.microsoft.com/EDLIE2026/" target="_blank" rel="noopener">EDL-IE 2026: Embedded Deep Learning for Real-Time Intelligent Environments</a>
+        </article>
+        <article class="mem-card" data-cat="tpc">
+          <div class="mem-top"><span class="mem-role">TPC Reviewer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Feb. 2026 ~</span></div>
+          <a class="mem-title" href="https://www.icce-tw.org/" target="_blank" rel="noopener">IEEE International Conference on Consumer Electronics – Taiwan (ICCE-Taiwan 2026)</a>
+        </article>
+        <article class="mem-card" data-cat="rev">
+          <div class="mem-top"><span class="mem-role">Reviewer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Nov. 2025 ~</span></div>
+          <a class="mem-title" href="https://eajournals.org/ejcsit/" target="_blank" rel="noopener">European Journal of Computer Sciences and Information Technology</a>
+        </article>
+        <article class="mem-card" data-cat="rev">
+          <div class="mem-top"><span class="mem-role">Reviewer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Sep. 2025 ~</span></div>
+          <a class="mem-title" href="https://sites.google.com/unimib.it/edl-ie2026" target="_blank" rel="noopener">Embedded Deep Learning for Real-Time Intelligent Environments (EDL-IE 2025)</a>
+        </article>
+        <article class="mem-card" data-cat="tpc">
+          <div class="mem-top"><span class="mem-role">TPC Member</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Jul. 2025 ~</span></div>
+          <a class="mem-title" href="https://www.icce-berlin.org/" target="_blank" rel="noopener">IEEE ICCE-Berlin 2025</a>
+        </article>
+        <article class="mem-card" data-cat="rev">
+          <div class="mem-top"><span class="mem-role">Reviewer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Jun. 2025 ~</span></div>
+          <a class="mem-title" href="https://mc.manuscriptcentral.com/taco/" target="_blank" rel="noopener">ACM Transactions on Architecture and Code Optimization (TACO)</a>
+        </article>
+        <article class="mem-card" data-cat="tpc">
+          <div class="mem-top"><span class="mem-role">TPC Member</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Jun. 2025 ~</span></div>
+          <a class="mem-title" href="https://www.icce-tw.org/" target="_blank" rel="noopener">IEEE ICCE-Taiwan 2025</a>
+        </article>
+        <article class="mem-card" data-cat="rev">
+          <div class="mem-top"><span class="mem-role">Reviewer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Aug. 2023 ~</span></div>
+          <a class="mem-title" href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43" target="_blank" rel="noopener">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</a>
+        </article>
+        <article class="mem-card" data-cat="soc">
+          <div class="mem-top"><span class="mem-role">TC Member</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Oct. 2022 ~</span></div>
+          <a class="mem-title" href="https://ctsoc.ieee.org/technical/technical-committees" target="_blank" rel="noopener">IEEE CTSoc MDA-TC (Machine Learning, Deep Learning and AI in CE Technical Committee)</a>
+        </article>
+        <article class="mem-card" data-cat="soc">
+          <div class="mem-top"><span class="mem-role">Society</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Mar. 2012 ~</span></div>
+          <a class="mem-title" href="https://www.ieee.org/membership/" target="_blank" rel="noopener">IEEE Membership</a>
+        </article>
+        <article class="mem-card" data-cat="soc">
+          <div class="mem-top"><span class="mem-role">Society</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>May 2012 ~</span></div>
+          <a class="mem-title" href="https://ctsoc.ieee.org/membership" target="_blank" rel="noopener">IEEE Consumer Technology Society Membership</a>
+        </article>
+        <article class="mem-card" data-cat="soc">
+          <div class="mem-top"><span class="mem-role">Society</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Sep. 2013 ~</span></div>
+          <a class="mem-title" href="https://www.comsoc.org/membership" target="_blank" rel="noopener">IEEE Communications Society Membership</a>
+        </article>
+        <article class="mem-card" data-cat="oth">
+          <div class="mem-top"><span class="mem-role">Volunteer</span><span class="mem-period"><span class="mem-dot" aria-hidden="true"></span><span class="sr-only">Ongoing</span>Oct. 2010 ~</span></div>
+          <a class="mem-title" href="https://www.bbbkorea.org/en/" target="_blank" rel="noopener">BBB Korea</a>
+          <span class="mem-meta">Volunteer Interpreter</span>
+        </article>
+        <article class="mem-card" data-cat="oth">
+          <div class="mem-top"><span class="mem-role">Alumni</span><span class="mem-period">2000 ~ 2002</span></div>
+          <span class="mem-title mem-title--plain">Samsung Electronics</span>
+          <span class="mem-meta">Software Membership</span>
+        </article>
+      </div>
     </section>
 
     <!-- colleagues -->
@@ -823,6 +958,28 @@
     }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
     sections.forEach(s=> observer.observe(s));
   }
+
+  // ===== Membership: KPI auto-count from the cards + role filter tabs =====
+  (function(){
+    const memCards = Array.from(document.querySelectorAll('#memberships .mem-card'));
+    if(!memCards.length) return;
+    const counts = {all: memCards.length};
+    ['tpc','rev','soc','oth'].forEach(cat=>{ counts[cat] = memCards.filter(cd => cd.dataset.cat === cat).length; });
+    document.querySelectorAll('#memberships [data-mem-count]').forEach(el=>{
+      const key = el.getAttribute('data-mem-count');
+      if(key in counts) el.textContent = counts[key];
+    });
+    const memTabs = Array.from(document.querySelectorAll('#memberships .mem-tab'));
+    function applyMemFilter(filter){
+      memTabs.forEach(t=>{
+        const on = t.dataset.filter === filter;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      memCards.forEach(cd=>{ cd.hidden = !(filter === 'all' || cd.dataset.cat === filter); });
+    }
+    memTabs.forEach(t=> t.addEventListener('click', ()=> applyMemFilter(t.dataset.filter)));
+  })();
 </script>
 </body>
 </html>
