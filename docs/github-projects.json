@@ -1,31 +1,47 @@
 {
-  "generated_at": "2026-12-27T17:39:52.290Z",
+  "generated_at": "2026-12-28T04:38:02.170Z",
   "owner": "leemgs",
   "count": 25,
   "projects": [
+    {
+      "name": "truthprint",
+      "url": "https://leemgs.github.io/truthprint/",
+      "description": "TruthPrint: Invariant-constrained semantic provenance watermarking for LLM-generated text.",
+      "repo_url": "https://github.com/leemgs/truthprint",
+      "pushed_at": "2026-12-28T03:49:33Z",
+      "updated_at": "2026-12-27T04:12:34Z"
+    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-27T17:29:19Z",
+      "pushed_at": "2026-12-28T02:57:17Z",
       "updated_at": "2026-12-27T04:12:44Z"
-    },
-    {
-      "name": "stock-quant-trader-kis",
-      "url": "https://leemgs.github.io/stock-quant-trader-kis/",
-      "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
-      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-27T14:53:20Z",
-      "updated_at": "2026-12-27T04:12:25Z"
     },
     {
       "name": "stock-alert",
       "url": "https://leemgs.github.io/stock-alert/",
       "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
       "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-27T14:15:26Z",
+      "pushed_at": "2026-12-28T01:57:14Z",
       "updated_at": "2026-12-27T04:12:22Z"
+    },
+    {
+      "name": "stock-quant-trader-kis",
+      "url": "https://leemgs.github.io/stock-quant-trader-kis/",
+      "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
+      "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
+      "pushed_at": "2026-12-28T01:44:35Z",
+      "updated_at": "2026-12-27T04:12:25Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-27T21:49:51Z",
+      "updated_at": "2026-12-27T03:00:57Z"
     },
     {
       "name": "with-people",
@@ -148,14 +164,6 @@
       "updated_at": "2026-12-27T03:05:05Z"
     },
     {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-27T10:29:23Z",
-      "updated_at": "2026-12-27T03:00:57Z"
-    },
-    {
       "name": "bucket-list",
       "url": "https://leemgs.github.io/bucket-list/",
       "description": "🌟 내 인생의 버킷리스트(취미 300선)와 세컨라이프 목표를 관리하는 개인 홈페이지 — 완료 체크, 대시보드, 검색, GitHub 자동 저장",
@@ -170,14 +178,6 @@
       "repo_url": "https://github.com/leemgs/ai-suit-dashboard",
       "pushed_at": "2026-12-27T10:28:31Z",
       "updated_at": "2026-12-27T11:28:33Z"
-    },
-    {
-      "name": "truthprint",
-      "url": "https://leemgs.github.io/truthprint/",
-      "description": "TruthPrint: Invariant-constrained semantic provenance watermarking for LLM-generated text.",
-      "repo_url": "https://github.com/leemgs/truthprint",
-      "pushed_at": "2026-12-27T03:05:48Z",
-      "updated_at": "2026-12-27T04:12:34Z"
     },
     {
       "name": "life-plan",
