@@ -1,22 +1,14 @@
 {
-  "generated_at": "2026-12-29T05:48:51.048Z",
+  "generated_at": "2026-12-29T19:27:48.516Z",
   "owner": "leemgs",
   "count": 18,
   "projects": [
-    {
-      "name": "samsung-substandard",
-      "url": "https://leemgs.github.io/samsung-substandard/",
-      "description": "🛒 삼성전자 등외급 사내판매(등외품몰) 알리미 — 매주 화·목 GitHub Actions로 신규·판매 중 물품을 수집해 Gmail로 발송, 직원가 비교",
-      "repo_url": "https://github.com/leemgs/samsung-substandard",
-      "pushed_at": "2026-12-29T05:11:18Z",
-      "updated_at": "2026-12-27T04:12:05Z"
-    },
     {
       "name": "webinar",
       "url": "https://leemgs.github.io/webinar/",
       "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-29T04:48:23Z",
+      "pushed_at": "2026-12-29T18:47:29Z",
       "updated_at": "2026-12-27T04:12:44Z"
     },
     {
@@ -24,7 +16,7 @@
       "url": "https://leemgs.github.io/stock-alert/",
       "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
       "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-29T04:08:17Z",
+      "pushed_at": "2026-12-29T15:38:38Z",
       "updated_at": "2026-12-27T04:12:22Z"
     },
     {
@@ -32,8 +24,24 @@
       "url": "https://leemgs.github.io/stock-quant-trader-kis/",
       "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
       "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-29T04:02:39Z",
+      "pushed_at": "2026-12-29T14:01:18Z",
       "updated_at": "2026-12-27T04:12:25Z"
+    },
+    {
+      "name": "github-projects",
+      "url": "https://leemgs.github.io/github-projects/",
+      "description": "🗂️ leemgs의 GitHub Pages 프로젝트 목록 허브 — projects.json 자동 갱신과 GMAIL_APP_PASSWORD 시크릿 일괄 업데이터",
+      "repo_url": "https://github.com/leemgs/github-projects",
+      "pushed_at": "2026-12-29T10:57:43Z",
+      "updated_at": "2026-12-27T03:13:34Z"
+    },
+    {
+      "name": "samsung-substandard",
+      "url": "https://leemgs.github.io/samsung-substandard/",
+      "description": "🛒 삼성전자 등외급 사내판매(등외품몰) 알리미 — 매주 화·목 GitHub Actions로 신규·판매 중 물품을 수집해 Gmail로 발송, 직원가 비교",
+      "repo_url": "https://github.com/leemgs/samsung-substandard",
+      "pushed_at": "2026-12-29T10:50:15Z",
+      "updated_at": "2026-12-27T04:12:05Z"
     },
     {
       "name": "myoci",
@@ -122,14 +130,6 @@
       "repo_url": "https://github.com/leemgs/hibrain-prof-notifier",
       "pushed_at": "2026-12-29T00:06:19Z",
       "updated_at": "2026-12-27T03:24:07Z"
-    },
-    {
-      "name": "github-projects",
-      "url": "https://leemgs.github.io/github-projects/",
-      "description": "🗂️ leemgs의 GitHub Pages 프로젝트 목록 허브 — projects.json 자동 갱신과 GMAIL_APP_PASSWORD 시크릿 일괄 업데이터",
-      "repo_url": "https://github.com/leemgs/github-projects",
-      "pushed_at": "2026-12-29T00:06:02Z",
-      "updated_at": "2026-12-27T03:13:34Z"
     },
     {
       "name": "bucket-list",
