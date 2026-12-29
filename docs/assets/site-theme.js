@@ -18,6 +18,8 @@
 
   var DEFAULT_THEME = 'aqua';
   var DARK_THEME = 'midnight';
+  // Keep the last light preset even when localStorage is blocked.
+  var lastLightTheme = null;
 
   /* order shown in the dropdown */
   var THEMES = ['light', 'aqua', 'midnight', 'sepia', 'forest', 'academic'];
@@ -111,6 +113,7 @@
   /* Apply a theme. persist=true writes every storage key (new + legacy). */
   function applyTheme(theme, persist) {
     theme = normalize(theme) || DEFAULT_THEME;
+    if (theme !== DARK_THEME) lastLightTheme = theme;
     document.documentElement.setAttribute('data-theme', theme);
     updateMeta(theme);
     if (persist) {
@@ -129,10 +132,11 @@
   function toggleDarkLight() {
     var cur = currentTheme();
     if (cur === DARK_THEME) {
-      var prev = normalize(readStorage(PREV_LIGHT_KEY));
+      var prev = lastLightTheme || normalize(readStorage(PREV_LIGHT_KEY));
       if (!prev || prev === DARK_THEME) prev = 'light';
       applyTheme(prev, true);
     } else {
+      lastLightTheme = cur;
       writeStorage(PREV_LIGHT_KEY, cur);
       applyTheme(DARK_THEME, true);
     }
@@ -197,6 +201,7 @@
 
   /* ---- 1) apply immediately (before first paint) ---- */
   var initial = resolveTheme();
+  if (initial !== DARK_THEME) lastLightTheme = initial;
   document.documentElement.setAttribute('data-theme', initial);
   updateMeta(initial);
   /* migrate legacy preference to the new shared key */
@@ -223,6 +228,10 @@
   window.addEventListener('storage', function (e) {
     if (e.key === KEY || e.key === LEGACY_KEY || e.key === LEGACY_MODE_KEY || e.key === null) {
       var next = resolveTheme();
+      if (next === DARK_THEME) {
+        var previous = normalize(readStorage(PREV_LIGHT_KEY));
+        if (previous && previous !== DARK_THEME) lastLightTheme = previous;
+      }
       if (next !== currentTheme()) applyTheme(next, false);
       else syncUI(currentTheme());
     }

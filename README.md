@@ -54,7 +54,7 @@ when the generated JSON is unavailable.
 
 ```sh
 node --check scripts/generate-github-projects.mjs
-node --test scripts/generate-github-projects.test.mjs
+node --test scripts/generate-github-projects.test.mjs scripts/site-theme.test.mjs
 ```
 
 See [website references](github-websites.md) for related sites and templates.
