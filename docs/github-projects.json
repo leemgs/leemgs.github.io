@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:27:48.516Z",
+  "generated_at": "2026-12-30T04:49:45.910Z",
   "owner": "leemgs",
   "count": 18,
   "projects": [
@@ -8,24 +8,32 @@
       "url": "https://leemgs.github.io/webinar/",
       "description": "📅 국내 IT 웨비나를 매일 수집해 구글 캘린더로 동기화하고, 월별 일정·경품 정보를 공개하는 웨비나 캘린더 (GitHub Actions)",
       "repo_url": "https://github.com/leemgs/webinar",
-      "pushed_at": "2026-12-29T18:47:29Z",
+      "pushed_at": "2026-12-30T03:35:50Z",
       "updated_at": "2026-12-27T04:12:44Z"
-    },
-    {
-      "name": "stock-alert",
-      "url": "https://leemgs.github.io/stock-alert/",
-      "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
-      "repo_url": "https://github.com/leemgs/stock-alert",
-      "pushed_at": "2026-12-29T15:38:38Z",
-      "updated_at": "2026-12-27T04:12:22Z"
     },
     {
       "name": "stock-quant-trader-kis",
       "url": "https://leemgs.github.io/stock-quant-trader-kis/",
       "description": "🚀 한국투자증권(KIS) API 기반 자동매매 프레임워크 — 변동성 돌파·모멘텀 전략, SQLite 거래 기록, Streamlit 대시보드와 시장국면 리포트",
       "repo_url": "https://github.com/leemgs/stock-quant-trader-kis",
-      "pushed_at": "2026-12-29T14:01:18Z",
+      "pushed_at": "2026-12-30T02:45:34Z",
       "updated_at": "2026-12-27T04:12:25Z"
+    },
+    {
+      "name": "stock-alert",
+      "url": "https://leemgs.github.io/stock-alert/",
+      "description": "📈 국내·해외 주식 상한/하한 임계가 감시 — GitHub Actions로 시세 조회 후 돌파 시 이메일·Slack 알림과 주간 리포트",
+      "repo_url": "https://github.com/leemgs/stock-alert",
+      "pushed_at": "2026-12-30T02:27:32Z",
+      "updated_at": "2026-12-27T04:12:22Z"
+    },
+    {
+      "name": "conference_field",
+      "url": "https://leemgs.github.io/conference_field/",
+      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
+      "repo_url": "https://github.com/leemgs/conference_field",
+      "pushed_at": "2026-12-29T23:02:14Z",
+      "updated_at": "2026-12-27T03:00:57Z"
     },
     {
       "name": "github-projects",
@@ -58,14 +66,6 @@
       "repo_url": "https://github.com/leemgs/pension",
       "pushed_at": "2026-12-29T02:07:19Z",
       "updated_at": "2026-12-27T04:11:54Z"
-    },
-    {
-      "name": "conference_field",
-      "url": "https://leemgs.github.io/conference_field/",
-      "description": "🎓 탑티어 학회 논문 마감일(12개 분야)과 최우수·우수 저널 309종의 등급·SJR을 달력·목록·대시보드로 조회하는 학술 캘린더",
-      "repo_url": "https://github.com/leemgs/conference_field",
-      "pushed_at": "2026-12-29T01:28:25Z",
-      "updated_at": "2026-12-27T03:00:57Z"
     },
     {
       "name": "semmelweis-pharm",
