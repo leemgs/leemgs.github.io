@@ -47,40 +47,44 @@
     /* Top bar (.site-menu) & theme switcher styles live in /assets/site-theme.css */
 
 
-    /* ===== Profile link hub (urban icon cards) ===== */
+    /* ===== Profile link hub (theme-aware icon cards) ===== */
     .link-hub{margin-top:18px;display:grid;gap:22px}
     .link-group{margin:0}
     .link-group-head{display:flex;align-items:center;gap:10px;margin:0 0 10px;
-      font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;font-size:12px;letter-spacing:.13em;
-      text-transform:uppercase;color:#7fe3f5;font-weight:800}
-    .link-group-head .cnt{font-size:10.5px;color:#7b8fa6;letter-spacing:.04em;border:1px solid rgba(140,180,220,.28);border-radius:999px;padding:1px 8px}
-    .link-group-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(34,211,238,.5),rgba(34,211,238,0))}
-    .link-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(186px,1fr));gap:10px}
-    .link-card{display:flex;align-items:center;gap:11px;min-width:0;padding:11px 13px;border-radius:12px;
-      text-decoration:none;color:#e8f0fa;border:1px solid rgba(140,180,220,.18);
-      background:linear-gradient(160deg,#111c29 0%,#0c141e 100%);
-      box-shadow:inset 0 1px 0 rgba(255,255,255,.04);
+      font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;font-size:11.5px;letter-spacing:.13em;
+      text-transform:uppercase;color:var(--accent);font-weight:800}
+    .link-group-head .cnt{font-size:10.5px;color:var(--muted);letter-spacing:.04em;border:1px solid var(--border-strong);
+      border-radius:999px;padding:1px 8px;background:var(--soft-bg);font-variant-numeric:tabular-nums}
+    .link-group-head::after{content:"";flex:1;height:1px;
+      background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 45%,transparent),transparent)}
+    .link-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(216px,1fr));gap:10px}
+    .link-card{--lc:var(--accent);display:flex;align-items:center;gap:11px;min-width:0;padding:11px 13px;border-radius:12px;
+      text-decoration:none;color:var(--text);border:1px solid var(--border);
+      background:var(--win-soft);
       transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease,background .16s ease}
-    .link-card:hover{text-decoration:none;transform:translateY(-2px);border-color:rgba(34,211,238,.6);
-      box-shadow:0 12px 24px rgba(2,10,20,.45),inset 0 1px 0 rgba(255,255,255,.06)}
-    .link-card .lico{flex:0 0 auto;width:32px;height:32px;display:grid;place-items:center;border-radius:9px;
-      color:#22d3ee;background:rgba(34,211,238,.10);border:1px solid rgba(34,211,238,.26)}
+    .link-card:hover{text-decoration:none;transform:translateY(-2px);background:var(--win);
+      border-color:color-mix(in srgb,var(--lc) 55%,var(--border));
+      box-shadow:0 10px 22px color-mix(in srgb,var(--text-strong,#0b1220) 16%,transparent)}
+    .link-card .lico{flex:0 0 auto;width:34px;height:34px;display:grid;place-items:center;border-radius:9px;
+      color:var(--lc);background:color-mix(in srgb,var(--lc) 12%,transparent);
+      border:1px solid color-mix(in srgb,var(--lc) 32%,transparent)}
     .link-card .lico svg{width:17px;height:17px;display:block}
-    .link-card.violet .lico{color:#c4b5fd;background:rgba(167,139,250,.12);border-color:rgba(167,139,250,.32)}
-    .link-card.amber .lico{color:#fcd34d;background:rgba(251,191,36,.12);border-color:rgba(251,191,36,.32)}
-    .link-card.lime .lico{color:#bef264;background:rgba(163,230,53,.10);border-color:rgba(163,230,53,.30)}
-    .link-card.rose .lico{color:#fda4af;background:rgba(251,113,133,.12);border-color:rgba(251,113,133,.30)}
-    .link-card.sky .lico{color:#7dd3fc;background:rgba(56,189,248,.12);border-color:rgba(56,189,248,.30)}
-    .link-card .ltext{min-width:0;display:block}
-    .link-card .lname{display:block;font-weight:800;font-size:.9rem;line-height:1.25;letter-spacing:-.01em;
-      white-space:normal;overflow:visible;text-overflow:clip;word-break:keep-all}
+    .link-card.violet{--lc:var(--violet)}
+    .link-card.amber{--lc:var(--amber)}
+    .link-card.lime{--lc:var(--lime)}
+    .link-card.rose{--lc:var(--rose)}
+    .link-card.sky{--lc:var(--accent2)}
+    .link-card .ltext{min-width:0;display:block;flex:1}
+    .link-card .lname{display:block;font-weight:800;font-size:.9rem;line-height:1.28;letter-spacing:-.01em;color:var(--text);
+      white-space:normal;overflow:visible;text-overflow:clip;word-break:keep-all;overflow-wrap:anywhere}
+    .link-card:hover .lname{color:var(--link)}
     .link-card .lsub{display:block;font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
-      font-size:.68rem;color:#8fa3b8;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .link-card.disabled{opacity:.58;cursor:default;border-style:dashed;background:linear-gradient(160deg,#0d151f,#0a1018)}
-    .link-card.disabled:hover{transform:none;border-color:rgba(140,180,220,.25);box-shadow:none}
-    .link-card.disabled .lico{color:#94a3b8;background:rgba(148,163,184,.10);border-color:rgba(148,163,184,.25)}
+      font-size:.68rem;line-height:1.4;color:var(--muted);margin-top:3px;white-space:normal;overflow:visible;overflow-wrap:anywhere}
+    .link-card.disabled{opacity:.62;cursor:default;border-style:dashed;background:var(--stripe)}
+    .link-card.disabled:hover{transform:none;border-color:var(--border);box-shadow:none;background:var(--stripe)}
+    .link-card.disabled .lico{color:var(--muted);background:var(--soft-bg);border-color:var(--border)}
     @media (max-width:640px){.link-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-      .link-card{padding:9px 10px;gap:9px}.link-card .lico{width:28px;height:28px}.link-card .lname{font-size:.82rem}}
+      .link-card{padding:9px 10px;gap:9px}.link-card .lico{width:30px;height:30px}.link-card .lname{font-size:.82rem}.link-card .lsub{font-size:.62rem}}
 
     /* ===== Scroll progress (aqua gel) ===== */
     #scroll-progress{position:fixed; top:0; left:0; height:4px; width:0%; z-index:100;
@@ -170,8 +174,9 @@
     .section-title{font-size:15.5px; font-weight:800; display:flex; align-items:center; gap:9px; color:var(--text);
       text-shadow:var(--section-shadow)}
     .section-title .icon{font-size:18px; line-height:1}
-    .pill{font-size:11.5px; color:var(--muted); border:1px solid var(--border-strong); border-radius:999px; padding:4px 10px; white-space:nowrap;
-      background:var(--soft-bg)}
+    .pill{font-size:11px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:var(--accent-soft,var(--muted));
+      border:1px solid var(--accent-border,var(--border-strong)); border-radius:999px; padding:3px 10px; white-space:nowrap;
+      background:var(--accent-bg,var(--soft-bg))}
 
     /* Card body (padded, faint pinstripes) */
     .section-card > *:not(.section-header){padding-left:22px; padding-right:22px}
@@ -266,12 +271,92 @@
     .btn:hover{filter:brightness(1.07) saturate(1.06); text-decoration:none}
     .btn:active{transform:translateY(1px)}
 
-    footer{color:var(--footer-text); text-align:center; padding:40px 10px 72px; text-shadow:var(--footer-shadow)}
-    footer a{color:#fff}
+    footer{color:var(--footer-text); text-align:center; padding:40px 10px 72px; text-shadow:var(--footer-shadow); font-size:13px}
+    footer a{color:var(--footer-link); font-weight:700}
     .hr{height:1px; background:linear-gradient(90deg, transparent, var(--border-strong), transparent); margin:14px 0}
-    .chip{display:inline-block; padding:3px 10px; border:1px solid var(--border-strong); border-radius:999px; font-size:11px; color:var(--muted);
+    .chip{display:inline-block; padding:3px 10px; border:1px solid var(--border-strong); border-radius:999px; font-size:11px; font-weight:700; color:var(--muted);
       background:var(--soft-bg)}
     .link-row{display:flex; gap:10px; flex-wrap:wrap}
+
+    /* ===== Scannable metadata badges (code tags inside publication / award lists) ===== */
+    li code, p code{
+      display:inline-block; max-width:100%; font-size:11px; font-weight:800; line-height:1.4; letter-spacing:.02em;
+      padding:1px 8px 2px; margin:0 2px; border-radius:999px; vertical-align:1px; white-space:normal; overflow-wrap:anywhere;
+      font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+      color:var(--accent-soft,var(--accent)); background:var(--accent-bg,var(--soft-bg));
+      border:1px solid var(--accent-border,var(--border-strong));
+    }
+    li code.hl{color:var(--rose); background:color-mix(in srgb,var(--rose) 11%,transparent);
+      border-color:color-mix(in srgb,var(--rose) 38%,transparent)}
+
+    /* ===== Entry lists: numbered rows with subtle hover (publications · awards · talks) ===== */
+    .section-card > .entries{list-style:none; counter-reset:entry; margin:0; padding:4px 22px 18px}
+    .section-card > .entries > li{counter-increment:entry; position:relative; margin:0; padding:11px 10px 11px 42px;
+      font-size:14.5px; line-height:1.62; border-radius:10px; border-bottom:1px solid var(--border);
+      transition:background .14s ease}
+    .section-card > .entries > li:last-child{border-bottom:0}
+    .section-card > .entries > li:hover{background:var(--hover)}
+    .section-card > .entries > li::before{content:counter(entry); position:absolute; left:4px; top:11px;
+      width:26px; height:26px; display:grid; place-items:center; border-radius:8px;
+      font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace; font-size:11px; font-weight:800;
+      font-variant-numeric:tabular-nums; color:var(--accent-soft,var(--accent));
+      background:var(--accent-bg,var(--soft-bg)); border:1px solid var(--accent-border,var(--border-strong))}
+
+    /* ===== Bullet entry lists (education · professional network) ===== */
+    .section-card > .ul-entries{list-style:none; margin:0; padding:4px 22px 18px}
+    .section-card > .ul-entries > li{position:relative; margin:0; padding:10px 10px 10px 28px; font-size:14.2px; line-height:1.62;
+      border-radius:10px; border-bottom:1px solid var(--border); transition:background .14s ease}
+    .section-card > .ul-entries > li:last-child{border-bottom:0}
+    .section-card > .ul-entries > li:hover{background:var(--hover)}
+    .section-card > .ul-entries > li::before{content:""; position:absolute; left:10px; top:20px; width:7px; height:7px; border-radius:50%;
+      background:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
+    .section-card > .ul-entries a{font-weight:700}
+
+    /* ===== Patents — cards with number / status pills ===== */
+    .section-card > .patent-lead{margin:0; padding:14px 22px 0; font-size:13.5px; line-height:1.6; color:var(--muted)}
+    .section-card > .patent-group-head{display:flex; align-items:center; gap:10px; margin:16px 0 0; padding:0 22px;
+      font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace; font-size:11.5px; font-weight:800;
+      letter-spacing:.12em; text-transform:uppercase; color:var(--accent)}
+    .section-card > .patent-group-head .cnt{font-size:10.5px; color:var(--muted); letter-spacing:.04em; border:1px solid var(--border-strong);
+      border-radius:999px; padding:1px 8px; background:var(--soft-bg); font-variant-numeric:tabular-nums}
+    .section-card > .patent-group-head::after{content:""; flex:1; height:1px;
+      background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 45%,transparent),transparent)}
+    .section-card > .patent-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:10px; margin:0; padding:8px 22px 10px}
+    .patent-card{--pc:var(--accent); min-width:0; display:flex; flex-direction:column; gap:7px; padding:13px 14px 12px;
+      border:1px solid var(--border); border-radius:12px; background:var(--win-soft); overflow-wrap:anywhere;
+      transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease}
+    .patent-card:hover{transform:translateY(-1px); border-color:color-mix(in srgb,var(--pc) 55%,var(--border));
+      box-shadow:0 8px 18px color-mix(in srgb,var(--text-strong,#0b1220) 14%,transparent)}
+    .patent-card[data-status="granted"]{--pc:var(--ok)}
+    .patent-card[data-status="published"]{--pc:var(--accent)}
+    .patent-card[data-status="applied"]{--pc:var(--muted)}
+    .patent-top{display:flex; align-items:center; gap:6px; flex-wrap:wrap}
+    .patent-status{display:inline-flex; align-items:center; gap:5px; font-size:10px; font-weight:800; letter-spacing:.5px;
+      text-transform:uppercase; padding:2px 8px; border-radius:999px; color:var(--pc);
+      border:1px solid color-mix(in srgb,var(--pc) 42%,transparent); background:color-mix(in srgb,var(--pc) 12%,transparent); white-space:nowrap}
+    .patent-num{font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace; font-size:11px; font-weight:800;
+      color:var(--text); padding:2px 8px; border-radius:6px; border:1px solid var(--border-strong); background:var(--win); text-decoration:none}
+    a.patent-num{color:var(--link)}
+    a.patent-num:hover{text-decoration:underline; border-color:var(--accent-border)}
+    .patent-year{font-family:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace; font-size:11px; font-weight:700; color:var(--muted);
+      margin-left:auto; font-variant-numeric:tabular-nums}
+    .patent-title{font-size:14.5px; font-weight:800; line-height:1.4; color:var(--link); text-decoration:none}
+    a.patent-title:hover{text-decoration:underline}
+    .patent-title--plain{color:var(--text)}
+    .patent-meta{font-size:12.5px; line-height:1.5; color:var(--muted)}
+    .patent-links{display:flex; flex-wrap:wrap; gap:6px; margin-top:1px}
+    @media (max-width:700px){
+      .section-card > .entries, .section-card > .ul-entries{padding-left:14px; padding-right:14px}
+      .section-card > .entries > li{padding-left:38px}
+      .section-card > .ul-entries > li{padding-left:24px}
+      .section-card > .ul-entries > li::before{left:8px}
+      .section-card > .patent-lead{padding:12px 14px 0}
+      .section-card > .patent-group-head{padding:0 14px}
+      .section-card > .patent-grid{padding:8px 14px 10px; grid-template-columns:1fr}
+    }
+    @media (prefers-reduced-motion:reduce){
+      .section-card, .link-card, .patent-card, .section-card > .entries > li, .section-card > .ul-entries > li{transition:none !important}
+    }
 
     /* ===== Back to top (aqua gel orb) ===== */
     #back-to-top{
@@ -308,13 +393,13 @@
       footer{padding-bottom:calc(108px + var(--safe-bottom))}
       .mobile-nav{
         display:flex; flex-wrap:wrap; justify-content:center; align-items:center; position:fixed; left:0; right:0; bottom:0; z-index:20;
-        background:linear-gradient(180deg,rgba(40,55,90,.92),rgba(25,35,60,.96)); border-top:1px solid rgba(255,255,255,.15);
+        background:var(--nav-bg); border-top:1px solid var(--nav-border);
         padding:8px max(8px, env(safe-area-inset-left, 8px)) calc(8px + var(--safe-bottom)) max(8px, env(safe-area-inset-right, 8px));
         gap:6px 8px; backdrop-filter:blur(6px);
       }
       .mobile-nav a{
-        white-space:nowrap; font-size:12px; padding:7px 12px; border-radius:999px; color:#eaf1ff;
-        border:1px solid rgba(255,255,255,.25); background:rgba(255,255,255,.12); flex:0 0 auto;
+        white-space:nowrap; font-size:12px; padding:7px 12px; border-radius:999px; color:var(--nav-text);
+        border:1px solid var(--nav-link-border); background:var(--nav-hover-bg); flex:0 0 auto;
       }
     }
 
@@ -373,7 +458,7 @@
     <a href="#memberships">Membership</a>
     <a href="#colleagues">Professional Network</a>
     <div class="hr"></div>
-    <div class="chip">Last updated: 2026-12-26</div>
+    <div class="chip">Last updated: 2027-01-01</div>
   </aside>
 
   <!-- Mobile TOC (collapsible) -->
@@ -519,14 +604,14 @@
     <section id="intl-journals" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">📚</span> International Journals (1st author or corresponding author)</div>
-        <span class="pill">Peer-reviewed</span>
+        <span class="pill">5 papers · 4 SCIE</span>
       </div>
-      <ol>
-        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11299084/" target="_blank" rel="noopener">User-Aware Adaptive Timer for Low-Overhead Power Management in Mobile/IoT Systems</a>,” IEEE Embedded Systems Letters (ESL) <b><code><span style="color:red;">SCIE</span></code></b>, vol. 18, no. 6, pp. 646–649, Dec. 2026. DOI: <a href="https://doi.org/10.1109/LES.2025.3643620" target="_blank" rel="noopener">10.1109/LES.2025.3643620</a>.</li>
-        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11640955" target="_blank" rel="noopener">Practical Bounded Responsiveness Scheduling for Low-Latency Mobile Systems</a>,” IEEE Transactions on Mobile Computing (TMC) <b><code><span style="color:red;">SCIE</span></code></b>, vol. 25, no. 11, pp. 21687–21698, Nov. 2026. DOI: <a href="https://doi.org/10.1109/TMC.2026.3720413" target="_blank" rel="noopener">10.1109/TMC.2026.3720413</a>.</li>
-        <li><b>Geunsik Lim</b>, Donghyun Kang, and Young Ik Eom, “<a href="https://ieeexplore.ieee.org/document/9237948" target="_blank" rel="noopener">Thread Evolution Kit for Optimizing Thread Operations on CE/IoT Devices</a>,” IEEE Transactions on Consumer Electronics (TCE) <b><code><span style="color:red;">SCIE</span></code></b>, vol. 66, no. 4, pp. 289–298, Nov. 2020. DOI: <a href="https://doi.org/10.1109/TCE.2020.3033328" target="_blank" rel="noopener">10.1109/TCE.2020.3033328</a>.</li>
+      <ol class="entries">
+        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11299084/" target="_blank" rel="noopener">User-Aware Adaptive Timer for Low-Overhead Power Management in Mobile/IoT Systems</a>,” IEEE Embedded Systems Letters (ESL) <code class="hl">SCIE</code>, vol. 18, no. 6, pp. 646–649, Dec. 2026. DOI: <a href="https://doi.org/10.1109/LES.2025.3643620" target="_blank" rel="noopener">10.1109/LES.2025.3643620</a>.</li>
+        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11640955" target="_blank" rel="noopener">Practical Bounded Responsiveness Scheduling for Low-Latency Mobile Systems</a>,” IEEE Transactions on Mobile Computing (TMC) <code class="hl">SCIE</code>, vol. 25, no. 11, pp. 21687–21698, Nov. 2026. DOI: <a href="https://doi.org/10.1109/TMC.2026.3720413" target="_blank" rel="noopener">10.1109/TMC.2026.3720413</a>.</li>
+        <li><b>Geunsik Lim</b>, Donghyun Kang, and Young Ik Eom, “<a href="https://ieeexplore.ieee.org/document/9237948" target="_blank" rel="noopener">Thread Evolution Kit for Optimizing Thread Operations on CE/IoT Devices</a>,” IEEE Transactions on Consumer Electronics (TCE) <code class="hl">SCIE</code>, vol. 66, no. 4, pp. 289–298, Nov. 2020. DOI: <a href="https://doi.org/10.1109/TCE.2020.3033328" target="_blank" rel="noopener">10.1109/TCE.2020.3033328</a>.</li>
         <li><b>Geunsik Lim</b>, Donghwa Lee, and Sang-Bum Suh, “<a href="https://doi.org/10.3991/ijac.v8i1.4410" target="_blank" rel="noopener">Cloud-Based Content Synchronization Method for Collaborative Learning Environment</a>,” International Journal of Advanced Corporate Learning (iJAC) <code>Invited Paper</code>, vol. 8, no. 1, pp. 24–30, Mar. 2015.</li>
-        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://ieeexplore.ieee.org/document/6689690" target="_blank" rel="noopener">Virtual Memory Partitioning for Enhancing Application Performance in Mobile Platforms</a>,” IEEE Transactions on Consumer Electronics (TCE) <b><code><span style="color:red;">SCIE</span></code></b>, vol. 59, no. 4, pp. 786–794, Nov. 2013. DOI: <a href="https://doi.org/10.1109/TCE.2013.6689690" target="_blank" rel="noopener">10.1109/TCE.2013.6689690</a>.</li>
+        <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://ieeexplore.ieee.org/document/6689690" target="_blank" rel="noopener">Virtual Memory Partitioning for Enhancing Application Performance in Mobile Platforms</a>,” IEEE Transactions on Consumer Electronics (TCE) <code class="hl">SCIE</code>, vol. 59, no. 4, pp. 786–794, Nov. 2013. DOI: <a href="https://doi.org/10.1109/TCE.2013.6689690" target="_blank" rel="noopener">10.1109/TCE.2013.6689690</a>.</li>
       </ol>
     </section>
 
@@ -534,16 +619,16 @@
     <section id="intl-confs-1st" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">🎤</span> International Conferences (1st author or corresponding author)</div>
-        <span class="pill">All items visible</span>
+        <span class="pill">23 papers</span>
       </div>
-      <ol>
-        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11366259" target="_blank" rel="noopener">Toward Cost-Efficient LLM Serving: A System-Level Memory Optimization Approach</a>,” IEEE Consumer Communications &amp; Networking Conference (CCNC) 2026, Jan. 2026. <b><code><span style="color:red;">High-quality</span></code></b></li>
-        <li><b>Geunsik Lim</b>, Donghyun Kang, MyungJoo Ham, and Young Ik Eom, “<a href="https://dl.acm.org/doi/abs/10.1145/3570361.3592518" target="_blank" rel="noopener">SWAM: Revisiting Swap and OOMK for Improving Application Responsiveness on Mobile Devices</a>,” MobiCom 2023 (29th Annual International Conference on Mobile Computing and Networking), May 2023. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li><b>Geunsik Lim</b>, MyungJoo Ham, Jijoong Moon, and Wook Song, “<a href="https://arxiv.org/abs/2101.07961" target="_blank" rel="noopener">LightSys: Lightweight and Efficient CI System for Improving Integration Speed of Software</a>,” 43rd ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Madrid, Spain, May 2021. <b><code><span style="color:red;">Top-tier</span></code></b></li>
+      <ol class="entries">
+        <li><b>Geunsik Lim</b>, “<a href="https://ieeexplore.ieee.org/document/11366259" target="_blank" rel="noopener">Toward Cost-Efficient LLM Serving: A System-Level Memory Optimization Approach</a>,” IEEE Consumer Communications &amp; Networking Conference (CCNC) 2026, Jan. 2026. <code class="hl">High-quality</code></li>
+        <li><b>Geunsik Lim</b>, Donghyun Kang, MyungJoo Ham, and Young Ik Eom, “<a href="https://dl.acm.org/doi/abs/10.1145/3570361.3592518" target="_blank" rel="noopener">SWAM: Revisiting Swap and OOMK for Improving Application Responsiveness on Mobile Devices</a>,” MobiCom 2023 (29th Annual International Conference on Mobile Computing and Networking), May 2023. <code class="hl">Top-tier</code></li>
+        <li><b>Geunsik Lim</b>, MyungJoo Ham, Jijoong Moon, and Wook Song, “<a href="https://arxiv.org/abs/2101.07961" target="_blank" rel="noopener">LightSys: Lightweight and Efficient CI System for Improving Integration Speed of Software</a>,” 43rd ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Madrid, Spain, May 2021. <code class="hl">Top-tier</code></li>
         <li><b>Geunsik Lim</b>, MyungJoo Ham, Jijoong Moon, Wook Song, Sangjung Woo, and Sewon Oh, “<a href="https://ieeexplore.ieee.org/document/8662017" target="_blank" rel="noopener">TAOS-CI: Lightweight &amp; Modular Continuous Integration System for Edge Computing</a>,” 37th IEEE International Conference on Consumer Electronics (ICCE), Las Vegas, USA, Jan. 2019.</li>
-        <li><b>Geunsik Lim</b> and MyungJoo Ham, “<a href="https://dl.acm.org/doi/10.1145/2901318.2901320" target="_blank" rel="noopener">BB: Booting Booster for Consumer Electronics with Modern OS</a>,” The European Conference on Computer Systems (EuroSys), London, UK, Apr. 2016. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li><b>Geunsik Lim</b> and MyungJoo Ham, “<a href="https://www.usenix.org/conference/atc15/technical-session/presentation/lim" target="_blank" rel="noopener">Faster Booting in Consumer Electronics</a>,” USENIX Annual Technical Conference (ATC), <b>Practitioner Talk</b>, Santa Clara, CA, USA, Jul. 2015. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li><b>Geunsik Lim</b> and MyungJoo Ham, “<a href="https://www.usenix.org/conference/atc15/technical-session/presentation/lim" target="_blank" rel="noopener">Faster Booting in Consumer Electronics</a>,” USENIX Annual Technical Conference (ATC), <b>Poster</b>, Santa Clara, CA, USA, Jul. 2015. <b><code><span style="color:red;">Top-tier</span></code></b></li>
+        <li><b>Geunsik Lim</b> and MyungJoo Ham, “<a href="https://dl.acm.org/doi/10.1145/2901318.2901320" target="_blank" rel="noopener">BB: Booting Booster for Consumer Electronics with Modern OS</a>,” The European Conference on Computer Systems (EuroSys), London, UK, Apr. 2016. <code class="hl">Top-tier</code></li>
+        <li><b>Geunsik Lim</b> and MyungJoo Ham, “<a href="https://www.usenix.org/conference/atc15/technical-session/presentation/lim" target="_blank" rel="noopener">Faster Booting in Consumer Electronics</a>,” USENIX Annual Technical Conference (ATC), <b>Practitioner Talk</b>, Santa Clara, CA, USA, Jul. 2015. <code class="hl">Top-tier</code></li>
+        <li><b>Geunsik Lim</b> and MyungJoo Ham, “<a href="https://www.usenix.org/conference/atc15/technical-session/presentation/lim" target="_blank" rel="noopener">Faster Booting in Consumer Electronics</a>,” USENIX Annual Technical Conference (ATC), <b>Poster</b>, Santa Clara, CA, USA, Jul. 2015. <code class="hl">Top-tier</code></li>
         <li><b>Geunsik Lim</b>, Jae-young Hwang, Kyungmin Park, and Sang-Bum Suh, “<a href="https://www.computer.org/csdl/proceedings-article/icmu/2015/07061058/12OmNzEVRWV" target="_blank" rel="noopener">Enhancing Init Scheme for Improving Bootup Time in Mobile Devices</a>,” IEEE International Conference on Mobile Computing and Ubiquitous Networking (ICMU), <b>Invited Session Chair</b>, Hakodate, Hokkaido, Japan, Jan. 2015. Accepted (Acceptance Rate: 28%).</li>
         <li><b>Geunsik Lim</b>, Donghwa Lee, and Sang-Bum Suh, “<a href="https://arxiv.org/abs/2101.08891" target="_blank" rel="noopener">Cloud-Based Content Cooperation System to Assist Collaborative Learning Environment</a>,” IEEE International Conference on Teaching, Assessment, and Learning for Engineering (TALE), <b>Invited Session Chair</b>, Wellington, New Zealand, Dec. 2014. Accepted (Acceptance Rate: 34%).</li>
         <li><b>Geunsik Lim</b> and Sang-Bum Suh, “<a href="https://arxiv.org/pdf/2101.09284" target="_blank" rel="noopener">User-Level Memory Scheduler for Optimizing Application Performance in NUMA-Based Multicore Systems</a>,” IEEE International Conference on Software Engineering and Service Science (IEEE ICSESS), Beijing, China, Jun. 2014. (Acceptance Rate: 27%).</li>
@@ -567,12 +652,12 @@
     <section id="intl-confs-co" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">🎙️</span> International Conferences (2nd or co-work author)</div>
-        <span class="pill">All items visible</span>
+        <span class="pill">3 papers</span>
       </div>
-      <ol>
+      <ol class="entries">
         <li>Alexander K. Saeri, Jess Graham, Michael Noetel, Peter Slattery, Dennis Ah-king, Edla Aittokallio, Ibitola Akindehin, Abbas Al Mahdi, Elie Alhajjar, Rafael Andersson Lipcsey, et al., including <b>Geunsik Lim</b>, “<a href="https://arxiv.org/abs/2606.04490" target="_blank" rel="noopener">Prioritization of Risks from Artificial Intelligence: A Delphi Study of 272 International Experts</a>,” arXiv preprint arXiv:2606.04490, Jun. 2026. <code>Delphi Expert Evaluator &middot; Co-author</code></li>
-        <li>MyungJoo Ham, Jijoong Moon, <b>Geunsik Lim</b>, Jaeyun Jung, Hyoungjoo Ahn, Wook Song, Sangjung Woo, Parichay Kapoor, Dongju Chae, Gichan Jang, Yongjoo Ahn, and Jihoon Lee, “<a href="https://arxiv.org/abs/2101.06371" target="_blank" rel="noopener">Nnstreamer: Efficient and Agile Development of On-Device AI System</a>,” 43rd ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Madrid, Spain, May 2021. <b><code><span style="color:red;">Top-tier</span></code></b></li>
-        <li>MyungJoo Ham and <b>Geunsik Lim</b>, “<a href="https://dl.acm.org/doi/10.1109/ICSE-SEIP.2019.00023" target="_blank" rel="noopener">Making Configurable and Unified Platform, Ready for Broader Future Devices</a>,” 41st ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Montreal, QC, Canada, May 2019. <b><code><span style="color:red;">Top-tier</span></code></b></li>
+        <li>MyungJoo Ham, Jijoong Moon, <b>Geunsik Lim</b>, Jaeyun Jung, Hyoungjoo Ahn, Wook Song, Sangjung Woo, Parichay Kapoor, Dongju Chae, Gichan Jang, Yongjoo Ahn, and Jihoon Lee, “<a href="https://arxiv.org/abs/2101.06371" target="_blank" rel="noopener">Nnstreamer: Efficient and Agile Development of On-Device AI System</a>,” 43rd ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Madrid, Spain, May 2021. <code class="hl">Top-tier</code></li>
+        <li>MyungJoo Ham and <b>Geunsik Lim</b>, “<a href="https://dl.acm.org/doi/10.1109/ICSE-SEIP.2019.00023" target="_blank" rel="noopener">Making Configurable and Unified Platform, Ready for Broader Future Devices</a>,” 41st ACM/IEEE International Conference on Software Engineering (ICSE)-SEIP, Montreal, QC, Canada, May 2019. <code class="hl">Top-tier</code></li>
       </ol>
     </section>
 
@@ -580,9 +665,9 @@
     <section id="dom-journals" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">📗</span> Domestic Journals (1st author or corresponding author)</div>
-        <span class="pill">All items visible</span>
+        <span class="pill">4 papers</span>
       </div>
-      <ol>
+      <ol class="entries">
         <li><b>Geunsik Lim</b>, MyungJoo Ham, and Jaeyun Jung, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09289753" target="_blank" rel="noopener">VTS: Virtual Testbed System for Cloud-Based On-Device AI Application</a>,” KIISE Transactions on Computing Practices (KIISE-CPL) <code>Invited Paper</code>, vol. 26, no. 1, pp. 12–19, Jan. 2020. DOI: <a href="https://doi.org/10.5626/KTCP.2020.26.1.12" target="_blank" rel="noopener">10.5626/KTCP.2020.26.1.12</a>.</li>
         <li><b>Geunsik Lim</b>, Donghyun Kang, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09277389" target="_blank" rel="noopener">CPU Mediator for Optimizing Thread Operations on IoT Devices</a>,” KIISE Transactions on Computing Practices (KIISE-CPL) <code>Invited Paper</code>, vol. 25, no. 12, pp. 616–621, Dec. 2019. DOI: <a href="https://doi.org/10.5626/KTCP.2019.25.12.616" target="_blank" rel="noopener">10.5626/KTCP.2019.25.12.616</a>.</li>
         <li><b>Geunsik Lim</b>, Changwoo Min, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02257901" target="_blank" rel="noopener">Resource Management Framework for Improving Thread Performance on Mobile Platform</a>,” Journal of the Korean Institute of Information Scientists and Engineers (Journal of KIISE): Computer Systems and Theory, vol. 40, no. 5, Oct. 2013.</li>
@@ -594,9 +679,9 @@
     <section id="dom-confs" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">🗣️</span> Domestic Conferences (1st author or corresponding author)</div>
-        <span class="pill">All items visible</span>
+        <span class="pill">12 papers</span>
       </div>
-      <ol>
+      <ol class="entries">
         <li><b>Geunsik Lim</b> and Young Ik Eom, “Analysis of the Impact of OS Memory Management Policy on the Buildup of Large-Scale Software,” Proc. of KIISE Korea Computer Congress (KCC), Jul. 2020.</li>
         <li><b>Geunsik Lim</b>, Donghyun Kang, and Young Ik Eom, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763176" target="_blank" rel="noopener">Optimizing Thread Operation for IoT Application</a>,” Proc. of KIISE Korea Computer Congress (KCC), <code>Excellent Presentation Paper Award</code>, Jun. 2019.</li>
         <li><b>Geunsik Lim</b>, MyungJoo Ham, and Jaeyun Jung, “<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763184" target="_blank" rel="noopener">Cloud-Based Testbed for On-Device AI Application</a>,” Proc. of KIISE Korea Computer Congress (KCC), <code>Excellent Presentation Paper Award</code>, Jun. 2019.</li>
@@ -616,9 +701,9 @@
     <section id="android-cons" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">🤖</span> Domestic Android Conferences (Presenter)</div>
-        <span class="pill">All items visible</span>
+        <span class="pill">12 talks</span>
       </div>
-      <ol>
+      <ol class="entries">
         <li><b>Geunsik Lim</b>, “Task Parallelism with KTC &amp; Bionic/OpenMP for Multicore-Based Android,” 11th Korea Android Conference, 2013, www.kandroid.org.</li>
         <li><b>Geunsik Lim</b>, “Multicore-Based Memory Issues and Development Tips on ICS,” Samsung Developer Day 2012 (Galaxy S III), Samsung Electronics, Seoul, Korea.</li>
         <li><b>Geunsik Lim</b>, “Solving Memory Leak to Avoid LMK Operation of Android Applications: Valgrind on ARM,” 9th Korea Android Conference, 2012, www.kandroid.org.</li>
@@ -637,10 +722,237 @@
     <!-- Patents -->
     <section id="patents" class="section-card">
       <div class="section-header">
-        <div class="section-title"><span class="icon">📝</span> Patents (Applied): Since 2010 (Main inventor)</div>
-        <span class="pill">All items visible</span>
+        <div class="section-title"><span class="icon">📝</span> Patents</div>
+        <span class="pill">17 records · 8 applications</span>
       </div>
-      <ol>
+      <p class="patent-lead">Public patent records verified on Google Patents (USPTO · EPO · WIPO · KIPRIS) that list <b>Geunsik Lim</b> as an inventor at Samsung Electronics. Each number opens its public record, and family members are grouped on one card. The author's application list since 2010 is kept underneath.</p>
+
+      <h3 class="patent-group-head"><span>Granted patents</span><span class="cnt">11</span></h3>
+      <div class="patent-grid" role="list">
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2026</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US12656952B2/en" target="_blank" rel="noopener">Memory management method and electronic device using the same</a>
+          <div class="patent-meta">Geunsik Lim, Myungjoo Ham · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US12656952B2/en" target="_blank" rel="noopener">US 12,656,952 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/US20230214122A1/en" target="_blank" rel="noopener">US 2023/0214122 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/WO2023121129A1/en" target="_blank" rel="noopener">WO 2023/121129 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR20230096811A/en" target="_blank" rel="noopener">KR 10-2023-0096811 A</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2024</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US11995196B2/en" target="_blank" rel="noopener">Electronic apparatus and method for controlling thereof</a>
+          <div class="patent-meta">Jijoong Moon, Wook Song, Sangjung Woo, Geunsik Lim, Jaeyun Jung, Myungjoo Ham · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US11995196B2/en" target="_blank" rel="noopener">US 11,995,196 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/WO2020218870A1/en" target="_blank" rel="noopener">WO 2020/218870 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR20200125159A/en" target="_blank" rel="noopener">KR 10-2020-0125159 A</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR20210133471A/en" target="_blank" rel="noopener">KR 10-2021-0133471 A</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2022</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US11269488B2/en" target="_blank" rel="noopener">System for providing application list and method therefor</a>
+          <div class="patent-meta">Myung-Joo Ham, Geun-Sik Lim, Dong-Yun Jin · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US11269488B2/en" target="_blank" rel="noopener">US 11,269,488 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/EP3318972B1/en" target="_blank" rel="noopener">EP 3 317 972 B1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/WO2017034180A1/en" target="_blank" rel="noopener">WO 2017/034180 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR102360178B1/en" target="_blank" rel="noopener">KR 10-2360178 B1</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2020</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US10754635B2/en" target="_blank" rel="noopener">Server for providing software platform and method of operating server</a>
+          <div class="patent-meta">Geun-Sik Lim, Myung-Joo Ham, Gyung-Pyo Hong · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US10754635B2/en" target="_blank" rel="noopener">US 10,754,635 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR102166336B1/en" target="_blank" rel="noopener">KR 10-2166336 B1</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2018</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US10152359B2/en" target="_blank" rel="noopener">Load balancing method for multicore mobile terminal</a>
+          <div class="patent-meta">Geunsik Lim, Young Ik Eom · Samsung Electronics · Sungkyunkwan University</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US10152359B2/en" target="_blank" rel="noopener">US 10,152,359 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR20140080058A/en" target="_blank" rel="noopener">KR 10-2014-0080058 A</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2015</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US9183047B2/en" target="_blank" rel="noopener">Classifying requested application based on processing and response time and scheduling threads of the requested application according to a preset group</a>
+          <div class="patent-meta">Geun Sik Lim, Sang Bum Suh, Hyun Jin Choi · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US9183047B2/en" target="_blank" rel="noopener">US 9,183,047 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR20120127694A/en" target="_blank" rel="noopener">KR 10-2012-0127694 A</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR101897598B1/en" target="_blank" rel="noopener">KR 10-1897598 B1</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2015</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US9223689B2/en" target="_blank" rel="noopener">Apparatus and method for managing memory</a>
+          <div class="patent-meta">Geun-Sik Lim, Sang-Bum Suh, Ju-Pyung Lee · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US9223689B2/en" target="_blank" rel="noopener">US 9,223,689 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/US20110283080A1/en" target="_blank" rel="noopener">US 2011/0283080 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/EP2386957B1/en" target="_blank" rel="noopener">EP 2 386 957 B1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/EP2386957A1/en" target="_blank" rel="noopener">EP 2 386 957 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR101467514B1/en" target="_blank" rel="noopener">KR 10-1467514 B1</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2014</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US8924701B2/en" target="_blank" rel="noopener">Apparatus and method for generating a boot image that is adjustable in size by selecting processes according to an optimization level to be written to the boot image</a>
+          <div class="patent-meta">Myung-June Jung, Geun-Sik Lim, Sang-Bum Suh · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US8924701B2/en" target="_blank" rel="noopener">US 8,924,701 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR20120036209A/en" target="_blank" rel="noopener">KR 10-2012-0036209 A</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2014</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US8825992B2/en" target="_blank" rel="noopener">Processor-implemented method for booting a computing system by simultaneously performing hardware initialization and boot image transmission</a>
+          <div class="patent-meta">Myung-June Jung, Sang-Bum Suh, Geun-Sik Lim, Chan-Ho Park · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US8825992B2/en" target="_blank" rel="noopener">US 8,825,992 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR101678571B1/en" target="_blank" rel="noopener">KR 10-1678571 B1</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2014</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US8732446B2/en" target="_blank" rel="noopener">Selectively compressing blocks of a bootable snapshot image during booting</a>
+          <div class="patent-meta">Chan-Ho Park, Sang-Bum Suh, Chan-Ju Park, Myung-June Jung, Geun-Sik Lim · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US8732446B2/en" target="_blank" rel="noopener">US 8,732,446 B2</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR101467515B1/en" target="_blank" rel="noopener">KR 10-1467515 B1</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="granted">
+          <div class="patent-top">
+            <span class="patent-status">Granted</span>
+            <span class="patent-year">2016</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/KR101651114B1/en" target="_blank" rel="noopener">Apparatus for balancing load</a>
+          <div class="patent-meta">Geunsik Lim, Ju-Pyung Lee · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/KR101651114B1/en" target="_blank" rel="noopener">KR 10-1651114 B1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR20110095052A/en" target="_blank" rel="noopener">KR 10-2011-0095052 A</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="patent-group-head"><span>Published applications</span><span class="cnt">6</span></h3>
+      <div class="patent-grid" role="list">
+        <article class="patent-card" role="listitem" data-status="published">
+          <div class="patent-top">
+            <span class="patent-status">Published</span>
+            <span class="patent-year">2021</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US20210319282A1/en" target="_blank" rel="noopener">Electronic device for controlling data processing of modularized neural network, and method for controlling same</a>
+          <div class="patent-meta">Myungjoo Ham, Jijoong Moon, Jinhyuck Park, Hyoungjoo Ahn, Geunsik Lim, Jaeyun Jung · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US20210319282A1/en" target="_blank" rel="noopener">US 2021/0319282 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/WO2020080718A1/en" target="_blank" rel="noopener">WO 2020/080718 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR102805668B1/en" target="_blank" rel="noopener">KR 10-2805668 B1</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="published">
+          <div class="patent-top">
+            <span class="patent-status">Published</span>
+            <span class="patent-year">2021</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US20210073634A1/en" target="_blank" rel="noopener">Server and control method thereof</a>
+          <div class="patent-meta">Geunsik Lim, Myungjoo Ham, Jaeyun Jung · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US20210073634A1/en" target="_blank" rel="noopener">US 2021/0073634 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/EP3977365A1/en" target="_blank" rel="noopener">EP 3 977 365 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/WO2021045574A1/en" target="_blank" rel="noopener">WO 2021/045574 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR102928414B1/en" target="_blank" rel="noopener">KR 10-2928414 B1</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="published">
+          <div class="patent-top">
+            <span class="patent-status">Published</span>
+            <span class="patent-year">2023</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/US20230342602A1/en" target="_blank" rel="noopener">Electronic device and method for controlling same</a>
+          <div class="patent-meta">Jijoong Moon, Parichay Kapoor, Jihoon Lee, Geunsik Lim, Myungjoo Ham · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/US20230342602A1/en" target="_blank" rel="noopener">US 2023/0342602 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/WO2022145676A1/en" target="_blank" rel="noopener">WO 2022/145676 A1</a>
+            <a class="patent-num" href="https://patents.google.com/patent/KR20220096021A/en" target="_blank" rel="noopener">KR 10-2022-0096021 A</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="published">
+          <div class="patent-top">
+            <span class="patent-status">Published</span>
+            <span class="patent-year">2014</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/KR20140132663A/en" target="_blank" rel="noopener">Electro device for managing memory resource and method for controlling thereof</a>
+          <div class="patent-meta">Geunsik Lim, Young Ik Eom · Samsung Electronics · Sungkyunkwan University</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/KR20140132663A/en" target="_blank" rel="noopener">KR 10-2014-0132663 A</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="published">
+          <div class="patent-top">
+            <span class="patent-status">Published</span>
+            <span class="patent-year">2016</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/KR20160137223A/en" target="_blank" rel="noopener">Apparatus and method for managing power based on user's feeling speed</a>
+          <div class="patent-meta">Geunsik Lim, MyungJoo Ham · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/KR20160137223A/en" target="_blank" rel="noopener">KR 10-2016-0137223 A</a>
+          </div>
+        </article>
+        <article class="patent-card" role="listitem" data-status="published">
+          <div class="patent-top">
+            <span class="patent-status">Published</span>
+            <span class="patent-year">2026</span>
+          </div>
+          <a class="patent-title" href="https://patents.google.com/patent/WO2026029357A1/en" target="_blank" rel="noopener">Electronic device and method by which electronic device manages memory</a>
+          <div class="patent-meta">Geunsik Lim, You-Il Kim, Ki-Jin An, Sang-Woo Joh · Samsung Electronics</div>
+          <div class="patent-links">
+            <a class="patent-num" href="https://patents.google.com/patent/KR20260017868A/en" target="_blank" rel="noopener">KR 10-2026-0017868 A</a>
+            <a class="patent-num" href="https://patents.google.com/patent/WO2026029357A1/en" target="_blank" rel="noopener">WO 2026/029357 A1</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="patent-group-head"><span>Applications — author's record since 2010 (main inventor)</span><span class="cnt">8</span></h3>
+      <ol class="entries">
         <li><b>Geunsik Lim</b>, “A Method and a Lightweight and Efficient Code Inspection System for Continuous Software Integration,” 2020.</li>
         <li><b>Geunsik Lim</b>, “Virtual Testbed System for Cloud-Based On-Device AI Application,” 2019.</li>
         <li><b>Geunsik Lim</b>, “A Method and Configurable System for Generating User-Defined Software Platform Image,” 2017.</li>
@@ -656,9 +968,9 @@
     <section id="ack" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">🙏</span> Acknowledgements Related Papers</div>
-        <span class="pill">All items visible</span>
+        <span class="pill">1 paper</span>
       </div>
-      <ol>
+      <ol class="entries">
         <li>Paul E. McKenney, “<a href="https://www.semanticscholar.org/paper/When-Do-Real-Time-Systems-Need-Multiple-CPUs-McKenney/a09afb2a5ea136b7ad248bd8e42d70df327cd6b4" target="_blank" rel="noopener">When Do Real-Time Systems Need Multiple CPUs?</a>,” IBM Linux Technology Center, Real Time Linux Workshops 2010, Oct. 24, 2010, <a href="https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html" target="_blank" rel="noopener">perf-book (PDF)</a>, <a href="https://github.com/paulmckrcu/perfbook" target="_blank" rel="noopener">perf-book (GitHub)</a>.</li>
       </ol>
     </section>
@@ -667,9 +979,9 @@
     <section id="awards" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">🏆</span> Awards</div>
-        <span class="pill">All items visible</span>
+        <span class="pill">17 awards</span>
       </div>
-      <ol>
+      <ol class="entries">
         <li><b><a href="http://www.ikld.kr/news/articleView.html?idxno=308958" target="_blank" rel="noopener">Popularity Award</a></b>, <a href="https://e4ds.com/sub_view.asp?ch=1&idx=20475&t=0" target="_blank" rel="noopener">MathWorks Korea</a>, <a href="http://www.ikld.kr/news/articleView.html?idxno=308958" target="_blank" rel="noopener">2025 MATLAB AI Model Challenge</a>, Feb. 27, 2025.</li>
         <li><b>Samsung Best Paper Award 2023</b>, <a href="https://www.sait.samsung.co.kr/" target="_blank" rel="noopener">SAIT</a> Samsung Electronics, “SWAM: Revisiting Swap and OOMK for Improving Application Responsiveness on Mobile Devices,” Seoul, KR, Sep. 2, 2023, <code>Silver Award</code></li>
         <li><b>Long Service Award</b> from <a href="https://www.samsung.com/" target="_blank" rel="noopener">Samsung Electronics</a>, Jan. 3, 2023, <code>20 Years Long Service Award</code></li>
@@ -696,7 +1008,7 @@
         <div class="section-title"><span class="icon">📘</span> Publications</div>
         <span class="pill">Book · Preprint</span>
       </div>
-      <ol>
+      <ol class="entries">
         <li>“<a href="http://www.yes24.com/Product/Goods/78869304" target="_blank" rel="noopener">라즈베리파이로 시작하는 핸드메이드 IoT</a>,” BJ Public, 448 pages, 173x230mm, 851g, ISBN 9791190014489, Sep. 27, 2019. (in Korean) <code>BEST: IT Mobile Top 100 (9 weeks)</code></li>
         <li><b>Geunsik Lim</b>, “<a href="https://arxiv.org/abs/2601.18308" target="_blank" rel="noopener">A Generative AI-Driven Reliability Layer for Action-Oriented Disaster Resilience</a>,” arXiv preprint arXiv:2601.18308, Jan. 2026. <code>arXiv preprint</code></li>
       </ol>
@@ -708,7 +1020,7 @@
         <div class="section-title"><span class="icon">🌍</span> Research Participation &amp; Expert Advisory</div>
         <span class="pill">Expert studies · Advisory</span>
       </div>
-      <ol>
+      <ol class="entries">
         <li><b>Korea National Information Society Agency (NIA) &mdash; Expert Advisory on AI Risk Management</b>, <code>Invited Expert Advisor</code>, Dec. 2026<br>
           Invited as an expert advisor by the AI Policy Division of NIA to share experience from the MIT AI Risk Initiative Delphi study and to advise on a national AI risk management framework and key AI issues for 2027 (online advisory meeting, Dec. 18, 2026).</li>
         <li><b>University of Oxford &mdash; Expert Survey on Global Governance of AI</b>, <code>Invited Expert Respondent</code>, Dec. 2026<br>
@@ -727,7 +1039,7 @@
         <div class="section-title"><span class="icon">🎓</span> Education</div>
         <span class="pill">Degrees</span>
       </div>
-      <ul>
+      <ul class="ul-entries">
         <li><b>Ph.D. degree</b>, College of Information &amp; Communication Engineering, Graduate School (<a href="https://dclab-skku.github.io/" target="_blank" rel="noopener">DC-Lab</a>) — Sungkyunkwan University (South Korea)<br>
           1) Specialized in page reclamation in memory management.<br>
           2) Published a book describing how to develop IoT systems on the Raspberry Pi 3 board.
@@ -739,9 +1051,9 @@
     <section id="certs" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">📜</span> Certifications</div>
-        <span class="pill">Professional</span>
+        <span class="pill">6 certificates</span>
       </div>
-      <ol>
+      <ol class="entries">
         <li>ICAgile Certified Professional (ICP) Certificate</li>
         <li>Oracle Certified Professional 9i (OCP 9i Administrator)</li>
         <li>Cisco Certified Network Professional (CCNP)</li>
@@ -864,9 +1176,9 @@
     <section id="colleagues" class="section-card">
       <div class="section-header">
         <div class="section-title"><span class="icon">🌐</span> Professional Network</div>
-        <span class="pill">Colleagues</span>
+        <span class="pill">21 colleagues</span>
       </div>
-      <ul>
+      <ul class="ul-entries">
         <li><a href="https://www.insun.pe.kr/" target="_blank" rel="noopener">Insun Pyo</a>, Software Engineer, Samsung Electronics · Open-source contributor to Tizen, systemd, and GLib · <a href="https://www.insun.pe.kr/" target="_blank" rel="noopener">Personal Site</a></li>
         <li><a href="https://bonohubby.com/" target="_blank" rel="noopener">Seungmin Oh (오승민)</a>, Staff Engineer, Samsung Electronics (with Samsung since 2015) · M.S. in Computer Software Engineering, Sungkyunkwan University · <a href="https://aclanthology.org/2026.acl-short.64/" target="_blank" rel="noopener">ACL 2026 (Short)</a>: Late Code Chunking · <a href="https://github.com/bonohubby" target="_blank" rel="noopener">GitHub</a> · <a href="https://bonohubby.com/" target="_blank" rel="noopener">Blog</a></li>
         <li><a href="https://github.com/myungjoo" target="_blank" rel="noopener">Myungjoo Ham (함명주)</a>, Master (Technology VP), Samsung Research · Ph.D. in Computer Science, University of Illinois Urbana-Champaign (2009, Advisor: Gul Agha) · B.S. in EECS, KAIST · Founder &amp; Maintainer of NNStreamer and NNTrainer · Linux kernel maintainer (devfreq, extcon) · <a href="https://github.com/myungjoo" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/myungjoo-ham-72a1158/" target="_blank" rel="noopener">LinkedIn</a></li>
