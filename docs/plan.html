@@ -56,6 +56,8 @@
     .video-wrap iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
     footer{color:var(--muted); text-align:center; padding:36px 10px 56px; font-size:13px}
   </style>
+  <link rel="stylesheet" href="/assets/record-overview.css?v=20270102b" />
+  <script src="/assets/record-overview.js?v=20270102b" defer></script>
   <script src="/external-links.js" defer></script>
 </head>
 <body>
@@ -70,6 +72,14 @@
 
   <h1>🎯 Yearly Goals & Roadmap</h1>
   <p class="subtitle">A personal log of yearly goals across career, research, land, and language learning — newest first.</p>
+
+  <figure class="record-overview" id="goal-overview" aria-labelledby="goal-overview-title">
+    <div class="record-kicker">Roadmap · Year-by-year overview</div>
+    <figcaption id="goal-overview-title">Compare the yearly goal lists</figcaption>
+    <p class="record-intro">Each bar represents the number of goal entries in that year’s timeline, not completed goals, productivity or progress. Select a year to read the detailed goals.</p>
+    <div id="goal-overview-data"><p class="record-source">The complete year-by-year lists appear below.</p></div>
+    <p class="record-source">Source: the goal lists on this page. No completion status or external records are inferred.</p>
+  </figure>
 
   <div class="timeline">
     <div class="year-card">
